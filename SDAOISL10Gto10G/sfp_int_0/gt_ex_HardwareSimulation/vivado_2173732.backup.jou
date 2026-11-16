@@ -1,0 +1,131 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Wed Nov 11 03:32:53 2026
+# Process ID         : 2173732
+# Current directory  : /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code
+# Command line       : vivado
+# Log file           : /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/vivado.log
+# Journal file       : /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/vivado.jou
+# Running On         : Williams
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 22.04.5 LTS
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i7-13700K
+# CPU Frequency      : 5300.000 MHz
+# CPU Physical cores : 16
+# CPU Logical cores  : 24
+# Host memory        : 67183 MB
+# Swap memory        : 63999 MB
+# Total Virtual      : 131182 MB
+# Available Virtual  : 65034 MB
+#-----------------------------------------------------------
+start_gui
+open_project {/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.xpr}
+set_property source_mgmt_mode None [current_project]
+launch_simulation
+catch {close_sim -force}
+reset_property generic [get_filesets sim_1]
+launch_simulation
+catch {close_sim -force}
+reset_property generic [get_filesets sim_1]
+reset_simulation -simset sim_1 -mode behavioral
+launch_simulation
+catch {close_sim -force}
+reset_property generic [get_filesets sim_1]
+catch {close_sim -force}
+set_property generic {} [get_filesets sim_1]
+puts "Active sim_1 generics: '[get_property generic [get_filesets sim_1]]'"
+set_property top tb_SDAOISL10Gto10G_top_Hardwaremode [get_filesets sim_1]
+launch_simulation
+source tb_SDAOISL10Gto10G_top_Hardwaremode.tcl
+remove_wave [get_waves *]
+add_wave_divider "1. SHARED QPLL0 & OWNER SUPERVISOR (100 MHz)"
+add_wave /tb_SDAOISL10Gto10G_top_Hardwaremode/clk_100m /tb_SDAOISL10Gto10G_top_Hardwaremode/shared_qpll0_lock /tb_SDAOISL10Gto10G_top_Hardwaremode/eth_reset /tb_SDAOISL10Gto10G_top_Hardwaremode/qpllreset_owner /tb_SDAOISL10Gto10G_top_Hardwaremode/qpll_sup_state /tb_SDAOISL10Gto10G_top_Hardwaremode/qpll_retry_cnt
+add_wave_divider "2. SFP1 ETHERNET 10GBASE-R OWNER (X1Y10)"
+add_wave /tb_SDAOISL10Gto10G_top_Hardwaremode/eth_txuserrdy /tb_SDAOISL10Gto10G_top_Hardwaremode/eth_resetdone /tb_SDAOISL10Gto10G_top_Hardwaremode/eth_dp_rst_n /tb_SDAOISL10Gto10G_top_Hardwaremode/eth_pcs_block_lock
+add_wave_divider "3. SFP2 FSO DIRECTIONAL QUIESCE, STICKY & RECOVERY (X1Y9)"
+add_wave /tb_SDAOISL10Gto10G_top_Hardwaremode/fso_qpll_ok_sticky /tb_SDAOISL10Gto10G_top_Hardwaremode/fso_tx_quiesce /tb_SDAOISL10Gto10G_top_Hardwaremode/fso_rx_quiesce /tb_SDAOISL10Gto10G_top_Hardwaremode/fso_rec_state /tb_SDAOISL10Gto10G_top_Hardwaremode/fso_tx_dp_rst_puls /tb_SDAOISL10Gto10G_top_Hardwaremode/fso_rx_dp_rst_puls /tb_SDAOISL10Gto10G_top_Hardwaremode/gth_tx_ready /tb_SDAOISL10Gto10G_top_Hardwaremode/gth_rx_ready /tb_SDAOISL10Gto10G_top_Hardwaremode/rx_block_locked /tb_SDAOISL10Gto10G_top_Hardwaremode/rx_preamble_locked
+add_wave_divider "4. TEST WINDOWS (P2 OVERLAP, P3 LOS, P4 10ns, P5 SUSTAINED)"
+add_wave /tb_SDAOISL10Gto10G_top_Hardwaremode/mon_fso_local_rst_window /tb_SDAOISL10Gto10G_top_Hardwaremode/mon_sfp2_los_window /tb_SDAOISL10Gto10G_top_Hardwaremode/mon_transient_lock_window /tb_SDAOISL10Gto10G_top_Hardwaremode/mon_qpll_fault_window
+restart
+run all
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top tb_SDAOISL10Gto10G_top [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode None [current_project]
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sources_1
+catch {close_sim -force}
+set_property top tb_SDAOISL10Gto10G_top [get_filesets sim_1]
+set_property generic {CH_ERROR_MODE=0} [get_filesets sim_1]
+launch_simulation
+source tb_SDAOISL10Gto10G_top.tcl
+run all
+catch {close_sim -force}
+set_property top tb_SDAOISL10Gto10G_top [get_filesets sim_1]
+set_property generic {CH_ERROR_MODE=1} [get_filesets sim_1]
+launch_simulation
+source tb_SDAOISL10Gto10G_top.tcl
+run all
+catch {close_sim -force}
+set_property top tb_SDAOISL10Gto10G_top [get_filesets sim_1]
+set_property generic {CH_ERROR_MODE=2} [get_filesets sim_1]
+launch_simulation
+source tb_SDAOISL10Gto10G_top.tcl
+run all
+catch {close_sim -force}
+set_property generic {} [get_filesets sim_1]
+catch {close_sim -force}
+set_property generic {} [get_filesets sim_1]
+set_property top tb_SDAOISL10Gto10G_top_Hardwaremode [get_filesets sim_1]
+launch_simulation
+source tb_SDAOISL10Gto10G_top_Hardwaremode.tcl
+remove_wave [get_waves *]
+add_wave_divider "1. SHARED QPLL0 & OWNER SUPERVISOR (100 MHz)"
+add_wave /tb_SDAOISL10Gto10G_top_Hardwaremode/clk_100m /tb_SDAOISL10Gto10G_top_Hardwaremode/shared_qpll0_lock /tb_SDAOISL10Gto10G_top_Hardwaremode/eth_reset /tb_SDAOISL10Gto10G_top_Hardwaremode/qpllreset_owner /tb_SDAOISL10Gto10G_top_Hardwaremode/qpll_sup_state /tb_SDAOISL10Gto10G_top_Hardwaremode/qpll_retry_cnt
+add_wave_divider "2. SFP1 ETHERNET 10GBASE-R OWNER (X1Y10)"
+add_wave /tb_SDAOISL10Gto10G_top_Hardwaremode/eth_txuserrdy /tb_SDAOISL10Gto10G_top_Hardwaremode/eth_resetdone /tb_SDAOISL10Gto10G_top_Hardwaremode/eth_dp_rst_n /tb_SDAOISL10Gto10G_top_Hardwaremode/eth_pcs_block_lock
+add_wave_divider "3. SFP2 FSO DIRECTIONAL QUIESCE, RAW DONE & RECOVERY (X1Y9)"
+add_wave /tb_SDAOISL10Gto10G_top_Hardwaremode/fso_qpll_ok_sticky /tb_SDAOISL10Gto10G_top_Hardwaremode/fso_tx_quiesce /tb_SDAOISL10Gto10G_top_Hardwaremode/fso_rx_quiesce /tb_SDAOISL10Gto10G_top_Hardwaremode/fso_rec_state /tb_SDAOISL10Gto10G_top_Hardwaremode/fso_tx_dp_rst_puls /tb_SDAOISL10Gto10G_top_Hardwaremode/fso_rx_dp_rst_puls /tb_SDAOISL10Gto10G_top_Hardwaremode/fso_raw_tx_done /tb_SDAOISL10Gto10G_top_Hardwaremode/fso_raw_rx_done /tb_SDAOISL10Gto10G_top_Hardwaremode/gth_tx_ready /tb_SDAOISL10Gto10G_top_Hardwaremode/gth_rx_ready /tb_SDAOISL10Gto10G_top_Hardwaremode/rx_block_locked /tb_SDAOISL10Gto10G_top_Hardwaremode/rx_preamble_locked
+add_wave_divider "4. CONTINUOUS HEALTHY-DIR & FAULT WINDOWS"
+add_wave /tb_SDAOISL10Gto10G_top_Hardwaremode/mon_rx_rst_healthy_tx_win /tb_SDAOISL10Gto10G_top_Hardwaremode/mon_tx_rst_healthy_rx_win /tb_SDAOISL10Gto10G_top_Hardwaremode/mon_sfp2_los_window /tb_SDAOISL10Gto10G_top_Hardwaremode/mon_transient_lock_window /tb_SDAOISL10Gto10G_top_Hardwaremode/mon_qpll_fault_window
+restart
+run all
+close_sim
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top tb_SDAOISL10Gto10G_top [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+catch {close_sim -force}
+set_property top tb_SDAOISL10Gto10G_top_Hardwaremode [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+set_property generic {} [get_filesets sim_1]
+update_compile_order -fileset sources_1
+update_compile_order -fileset sim_1
+launch_simulation
+source tb_SDAOISL10Gto10G_top_Hardwaremode.tcl
+run all
+catch {close_sim -force}
+set_property top tb_SDAOISL10Gto10G_top [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+set_property generic {CH_ERROR_MODE=0} [get_filesets sim_1]
+update_compile_order -fileset sources_1
+update_compile_order -fileset sim_1
+launch_simulation
+source tb_SDAOISL10Gto10G_top.tcl
+run all
+catch {close_sim -force}
+set_property top tb_SDAOISL10Gto10G_top [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+set_property generic {CH_ERROR_MODE=1} [get_filesets sim_1]
+update_compile_order -fileset sources_1
+update_compile_order -fileset sim_1
+launch_simulation

@@ -1,0 +1,1 @@
+vopt -64 -l elaborate.log +acc=npr -suppress 10016  -L xil_defaultlib -L xpm -L gtwizard_ultrascale_v1_7_22 -L ten_gig_eth_pcs_pma_v6_0_32 -L fifo_generator_v13_2_14 -L proc_sys_reset_v5_0_17 -L blk_mem_gen_v8_4_12 -L unisims_ver -L unimacro_ver -L secureip -work xil_defaultlib xil_defaultlib.tb_SDAOISL10Gto10G_top xil_defaultlib.glbl -o tb_SDAOISL10Gto10G_top_opt

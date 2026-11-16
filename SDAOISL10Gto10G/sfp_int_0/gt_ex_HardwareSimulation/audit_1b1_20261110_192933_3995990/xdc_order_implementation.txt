@@ -1,0 +1,79 @@
+Constraint evaluation order for 'implementation' with fileset 'sources_1' & with fileset 'constrs_1':
+Index  File Name                         Used_In       Scoped_To_Ref             Scoped_To_Cells  Processing_Order  Out_Of_Context  Full Path Name
+-----  --------------------------------  ------------  ------------------------  ---------------  ----------------  --------------  ----------------------------------------------------------------------------------------------------------------------------------------------------------
+1      serdes_assembler.xdc              Synth & Impl  serdes_assembler          U0               EARLY                             /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/sda_codec_0.gen/sources_1/ip/serdes_assembler/serdes_assembler.xdc
+2      reset_0_board.xdc                 Synth & Impl  reset_0                   U0               EARLY                             /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/reset_0/reset_0_board.xdc
+3      gt.xdc                            Synth & Impl  gt                        inst             EARLY                             /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/gt/synth/gt.xdc
+4      gt_vio_0.xdc                      Synth & Impl  gt_vio_0                                   EARLY                             /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/gt_vio_0/gt_vio_0.xdc
+5      serdes_framer.xdc                 Synth & Impl  serdes_framer             U0               EARLY                             /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/sda_codec_0.gen/sources_1/ip/serdes_framer/serdes_framer.xdc
+6      eth_10g_pcs_pma_tx_0_gt.xdc       Synth & Impl  eth_10g_pcs_pma_tx_0_gt   inst             EARLY                             /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/eth_10g_pcs_pma_tx_0/ip_0/synth/eth_10g_pcs_pma_tx_0_gt.xdc
+7      eth_10g_pcs_pma_tx_0.xdc          Synth & Impl  eth_10g_pcs_pma_tx_0      inst             EARLY                             /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/eth_10g_pcs_pma_tx_0/synth/eth_10g_pcs_pma_tx_0.xdc
+8      cross_logic_gth_load.xdc          Synth & Impl  cross_logic_gth_load      U0               EARLY                             /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/sda_codec_0.gen/sources_1/ip/cross_logic_gth_load/cross_logic_gth_load.xdc
+9      cross_logic_gth_head.xdc          Synth & Impl  cross_logic_gth_head      U0               EARLY                             /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/sda_codec_0.gen/sources_1/ip/cross_logic_gth_head/cross_logic_gth_head.xdc
+10     cross_gth_logic.xdc               Synth & Impl  cross_gth_logic           U0               EARLY                             /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/sda_codec_0.gen/sources_1/ip/cross_gth_logic/cross_gth_logic.xdc
+11     cross_logic_gth.xdc               Synth & Impl  cross_logic_gth           U0               EARLY                             /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/sda_codec_0.gen/sources_1/ip/cross_logic_gth/cross_logic_gth.xdc
+12     cross_gth_logic_load.xdc          Synth & Impl  cross_gth_logic_load      U0               EARLY                             /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/sda_codec_0.gen/sources_1/ip/cross_gth_logic_load/cross_gth_logic_load.xdc
+13     cross_gth_logic_head.xdc          Synth & Impl  cross_gth_logic_head      U0               EARLY                             /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/sda_codec_0.gen/sources_1/ip/cross_gth_logic_head/cross_gth_logic_head.xdc
+14     eth_10g_pcs_pma_rx_0_gt.xdc       Synth & Impl  eth_10g_pcs_pma_rx_0_gt   inst             EARLY                             /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/eth_10g_pcs_pma_rx_0/ip_0/synth/eth_10g_pcs_pma_rx_0_gt.xdc
+15     eth_10g_pcs_pma_rx_0.xdc          Synth & Impl  eth_10g_pcs_pma_rx_0      inst             EARLY                             /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/eth_10g_pcs_pma_rx_0/synth/eth_10g_pcs_pma_rx_0.xdc
+16     clk_wiz_0_board.xdc               Synth & Impl  clk_wiz_0                 inst             EARLY                             /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/clk_wiz_0/clk_wiz_0_board.xdc
+17     clk_wiz_0.xdc                     Synth & Impl  clk_wiz_0                 inst             EARLY                             /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/clk_wiz_0/clk_wiz_0.xdc
+18     gth_fso_64b66b.xdc                Synth & Impl  gth_fso_64b66b            inst             EARLY                             /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/gth_fso_64b66b/synth/gth_fso_64b66b.xdc
+19     Eth_10G_PCS_PMA_RX_TX_gt.xdc      Synth & Impl  Eth_10G_PCS_PMA_RX_TX_gt  inst             EARLY                             /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/Eth_10G_PCS_PMA_RX_TX/ip_0/synth/Eth_10G_PCS_PMA_RX_TX_gt.xdc
+20     Eth_10G_PCS_PMA_RX_TX.xdc         Synth & Impl  Eth_10G_PCS_PMA_RX_TX     inst             EARLY                             /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/Eth_10G_PCS_PMA_RX_TX/synth/Eth_10G_PCS_PMA_RX_TX.xdc
+21     SDAOISL10Gto10G.xdc               Synth & Impl                                             NORMAL                            /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/constrs_1/new/SDAOISL10Gto10G.xdc
+22     eth_10g_pcs_pma_tx_0_clocks.xdc   Synth & Impl  eth_10g_pcs_pma_tx_0      inst             LATE                              /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/eth_10g_pcs_pma_tx_0/synth/eth_10g_pcs_pma_tx_0_clocks.xdc
+23     cross_logic_gth_load_clocks.xdc   Synth & Impl  cross_logic_gth_load      U0               LATE                              /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/sda_codec_0.gen/sources_1/ip/cross_logic_gth_load/cross_logic_gth_load_clocks.xdc
+24     cross_logic_gth_head_clocks.xdc   Synth & Impl  cross_logic_gth_head      U0               LATE                              /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/sda_codec_0.gen/sources_1/ip/cross_logic_gth_head/cross_logic_gth_head_clocks.xdc
+25     cross_gth_logic_clocks.xdc        Synth & Impl  cross_gth_logic           U0               LATE                              /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/sda_codec_0.gen/sources_1/ip/cross_gth_logic/cross_gth_logic_clocks.xdc
+26     cross_logic_gth_clocks.xdc        Synth & Impl  cross_logic_gth           U0               LATE                              /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/sda_codec_0.gen/sources_1/ip/cross_logic_gth/cross_logic_gth_clocks.xdc
+27     cross_gth_logic_load_clocks.xdc   Synth & Impl  cross_gth_logic_load      U0               LATE                              /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/sda_codec_0.gen/sources_1/ip/cross_gth_logic_load/cross_gth_logic_load_clocks.xdc
+28     cross_gth_logic_head_clocks.xdc   Synth & Impl  cross_gth_logic_head      U0               LATE                              /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/sda_codec_0.gen/sources_1/ip/cross_gth_logic_head/cross_gth_logic_head_clocks.xdc
+29     eth_10g_pcs_pma_rx_0_clocks.xdc   Synth & Impl  eth_10g_pcs_pma_rx_0      inst             LATE                              /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/eth_10g_pcs_pma_rx_0/synth/eth_10g_pcs_pma_rx_0_clocks.xdc
+30     Eth_10G_PCS_PMA_RX_TX_clocks.xdc  Synth & Impl  Eth_10G_PCS_PMA_RX_TX     inst             LATE                              /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/Eth_10G_PCS_PMA_RX_TX/synth/Eth_10G_PCS_PMA_RX_TX_clocks.xdc
+
+
+Constraint evaluation order for XPM Libraries. 
+Index  File Name  Used_In  Scoped_To_Ref  Scoped_To_Cells  Processing_Order  Out_Of_Context  Full Path Name
+-----  ---------  -------  -------------  ---------------  ----------------  --------------  --------------
+< empty >
+
+
+----------------------------------------------------------
+| Compile Order for Out-of-Context BlockSet: 'gth_fso_64b66b'
+| Top Module:                                'gth_fso_64b66b'
+----------------------------------------------------------
+
+Constraint evaluation order for 'implementation' with fileset 'gth_fso_64b66b':
+Index  File Name               Used_In       Scoped_To_Ref   Scoped_To_Cells  Processing_Order  Out_Of_Context  Full Path Name
+-----  ----------------------  ------------  --------------  ---------------  ----------------  --------------  ----------------------------------------------------------------------------------------------------------------------------------------
+1      gth_fso_64b66b_ooc.xdc  Synth & Impl  gth_fso_64b66b  inst             EARLY             yes             /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/gth_fso_64b66b/synth/gth_fso_64b66b_ooc.xdc
+2      gth_fso_64b66b.xdc      Synth & Impl  gth_fso_64b66b  inst             EARLY                             /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/gth_fso_64b66b/synth/gth_fso_64b66b.xdc
+
+
+Constraint evaluation order for XPM Libraries. 
+Index  File Name  Used_In  Scoped_To_Ref  Scoped_To_Cells  Processing_Order  Out_Of_Context  Full Path Name
+-----  ---------  -------  -------------  ---------------  ----------------  --------------  --------------
+< empty >
+
+
+----------------------------------------------------------
+| Compile Order for Out-of-Context BlockSet: 'Eth_10G_PCS_PMA_RX_TX'
+| Top Module:                                'Eth_10G_PCS_PMA_RX_TX'
+----------------------------------------------------------
+
+Constraint evaluation order for 'implementation' with fileset 'Eth_10G_PCS_PMA_RX_TX':
+Index  File Name                         Used_In       Scoped_To_Ref             Scoped_To_Cells  Processing_Order  Out_Of_Context  Full Path Name
+-----  --------------------------------  ------------  ------------------------  ---------------  ----------------  --------------  ----------------------------------------------------------------------------------------------------------------------------------------------------------
+1      Eth_10G_PCS_PMA_RX_TX_ooc.xdc     Synth & Impl  Eth_10G_PCS_PMA_RX_TX     inst             EARLY             yes             /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/Eth_10G_PCS_PMA_RX_TX/synth/Eth_10G_PCS_PMA_RX_TX_ooc.xdc
+2      Eth_10G_PCS_PMA_RX_TX_gt.xdc      Synth & Impl  Eth_10G_PCS_PMA_RX_TX_gt  inst             EARLY                             /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/Eth_10G_PCS_PMA_RX_TX/ip_0/synth/Eth_10G_PCS_PMA_RX_TX_gt.xdc
+3      Eth_10G_PCS_PMA_RX_TX.xdc         Synth & Impl  Eth_10G_PCS_PMA_RX_TX     inst             EARLY                             /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/Eth_10G_PCS_PMA_RX_TX/synth/Eth_10G_PCS_PMA_RX_TX.xdc
+4      Eth_10G_PCS_PMA_RX_TX_clocks.xdc  Synth & Impl  Eth_10G_PCS_PMA_RX_TX     inst             LATE                              /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/Eth_10G_PCS_PMA_RX_TX/synth/Eth_10G_PCS_PMA_RX_TX_clocks.xdc
+
+
+Constraint evaluation order for XPM Libraries. 
+Index  File Name  Used_In  Scoped_To_Ref  Scoped_To_Cells  Processing_Order  Out_Of_Context  Full Path Name
+-----  ---------  -------  -------------  ---------------  ----------------  --------------  --------------
+< empty >
+
+

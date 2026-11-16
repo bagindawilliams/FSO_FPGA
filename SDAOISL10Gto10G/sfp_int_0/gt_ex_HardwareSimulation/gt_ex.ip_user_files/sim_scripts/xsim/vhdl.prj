@@ -1,0 +1,23 @@
+vhdl xpm  \
+"/2025.2/2025.2/data/ip/xpm/xpm_VCOMP.vhd" \
+
+vhdl fifo_generator_v13_2_14  \
+"../../ipstatic/hdl/fifo_generator_v13_2_rfs.vhd" \
+
+vhdl proc_sys_reset_v5_0_17  \
+"../../ipstatic/hdl/proc_sys_reset_v5_0_vh_rfs.vhd" \
+
+vhdl xil_defaultlib  \
+"../../../gt_ex.gen/sources_1/ip/reset_0/sim/reset_0.vhd" \
+
+vhdl fifo_generator_v13_2_14  \
+"../../ipstatic/hdl/fifo_generator_v13_2_rfs.vhd" \
+"../../ipstatic/hdl/fifo_generator_v13_2_rfs.vhd" \
+"../../ipstatic/hdl/fifo_generator_v13_2_rfs.vhd" \
+"../../ipstatic/hdl/fifo_generator_v13_2_rfs.vhd" \
+"../../ipstatic/hdl/fifo_generator_v13_2_rfs.vhd" \
+"../../ipstatic/hdl/fifo_generator_v13_2_rfs.vhd" \
+"../../ipstatic/hdl/fifo_generator_v13_2_rfs.vhd" \
+
+# Do not sort compile order
+nosort

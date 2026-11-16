@@ -1,0 +1,50 @@
+Constraint evaluation order for 'synthesis' with fileset 'sources_1' & with fileset 'constrs_1':
+Index  File Name            Used_In       Scoped_To_Ref  Scoped_To_Cells  Processing_Order  Out_Of_Context  Full Path Name
+-----  -------------------  ------------  -------------  ---------------  ----------------  --------------  ------------------------------------------------------------------------------------------------------------------
+1      SDAOISL10Gto10G.xdc  Synth & Impl                                  NORMAL                            /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/constrs_1/new/SDAOISL10Gto10G.xdc
+
+
+Constraint evaluation order for XPM Libraries. 
+Index  File Name  Used_In  Scoped_To_Ref  Scoped_To_Cells  Processing_Order  Out_Of_Context  Full Path Name
+-----  ---------  -------  -------------  ---------------  ----------------  --------------  --------------
+< empty >
+
+
+----------------------------------------------------------
+| Compile Order for Out-of-Context BlockSet: 'gth_fso_64b66b'
+| Top Module:                                'gth_fso_64b66b'
+----------------------------------------------------------
+
+Constraint evaluation order for 'synthesis' with fileset 'gth_fso_64b66b':
+Index  File Name               Used_In       Scoped_To_Ref   Scoped_To_Cells  Processing_Order  Out_Of_Context  Full Path Name
+-----  ----------------------  ------------  --------------  ---------------  ----------------  --------------  ----------------------------------------------------------------------------------------------------------------------------------------
+1      gth_fso_64b66b_ooc.xdc  Synth & Impl  gth_fso_64b66b  inst             EARLY             yes             /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/gth_fso_64b66b/synth/gth_fso_64b66b_ooc.xdc
+2      gth_fso_64b66b.xdc      Synth & Impl  gth_fso_64b66b  inst             EARLY                             /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/gth_fso_64b66b/synth/gth_fso_64b66b.xdc
+
+
+Constraint evaluation order for XPM Libraries. 
+Index  File Name  Used_In  Scoped_To_Ref  Scoped_To_Cells  Processing_Order  Out_Of_Context  Full Path Name
+-----  ---------  -------  -------------  ---------------  ----------------  --------------  --------------
+< empty >
+
+
+----------------------------------------------------------
+| Compile Order for Out-of-Context BlockSet: 'Eth_10G_PCS_PMA_RX_TX'
+| Top Module:                                'Eth_10G_PCS_PMA_RX_TX'
+----------------------------------------------------------
+
+Constraint evaluation order for 'synthesis' with fileset 'Eth_10G_PCS_PMA_RX_TX':
+Index  File Name                         Used_In       Scoped_To_Ref             Scoped_To_Cells  Processing_Order  Out_Of_Context  Full Path Name
+-----  --------------------------------  ------------  ------------------------  ---------------  ----------------  --------------  ----------------------------------------------------------------------------------------------------------------------------------------------------------
+1      Eth_10G_PCS_PMA_RX_TX_ooc.xdc     Synth & Impl  Eth_10G_PCS_PMA_RX_TX     inst             EARLY             yes             /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/Eth_10G_PCS_PMA_RX_TX/synth/Eth_10G_PCS_PMA_RX_TX_ooc.xdc
+2      Eth_10G_PCS_PMA_RX_TX_gt.xdc      Synth & Impl  Eth_10G_PCS_PMA_RX_TX_gt  inst             EARLY                             /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/Eth_10G_PCS_PMA_RX_TX/ip_0/synth/Eth_10G_PCS_PMA_RX_TX_gt.xdc
+3      Eth_10G_PCS_PMA_RX_TX.xdc         Synth & Impl  Eth_10G_PCS_PMA_RX_TX     inst             EARLY                             /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/Eth_10G_PCS_PMA_RX_TX/synth/Eth_10G_PCS_PMA_RX_TX.xdc
+4      Eth_10G_PCS_PMA_RX_TX_clocks.xdc  Synth & Impl  Eth_10G_PCS_PMA_RX_TX     inst             LATE                              /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/Eth_10G_PCS_PMA_RX_TX/synth/Eth_10G_PCS_PMA_RX_TX_clocks.xdc
+
+
+Constraint evaluation order for XPM Libraries. 
+Index  File Name  Used_In  Scoped_To_Ref  Scoped_To_Cells  Processing_Order  Out_Of_Context  Full Path Name
+-----  ---------  -------  -------------  ---------------  ----------------  --------------  --------------
+< empty >
+
+

@@ -1,0 +1,12 @@
+#
+# An unexpected error has occurred (11) Segmentation fault
+#
+Stack:
+/2025.2/2025.2/Vivado/tps/lnx64/jre21.0.5_11/lib//server/libjvm.so(+0xe7195c) [0x7c47ed47195c]
+/2025.2/2025.2/Vivado/tps/lnx64/jre21.0.5_11/lib//server/libjvm.so(JVM_handle_linux_signal+0x23e) [0x7c47ed47242e]
+/lib/x86_64-linux-gnu/libc.so.6(+0x42520) [0x7c482d242520]
+/lib/x86_64-linux-gnu/libc.so.6(+0x19d8bd) [0x7c482d39d8bd]
+/2025.2/2025.2/Vivado/lib/lnx64.o/libxv_filemgmt.so(+0x579370) [0x7c47ff179370]
+/2025.2/2025.2/Vivado/lib/lnx64.o/libxv_filemgmt.so(HADLEditorAssist::createParseInfoIter(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)+0x1e7) [0x7c47ff17c337]
+/2025.2/2025.2/Vivado/lib/lnx64.o/libxv_filemgmt.so(Java_ui_data_srcscan_srcscani_EditorAssist_1createParseInfoIter+0x1ac) [0x7c47fefb363c]
+[0x7c47dde2c180]

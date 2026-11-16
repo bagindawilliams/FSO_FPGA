@@ -1,0 +1,1842 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Tue Nov  3 20:38:21 2026
+# Process ID         : 3995990
+# Current directory  : /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code
+# Command line       : vivado
+# Log file           : /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/vivado.log
+# Journal file       : /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/vivado.jou
+# Running On         : Williams
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 22.04.5 LTS
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i7-13700K
+# CPU Frequency      : 5300.000 MHz
+# CPU Physical cores : 16
+# CPU Logical cores  : 24
+# Host memory        : 67183 MB
+# Swap memory        : 63999 MB
+# Total Virtual      : 131182 MB
+# Available Virtual  : 91301 MB
+#-----------------------------------------------------------
+start_gui
+open_project {/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.xpr}
+update_compile_order -fileset sources_1
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top tb_FEC_RS [current_fileset]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sources_1
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top SDAOISL10Gto10G_top [current_fileset]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sources_1
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top tb_FEC_RS [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+launch_simulation
+launch_simulation
+source tb_FEC_RS.tcl
+run all
+close_sim
+close [ open {/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/new/eth_rx_segment_cdc.v} w ]
+add_files {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/new/eth_rx_segment_cdc.v}}
+update_compile_order -fileset sources_1
+close [ open {/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/new/eth_packet_cdc.v} w ]
+add_files {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/new/eth_packet_cdc.v}}
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+set_property is_enabled false [get_files  {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/new/tb_fso_gth_bridge_hotswap.v}}]
+set_property is_enabled false [get_files  {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/new/tb_demux_preamble_128.v}}]
+set_property is_enabled false [get_files  {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/imports/gt_example_checking_8b10b.v}}]
+set_property is_enabled false [get_files  {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/imports/gt_example_stimulus_8b10b.v}}]
+set_property is_enabled false [get_files  {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/new/fso_gth_bridge_hotswap.v}}]
+set_property is_enabled false [get_files  {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/new/tb_top.v}}]
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top tb_reassembly_and_backend [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+launch_simulation
+source tb_reassembly_and_backend.tcl
+run all
+close_sim
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top tb_eth_tx_back_end_top [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+launch_simulation
+source tb_eth_tx_back_end_top.tcl
+run all
+close_sim
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top tb_eth_rx_front_end_top [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+launch_simulation
+source tb_eth_rx_front_end_top.tcl
+run all
+close_sim
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top tb_eth_tx_back_end_top [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+launch_simulation
+source tb_eth_tx_back_end_top.tcl
+run all
+run all
+close_sim
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top tb_reassembly_and_backend [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+launch_simulation
+source tb_reassembly_and_backend.tcl
+run all
+run all
+relaunch_sim
+run all
+run all
+relaunch_sim
+current_wave_config {Untitled 6}
+add_wave {{/tb_reassembly_and_backend/clk}} {{/tb_reassembly_and_backend/rst_n}} {{/tb_reassembly_and_backend/s_axis_fso_tdata}} {{/tb_reassembly_and_backend/s_axis_fso_tvalid}} {{/tb_reassembly_and_backend/s_axis_fso_tlast}} {{/tb_reassembly_and_backend/s_axis_fso_tready}} {{/tb_reassembly_and_backend/reassembled_eth_tdata}} {{/tb_reassembly_and_backend/reassembled_eth_tvalid}} {{/tb_reassembly_and_backend/reassembled_eth_tlast}} {{/tb_reassembly_and_backend/reassembled_pkt_bytes}} {{/tb_reassembly_and_backend/reassembled_pkt_cnt}} {{/tb_reassembly_and_backend/pc2_xgmii_txd}} {{/tb_reassembly_and_backend/pc2_xgmii_txc}} {{/tb_reassembly_and_backend/sub_byte_step}} {{/tb_reassembly_and_backend/raw_fso_in_idx}} {{/tb_reassembly_and_backend/raw_eth_word_idx}} {{/tb_reassembly_and_backend/raw_xgmii_word_idx}} {{/tb_reassembly_and_backend/raw_xgmii_bytes}} {{/tb_reassembly_and_backend/fso_in_active}} {{/tb_reassembly_and_backend/xgmii_data_active}} {{/tb_reassembly_and_backend/xgmii_is_start}} {{/tb_reassembly_and_backend/xgmii_is_term}} {{/tb_reassembly_and_backend/xgmii_lane_bytes}} {{/tb_reassembly_and_backend/xgmii_sub_byte}} {{/tb_reassembly_and_backend/fso_in_clk_cnt}} {{/tb_reassembly_and_backend/fso_in_byte_clk_cnt}} {{/tb_reassembly_and_backend/fso_in_byte_1b_cnt}} {{/tb_reassembly_and_backend/eth_out_clk_cnt}} {{/tb_reassembly_and_backend/eth_out_byte_clk_cnt}} {{/tb_reassembly_and_backend/eth_out_byte_1b_cnt}} {{/tb_reassembly_and_backend/eth_out_words}} {{/tb_reassembly_and_backend/eth_out_bytes}} {{/tb_reassembly_and_backend/xgmii_clk_cnt}} {{/tb_reassembly_and_backend/xgmii_byte_clk_cnt}} {{/tb_reassembly_and_backend/xgmii_byte_1b_cnt}} {{/tb_reassembly_and_backend/xgmii_pkt_words}} {{/tb_reassembly_and_backend/xgmii_pkt_bytes}} {{/tb_reassembly_and_backend/pkt1_eth_words}} {{/tb_reassembly_and_backend/pkt2_eth_words}} {{/tb_reassembly_and_backend/pkt1_xgmii_words}} {{/tb_reassembly_and_backend/pkt2_xgmii_words}} {{/tb_reassembly_and_backend/pkt1_xgmii_bytes}} {{/tb_reassembly_and_backend/pkt2_xgmii_bytes}} {{/tb_reassembly_and_backend/xgmii_completed_pkts}} {{/tb_reassembly_and_backend/all_xgmii_data_ctrl_errors}} {{/tb_reassembly_and_backend/in_xgmii_frame}} {{/tb_reassembly_and_backend/captured_last_eth_fcs}} {{/tb_reassembly_and_backend/exp_xgmii_pair}} {{/tb_reassembly_and_backend/w}} 
+relaunch_sim
+run all
+run all
+close_sim
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top tb_eth_tx_back_end_top [current_fileset]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sources_1
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top SDAOISL10Gto10G_top [current_fileset]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sources_1
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top tb_eth_tx_back_end_top [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+launch_simulation
+source tb_eth_tx_back_end_top.tcl
+run all
+close_sim
+launch_simulation
+source tb_eth_tx_back_end_top.tcl
+run all
+relaunch_sim
+run all
+relaunch_sim
+run all
+relaunch_sim
+remove_wave [get_waves *]
+add_wave /tb_eth_tx_back_end_top/clk /tb_eth_tx_back_end_top/rst_n
+add_wave -radix hex /tb_eth_tx_back_end_top/en /tb_eth_tx_back_end_top/data_in
+add_wave -radix unsigned /tb_eth_tx_back_end_top/in_clk_cnt /tb_eth_tx_back_end_top/in_byte_clk_cnt /tb_eth_tx_back_end_top/in_byte_1b_cnt
+add_wave -radix hex /tb_eth_tx_back_end_top/xgmii_active /tb_eth_tx_back_end_top/xgmii_txc /tb_eth_tx_back_end_top/xgmii_txd
+add_wave -radix unsigned /tb_eth_tx_back_end_top/xgmii_clk_cnt /tb_eth_tx_back_end_top/xgmii_byte_clk_cnt /tb_eth_tx_back_end_top/xgmii_byte_1b_cnt
+add_wave -radix hex /tb_eth_tx_back_end_top/hw_bridge_m_ready /tb_eth_tx_back_end_top/hw_bridge_m_valid /tb_eth_tx_back_end_top/hw_bridge_m_last /tb_eth_tx_back_end_top/hw_bridge_xfer_valid /tb_eth_tx_back_end_top/hw_bridge_m_data
+add_wave -radix unsigned /tb_eth_tx_back_end_top/hw_bridge_clk_cnt /tb_eth_tx_back_end_top/hw_bridge_byte_clk_cnt /tb_eth_tx_back_end_top/hw_bridge_byte_1b_cnt /tb_eth_tx_back_end_top/hw_source_occ /tb_eth_tx_back_end_top/hw_dropped_pkts /tb_eth_tx_back_end_top/hw_overflow_words /tb_eth_tx_back_end_top/hw_underflow_cnt
+add_wave -radix hex /tb_eth_tx_back_end_top/hw_pack_valid /tb_eth_tx_back_end_top/hw_pack_data
+add_wave -radix unsigned /tb_eth_tx_back_end_top/hw_pack_clk_cnt /tb_eth_tx_back_end_top/hw_pack_byte_clk_cnt /tb_eth_tx_back_end_top/hw_pack_byte_1b_cnt
+add_wave -radix hex /tb_eth_tx_back_end_top/hw_xgmii_active /tb_eth_tx_back_end_top/hw_xgmii_txc /tb_eth_tx_back_end_top/hw_xgmii_txd
+add_wave -radix unsigned /tb_eth_tx_back_end_top/hw_xgmii_clk_cnt /tb_eth_tx_back_end_top/hw_xgmii_byte_clk_cnt /tb_eth_tx_back_end_top/hw_xgmii_byte_1b_cnt
+add_wave -radix unsigned /tb_eth_tx_back_end_top/sim_pkt_cnt /tb_eth_tx_back_end_top/sim_pkt1_words /tb_eth_tx_back_end_top/sim_pkt2_words /tb_eth_tx_back_end_top/sim_xgmii_err_cnt /tb_eth_tx_back_end_top/hw_pkt_cnt /tb_eth_tx_back_end_top/hw_pkt1_words /tb_eth_tx_back_end_top/hw_pkt2_words /tb_eth_tx_back_end_top/hw_xgmii_err_cnt /tb_eth_tx_back_end_top/measured_hw_gap
+run all
+close_sim
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top tb_eth_rx_front_end_top [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+launch_simulation
+source tb_eth_rx_front_end_top.tcl
+remove_wave [get_waves *]
+add_wave /tb_eth_rx_front_end_top/clk /tb_eth_rx_front_end_top/rst_n /tb_eth_rx_front_end_top/trigger
+add_wave -radix unsigned /tb_eth_rx_front_end_top/target_frame_size
+add_wave -radix hex /tb_eth_rx_front_end_top/gen_tvalid /tb_eth_rx_front_end_top/gen_tlast /tb_eth_rx_front_end_top/gen_tready /tb_eth_rx_front_end_top/gen_tdata
+add_wave -radix unsigned /tb_eth_rx_front_end_top/in_gen_clk_cnt /tb_eth_rx_front_end_top/in_gen_byte_clk_cnt /tb_eth_rx_front_end_top/in_gen_byte_1b_cnt
+add_wave -radix hex /tb_eth_rx_front_end_top/xgmii_txc /tb_eth_rx_front_end_top/xgmii_txd
+add_wave -radix unsigned /tb_eth_rx_front_end_top/xgmii_in_clk_cnt /tb_eth_rx_front_end_top/xgmii_in_byte_clk_cnt /tb_eth_rx_front_end_top/xgmii_in_byte_1b_cnt
+add_wave -radix hex /tb_eth_rx_front_end_top/fso_valid /tb_eth_rx_front_end_top/fso_last /tb_eth_rx_front_end_top/fso_ready /tb_eth_rx_front_end_top/fso_data_out
+add_wave -radix unsigned /tb_eth_rx_front_end_top/seg_valid_bytes /tb_eth_rx_front_end_top/seg_out_clk_cnt /tb_eth_rx_front_end_top/seg_out_byte_clk_cnt /tb_eth_rx_front_end_top/seg_out_byte_1b_cnt /tb_eth_rx_front_end_top/completed_seg_cnt /tb_eth_rx_front_end_top/kookmin_tag_ok_cnt /tb_eth_rx_front_end_top/fcs_verified_cnt /tb_eth_rx_front_end_top/data_mismatch_cnt /tb_eth_rx_front_end_top/padding_mismatch_cnt /tb_eth_rx_front_end_top/last_pos_error_cnt /tb_eth_rx_front_end_top/len_meta_error_cnt
+add_wave -radix hex /tb_eth_rx_front_end_top/captured_ascii_tag
+run all
+relaunch_sim
+relaunch_sim
+remove_wave [get_waves *]
+add_wave /tb_eth_rx_front_end_top/clk /tb_eth_rx_front_end_top/rst_n /tb_eth_rx_front_end_top/trigger
+add_wave -radix unsigned /tb_eth_rx_front_end_top/target_frame_size
+add_wave -radix hex /tb_eth_rx_front_end_top/gen_tvalid /tb_eth_rx_front_end_top/gen_tlast /tb_eth_rx_front_end_top/gen_tready /tb_eth_rx_front_end_top/gen_active_tdata
+add_wave -radix unsigned /tb_eth_rx_front_end_top/in_gen_clk_cnt /tb_eth_rx_front_end_top/in_gen_byte_clk_cnt /tb_eth_rx_front_end_top/in_gen_byte_1b_cnt
+add_wave -radix hex /tb_eth_rx_front_end_top/xgmii_txc /tb_eth_rx_front_end_top/xgmii_txd
+add_wave -radix unsigned /tb_eth_rx_front_end_top/xgmii_in_clk_cnt /tb_eth_rx_front_end_top/xgmii_in_byte_clk_cnt /tb_eth_rx_front_end_top/xgmii_in_byte_1b_cnt
+add_wave -radix hex /tb_eth_rx_front_end_top/fso_valid /tb_eth_rx_front_end_top/fso_last /tb_eth_rx_front_end_top/fso_ready /tb_eth_rx_front_end_top/fso_data_out
+add_wave -radix unsigned /tb_eth_rx_front_end_top/seg_valid_bytes_clean /tb_eth_rx_front_end_top/seg_out_clk_cnt /tb_eth_rx_front_end_top/seg_out_byte_clk_cnt /tb_eth_rx_front_end_top/seg_out_byte_1b_cnt /tb_eth_rx_front_end_top/completed_seg_cnt /tb_eth_rx_front_end_top/kookmin_tag_ok_cnt /tb_eth_rx_front_end_top/fcs_verified_cnt /tb_eth_rx_front_end_top/data_mismatch_cnt /tb_eth_rx_front_end_top/padding_mismatch_cnt /tb_eth_rx_front_end_top/last_pos_error_cnt /tb_eth_rx_front_end_top/len_meta_error_cnt
+add_wave -radix hex /tb_eth_rx_front_end_top/captured_ascii_tag
+run all
+relaunch_sim
+remove_wave [get_waves *]
+add_wave /tb_eth_rx_front_end_top/clk /tb_eth_rx_front_end_top/rst_n /tb_eth_rx_front_end_top/trigger
+add_wave -radix unsigned /tb_eth_rx_front_end_top/target_frame_size
+add_wave -radix hex /tb_eth_rx_front_end_top/gen_tvalid /tb_eth_rx_front_end_top/gen_tlast /tb_eth_rx_front_end_top/gen_tready /tb_eth_rx_front_end_top/gen_active_tdata
+add_wave -radix unsigned /tb_eth_rx_front_end_top/in_gen_clk_cnt /tb_eth_rx_front_end_top/in_gen_byte_clk_cnt /tb_eth_rx_front_end_top/in_gen_byte_1b_cnt
+add_wave -radix hex /tb_eth_rx_front_end_top/xgmii_txc /tb_eth_rx_front_end_top/xgmii_txd
+add_wave -radix unsigned /tb_eth_rx_front_end_top/xgmii_in_clk_cnt /tb_eth_rx_front_end_top/xgmii_in_byte_clk_cnt /tb_eth_rx_front_end_top/xgmii_in_byte_1b_cnt
+add_wave -radix hex /tb_eth_rx_front_end_top/fso_valid /tb_eth_rx_front_end_top/fso_last /tb_eth_rx_front_end_top/fso_ready /tb_eth_rx_front_end_top/fso_data_out
+add_wave -radix unsigned /tb_eth_rx_front_end_top/seg_valid_bytes_clean /tb_eth_rx_front_end_top/seg_out_clk_cnt /tb_eth_rx_front_end_top/seg_out_byte_clk_cnt /tb_eth_rx_front_end_top/seg_out_byte_1b_cnt /tb_eth_rx_front_end_top/completed_seg_cnt /tb_eth_rx_front_end_top/kookmin_tag_ok_cnt /tb_eth_rx_front_end_top/fcs_verified_cnt /tb_eth_rx_front_end_top/data_mismatch_cnt /tb_eth_rx_front_end_top/padding_mismatch_cnt /tb_eth_rx_front_end_top/last_pos_error_cnt /tb_eth_rx_front_end_top/len_meta_error_cnt
+add_wave -radix hex /tb_eth_rx_front_end_top/captured_ascii_tag
+run all
+close_sim
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top tb_fso_payload [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+launch_simulation
+source tb_fso_payload.tcl
+relaunch_sim
+remove_wave [get_waves *]
+add_wave /tb_fso_payload/clk /tb_fso_payload/rst_n /tb_fso_payload/trigger
+add_wave -radix unsigned /tb_fso_payload/target_frame_size /tb_fso_payload/frame_id
+add_wave -radix ascii /tb_fso_payload/frame_type_str
+add_wave -radix hex /tb_fso_payload/seg_tvalid /tb_fso_payload/seg_tlast /tb_fso_payload/seg_tready /tb_fso_payload/seg_tdata
+add_wave -radix unsigned /tb_fso_payload/seg_valid_bytes /tb_fso_payload/in_clk_cnt /tb_fso_payload/in_byte_clk_cnt /tb_fso_payload/in_byte_1b_cnt
+add_wave -radix hex /tb_fso_payload/fifo_data_tvalid /tb_fso_payload/fifo_data_tlast /tb_fso_payload/fifo_data_tready /tb_fso_payload/fifo_data_tdata
+add_wave -radix unsigned /tb_fso_payload/out_clk_cnt /tb_fso_payload/out_byte_clk_cnt /tb_fso_payload/out_byte_1b_cnt
+add_wave -radix hex /tb_fso_payload/ddr4_write_req /tb_fso_payload/ddr4_read_req /tb_fso_payload/ddr4_addr /tb_fso_payload/retx_data_tvalid /tb_fso_payload/retx_data_tlast /tb_fso_payload/retx_data_tready /tb_fso_payload/retx_data_tdata
+add_wave -radix unsigned /tb_fso_payload/retx_clk_cnt /tb_fso_payload/retx_byte_clk_cnt /tb_fso_payload/retx_byte_1b_cnt /tb_fso_payload/frame1_word_cnt /tb_fso_payload/frame2_word_cnt /tb_fso_payload/retx_word_cnt /tb_fso_payload/retx_mismatch_cnt
+add_wave -radix hex /tb_fso_payload/f1_pld_hdr /tb_fso_payload/f1_pkt_hdr /tb_fso_payload/f1_crc32 /tb_fso_payload/f2_pld_hdr /tb_fso_payload/f2_word25_fcs /tb_fso_payload/f2_crc32 /tb_fso_payload/retx_last_word_crc32
+run all
+relaunch_sim
+remove_wave [get_waves *]
+add_wave /tb_fso_payload/clk /tb_fso_payload/rst_n /tb_fso_payload/trigger
+add_wave -radix unsigned /tb_fso_payload/target_frame_size /tb_fso_payload/frame_id
+add_wave -radix ascii /tb_fso_payload/frame_type_str
+add_wave -radix hex /tb_fso_payload/seg_tvalid /tb_fso_payload/seg_tlast /tb_fso_payload/seg_tready /tb_fso_payload/seg_active_tdata
+add_wave -radix unsigned /tb_fso_payload/seg_valid_bytes_clean /tb_fso_payload/in_clk_cnt /tb_fso_payload/in_byte_clk_cnt /tb_fso_payload/in_byte_1b_cnt
+add_wave -radix hex /tb_fso_payload/fifo_data_tvalid /tb_fso_payload/fifo_data_tlast /tb_fso_payload/fifo_data_tready /tb_fso_payload/fifo_active_tdata
+add_wave -radix unsigned /tb_fso_payload/out_clk_cnt /tb_fso_payload/out_byte_clk_cnt /tb_fso_payload/out_byte_1b_cnt
+add_wave -radix hex /tb_fso_payload/ddr4_write_req /tb_fso_payload/ddr4_read_req /tb_fso_payload/ddr4_addr /tb_fso_payload/retx_data_tvalid /tb_fso_payload/retx_data_tlast /tb_fso_payload/retx_data_tready /tb_fso_payload/retx_active_tdata
+add_wave -radix unsigned /tb_fso_payload/retx_clk_cnt /tb_fso_payload/retx_byte_clk_cnt /tb_fso_payload/retx_byte_1b_cnt /tb_fso_payload/frame1_word_cnt /tb_fso_payload/frame2_word_cnt /tb_fso_payload/retx_word_cnt /tb_fso_payload/retx_mismatch_cnt
+add_wave -radix hex /tb_fso_payload/f1_pld_hdr /tb_fso_payload/f1_pkt_hdr /tb_fso_payload/f1_crc32 /tb_fso_payload/f2_pld_hdr /tb_fso_payload/f2_word25_fcs /tb_fso_payload/f2_crc32 /tb_fso_payload/retx_last_word_crc32
+run all
+relaunch_sim
+remove_wave [get_waves *]
+add_wave /tb_fso_payload/clk /tb_fso_payload/rst_n /tb_fso_payload/trigger
+add_wave -radix unsigned /tb_fso_payload/target_frame_size /tb_fso_payload/frame_id
+add_wave -radix ascii /tb_fso_payload/frame_type_str
+add_wave -radix hex /tb_fso_payload/seg_tvalid /tb_fso_payload/seg_tlast /tb_fso_payload/seg_tready /tb_fso_payload/seg_active_tdata
+add_wave -radix unsigned /tb_fso_payload/seg_valid_bytes_clean /tb_fso_payload/in_clk_cnt /tb_fso_payload/in_byte_clk_cnt /tb_fso_payload/in_byte_1b_cnt
+add_wave -radix hex /tb_fso_payload/fifo_data_tvalid /tb_fso_payload/fifo_data_tlast /tb_fso_payload/fifo_data_tready /tb_fso_payload/fifo_active_tdata
+add_wave -radix unsigned /tb_fso_payload/out_clk_cnt /tb_fso_payload/out_byte_clk_cnt /tb_fso_payload/out_byte_1b_cnt
+add_wave -radix hex /tb_fso_payload/ddr4_write_req /tb_fso_payload/ddr4_read_req /tb_fso_payload/ddr4_addr /tb_fso_payload/retx_data_tvalid /tb_fso_payload/retx_data_tlast /tb_fso_payload/retx_data_tready /tb_fso_payload/retx_active_tdata
+add_wave -radix unsigned /tb_fso_payload/retx_clk_cnt /tb_fso_payload/retx_byte_clk_cnt /tb_fso_payload/retx_byte_1b_cnt /tb_fso_payload/frame1_word_cnt /tb_fso_payload/frame2_word_cnt /tb_fso_payload/retx_word_cnt /tb_fso_payload/retx_mismatch_cnt
+add_wave -radix hex /tb_fso_payload/f1_pld_hdr /tb_fso_payload/f1_pkt_hdr /tb_fso_payload/f1_crc32 /tb_fso_payload/f2_pld_hdr /tb_fso_payload/f2_word25_fcs /tb_fso_payload/f2_crc32 /tb_fso_payload/retx_last_word_crc32
+run all
+close_sim
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top tb_idle_MGMT [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+launch_simulation
+source tb_idle_MGMT.tcl
+relaunch_sim
+remove_wave [get_waves *]
+add_wave /tb_idle_MGMT/clk /tb_idle_MGMT/rst_n /tb_idle_MGMT/mgmt_trigger_1hz
+add_wave -radix hex /tb_idle_MGMT/payload_mux_sel /tb_idle_MGMT/idle_start_valid /tb_idle_MGMT/idle_start_ready
+add_wave -radix unsigned /tb_idle_MGMT/txfn_in /tb_idle_MGMT/frame_id
+add_wave -radix ascii /tb_idle_MGMT/frame_type_str
+add_wave -radix hex /tb_idle_MGMT/idle_tvalid /tb_idle_MGMT/idle_tlast /tb_idle_MGMT/idle_tready /tb_idle_MGMT/idle_tdata
+add_wave -radix hex /tb_idle_MGMT/mgmt_tvalid /tb_idle_MGMT/mgmt_tlast /tb_idle_MGMT/mgmt_tready /tb_idle_MGMT/mgmt_tdata
+add_wave -radix hex /tb_idle_MGMT/m_axis_fso_tvalid /tb_idle_MGMT/m_axis_fso_tlast /tb_idle_MGMT/m_axis_fso_tready /tb_idle_MGMT/m_axis_fso_tdata
+add_wave -radix unsigned /tb_idle_MGMT/out_clk_cnt /tb_idle_MGMT/out_byte_clk_cnt /tb_idle_MGMT/out_byte_1b_cnt /tb_idle_MGMT/idle_frames_completed /tb_idle_MGMT/mgmt_frames_completed
+add_wave -radix hex /tb_idle_MGMT/idle_first_word_txfn0 /tb_idle_MGMT/idle_first_word_txfn1
+run all
+relaunch_sim
+remove_wave [get_waves *]
+add_wave /tb_idle_MGMT/clk /tb_idle_MGMT/rst_n /tb_idle_MGMT/mgmt_trigger_1hz
+add_wave -radix hex /tb_idle_MGMT/payload_mux_sel /tb_idle_MGMT/idle_start_valid /tb_idle_MGMT/idle_start_ready
+add_wave -radix unsigned /tb_idle_MGMT/txfn_in /tb_idle_MGMT/frame_id
+add_wave -radix ascii /tb_idle_MGMT/frame_type_str
+add_wave -radix hex /tb_idle_MGMT/idle_tvalid /tb_idle_MGMT/idle_tlast /tb_idle_MGMT/idle_tready /tb_idle_MGMT/idle_active_tdata
+add_wave -radix hex /tb_idle_MGMT/mgmt_tvalid /tb_idle_MGMT/mgmt_tlast /tb_idle_MGMT/mgmt_tready /tb_idle_MGMT/mgmt_active_tdata
+add_wave -radix hex /tb_idle_MGMT/m_axis_fso_tvalid /tb_idle_MGMT/m_axis_fso_tlast /tb_idle_MGMT/m_axis_fso_tready /tb_idle_MGMT/fso_active_tdata
+add_wave -radix unsigned /tb_idle_MGMT/out_clk_cnt /tb_idle_MGMT/out_byte_clk_cnt /tb_idle_MGMT/out_byte_1b_cnt /tb_idle_MGMT/idle_frames_completed /tb_idle_MGMT/mgmt_frames_completed /tb_idle_MGMT/frame_len_err_cnt
+add_wave -radix hex /tb_idle_MGMT/idle_first_word_txfn0 /tb_idle_MGMT/idle_first_word_txfn1
+run all
+run all
+relaunch_sim
+remove_wave [get_waves *]
+add_wave /tb_idle_MGMT/clk /tb_idle_MGMT/rst_n /tb_idle_MGMT/mgmt_trigger_1hz
+add_wave -radix hex /tb_idle_MGMT/payload_mux_sel /tb_idle_MGMT/idle_start_valid /tb_idle_MGMT/idle_start_ready
+add_wave -radix unsigned /tb_idle_MGMT/txfn_in /tb_idle_MGMT/frame_id
+add_wave -radix ascii /tb_idle_MGMT/frame_type_str
+add_wave -radix hex /tb_idle_MGMT/idle_tvalid /tb_idle_MGMT/idle_tlast /tb_idle_MGMT/idle_tready /tb_idle_MGMT/idle_active_tdata
+add_wave -radix hex /tb_idle_MGMT/mgmt_tvalid /tb_idle_MGMT/mgmt_tlast /tb_idle_MGMT/mgmt_tready /tb_idle_MGMT/mgmt_active_tdata
+add_wave -radix hex /tb_idle_MGMT/m_axis_fso_tvalid /tb_idle_MGMT/m_axis_fso_tlast /tb_idle_MGMT/m_axis_fso_tready /tb_idle_MGMT/fso_active_tdata
+add_wave -radix unsigned /tb_idle_MGMT/out_clk_cnt /tb_idle_MGMT/out_byte_clk_cnt /tb_idle_MGMT/out_byte_1b_cnt /tb_idle_MGMT/idle_frames_completed /tb_idle_MGMT/mgmt_frames_completed /tb_idle_MGMT/frame_len_err_cnt
+add_wave -radix hex /tb_idle_MGMT/idle_first_word_txfn0 /tb_idle_MGMT/idle_first_word_txfn1
+run all
+run all
+close_sim
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top tb_x_gth_logic [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+launch_simulation
+source tb_x_gth_logic.tcl
+relaunch_sim
+remove_wave [get_waves *]
+add_wave /tb_x_gth_logic/clk_gth /tb_x_gth_logic/clk_logic /tb_x_gth_logic/rst_n /tb_x_gth_logic/cdc_ready
+add_wave -radix unsigned /tb_x_gth_logic/current_frame_id
+add_wave -radix ascii /tb_x_gth_logic/mux_frame_type_str
+add_wave -radix hex /tb_x_gth_logic/en_head /tb_x_gth_logic/header_in
+add_wave -radix unsigned /tb_x_gth_logic/header_byte_index
+add_wave -radix hex /tb_x_gth_logic/en_load /tb_x_gth_logic/payload_in
+add_wave -radix unsigned /tb_x_gth_logic/payload_word_index
+add_wave -radix hex /tb_x_gth_logic/header_dv /tb_x_gth_logic/header_out
+add_wave -radix unsigned /tb_x_gth_logic/out_header_byte_idx /tb_x_gth_logic/verified_header_bytes /tb_x_gth_logic/hdr_mismatch_cnt /tb_x_gth_logic/hdr_crc16_tail_ok_cnt
+add_wave -radix hex /tb_x_gth_logic/payload_dv /tb_x_gth_logic/payload_out
+add_wave -radix unsigned /tb_x_gth_logic/out_payload_word_idx /tb_x_gth_logic/verified_payload_words /tb_x_gth_logic/pld_mismatch_cnt /tb_x_gth_logic/pld_crc32_tail_ok_cnt
+run all
+relaunch_sim
+remove_wave [get_waves *]
+add_wave /tb_x_gth_logic/clk_gth /tb_x_gth_logic/clk_logic /tb_x_gth_logic/rst_n /tb_x_gth_logic/cdc_ready
+add_wave -radix unsigned /tb_x_gth_logic/current_frame_id
+add_wave -radix ascii /tb_x_gth_logic/mux_frame_type_str
+add_wave -radix hex /tb_x_gth_logic/en_head /tb_x_gth_logic/header_in
+add_wave -radix unsigned /tb_x_gth_logic/header_byte_index
+add_wave -radix hex /tb_x_gth_logic/en_load /tb_x_gth_logic/payload_in
+add_wave -radix unsigned /tb_x_gth_logic/payload_word_index
+add_wave -radix unsigned /tb_x_gth_logic/out_frame_id
+add_wave -radix ascii /tb_x_gth_logic/out_frame_type_str
+add_wave -radix hex /tb_x_gth_logic/header_dv /tb_x_gth_logic/header_out
+add_wave -radix unsigned /tb_x_gth_logic/out_header_byte_idx /tb_x_gth_logic/verified_header_bytes /tb_x_gth_logic/hdr_mismatch_cnt /tb_x_gth_logic/hdr_crc16_tail_ok_cnt
+add_wave -radix hex /tb_x_gth_logic/payload_dv /tb_x_gth_logic/payload_out
+add_wave -radix unsigned /tb_x_gth_logic/out_payload_word_idx /tb_x_gth_logic/verified_payload_words /tb_x_gth_logic/pld_mismatch_cnt /tb_x_gth_logic/pld_crc32_tail_ok_cnt
+run all
+relaunch_sim
+remove_wave [get_waves *]
+add_wave /tb_x_gth_logic/clk_gth /tb_x_gth_logic/clk_logic /tb_x_gth_logic/rst_n /tb_x_gth_logic/cdc_ready
+add_wave -radix unsigned /tb_x_gth_logic/current_frame_id
+add_wave -radix ascii /tb_x_gth_logic/mux_frame_type_str
+add_wave -radix hex /tb_x_gth_logic/en_head /tb_x_gth_logic/header_in
+add_wave -radix unsigned /tb_x_gth_logic/header_byte_index
+add_wave -radix hex /tb_x_gth_logic/en_load /tb_x_gth_logic/payload_in
+add_wave -radix unsigned /tb_x_gth_logic/payload_word_index
+add_wave -radix unsigned /tb_x_gth_logic/out_frame_id
+add_wave -radix ascii /tb_x_gth_logic/out_frame_type_str
+add_wave -radix hex /tb_x_gth_logic/header_dv /tb_x_gth_logic/header_out
+add_wave -radix unsigned /tb_x_gth_logic/out_header_byte_idx /tb_x_gth_logic/verified_header_bytes /tb_x_gth_logic/hdr_mismatch_cnt /tb_x_gth_logic/hdr_crc16_tail_ok_cnt
+add_wave -radix hex /tb_x_gth_logic/payload_dv /tb_x_gth_logic/payload_out
+add_wave -radix unsigned /tb_x_gth_logic/out_payload_word_idx /tb_x_gth_logic/verified_payload_words /tb_x_gth_logic/pld_mismatch_cnt /tb_x_gth_logic/pld_crc32_tail_ok_cnt
+run all
+close_sim
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top tb_cdc_logic_gth [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+launch_simulation
+source tb_cdc_logic_gth.tcl
+relaunch_sim
+remove_wave [get_waves *]
+add_wave /tb_cdc_logic_gth/clk_logic /tb_cdc_logic_gth/clk_gth /tb_cdc_logic_gth/rst_n /tb_cdc_logic_gth/en
+add_wave -radix unsigned /tb_cdc_logic_gth/frame_id /tb_cdc_logic_gth/in_clk_cnt /tb_cdc_logic_gth/in_byte_cnt /tb_cdc_logic_gth/in_valid_byte_cnt
+add_wave -radix hex /tb_cdc_logic_gth/data_in_dv /tb_cdc_logic_gth/cdc_keep /tb_cdc_logic_gth/data_in
+add_wave -radix hex /tb_cdc_logic_gth/flag /tb_cdc_logic_gth/data_out /tb_cdc_logic_gth/byte_out /tb_cdc_logic_gth/captured_boundary_word780
+add_wave -radix unsigned /tb_cdc_logic_gth/frame_out_id /tb_cdc_logic_gth/out_clk_cnt /tb_cdc_logic_gth/frame_byte_cnt /tb_cdc_logic_gth/out_word_cnt /tb_cdc_logic_gth/out_byte_cnt /tb_cdc_logic_gth/data_mismatch_cnt
+add_wave /tb_cdc_logic_gth/time_start /tb_cdc_logic_gth/time_end /tb_cdc_logic_gth/OISL_Frame_Duration_us /tb_cdc_logic_gth/OISL_Effective_Data_Rate_Mbps /tb_cdc_logic_gth/OISL_Frame_Rate_kHz /tb_cdc_logic_gth/OISL_FCCH_Mbps
+run all
+relaunch_sim
+remove_wave [get_waves *]
+add_wave /tb_cdc_logic_gth/clk_logic /tb_cdc_logic_gth/clk_gth /tb_cdc_logic_gth/rst_n /tb_cdc_logic_gth/en
+add_wave -radix unsigned /tb_cdc_logic_gth/frame_id /tb_cdc_logic_gth/in_clk_cnt /tb_cdc_logic_gth/in_byte_cnt /tb_cdc_logic_gth/in_valid_byte_cnt
+add_wave -radix hex /tb_cdc_logic_gth/data_in_dv /tb_cdc_logic_gth/cdc_keep /tb_cdc_logic_gth/data_in
+add_wave -radix hex /tb_cdc_logic_gth/flag /tb_cdc_logic_gth/data_out /tb_cdc_logic_gth/byte_out /tb_cdc_logic_gth/captured_boundary_word780
+add_wave -radix unsigned /tb_cdc_logic_gth/frame_out_id /tb_cdc_logic_gth/out_clk_cnt /tb_cdc_logic_gth/frame_byte_cnt /tb_cdc_logic_gth/out_word_cnt /tb_cdc_logic_gth/out_byte_cnt /tb_cdc_logic_gth/data_mismatch_cnt
+add_wave /tb_cdc_logic_gth/time_start /tb_cdc_logic_gth/time_end /tb_cdc_logic_gth/OISL_Frame_Duration_us /tb_cdc_logic_gth/OISL_Effective_Data_Rate_Mbps /tb_cdc_logic_gth/OISL_Frame_Rate_kHz /tb_cdc_logic_gth/OISL_FCCH_Mbps
+run all
+close_sim
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+launch_simulation
+source tb_cdc_logic_gth.tcl
+relaunch_sim
+remove_wave [get_waves *]
+add_wave /tb_cdc_logic_gth/clk_logic /tb_cdc_logic_gth/clk_gth /tb_cdc_logic_gth/rst_n /tb_cdc_logic_gth/en
+add_wave -radix unsigned /tb_cdc_logic_gth/frame_id /tb_cdc_logic_gth/in_clk_cnt /tb_cdc_logic_gth/in_byte_cnt /tb_cdc_logic_gth/in_valid_byte_cnt
+add_wave -radix hex /tb_cdc_logic_gth/data_in_dv /tb_cdc_logic_gth/cdc_keep /tb_cdc_logic_gth/data_in
+add_wave -radix hex /tb_cdc_logic_gth/flag /tb_cdc_logic_gth/data_out /tb_cdc_logic_gth/byte_out /tb_cdc_logic_gth/captured_boundary_word780
+add_wave -radix unsigned /tb_cdc_logic_gth/frame_out_id /tb_cdc_logic_gth/out_clk_cnt /tb_cdc_logic_gth/frame_byte_cnt /tb_cdc_logic_gth/out_word_cnt /tb_cdc_logic_gth/out_byte_cnt /tb_cdc_logic_gth/data_mismatch_cnt
+add_wave /tb_cdc_logic_gth/time_start /tb_cdc_logic_gth/time_end /tb_cdc_logic_gth/OISL_Frame_Duration_us /tb_cdc_logic_gth/OISL_Effective_Data_Rate_Mbps /tb_cdc_logic_gth/OISL_Frame_Rate_kHz /tb_cdc_logic_gth/OISL_FCCH_Mbps
+run all
+close_sim
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top tb_gth64b66b_loopback [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+launch_simulation
+source tb_gth64b66b_loopback.tcl
+relaunch_sim
+remove_wave [get_waves *]
+add_wave_divider "1. Input transport (Post-Injector)"
+add_wave /tb_gth64b66b_loopback/clk_312_5 /tb_gth64b66b_loopback/err_flag
+add_wave -radix hex /tb_gth64b66b_loopback/err_data /tb_gth64b66b_loopback/tx_byte_stream
+add_wave -radix unsigned /tb_gth64b66b_loopback/tx_frame_id /tb_gth64b66b_loopback/tx_clk_cnt /tb_gth64b66b_loopback/tx_byte_cnt /tb_gth64b66b_loopback/tx_target_words /tb_gth64b66b_loopback/tx_target_bytes
+add_wave_divider "2. GTH TX (Gearbox & Elastic FIFO)"
+add_wave /tb_gth64b66b_loopback/tx0_clk /tb_gth64b66b_loopback/gth_tx_ready /tb_gth64b66b_loopback/tx_accepted_read
+add_wave -radix unsigned /tb_gth64b66b_loopback/tx_fifo_occupancy /tb_gth64b66b_loopback/gt_txsequence
+add_wave -radix hex /tb_gth64b66b_loopback/gt_txheader /tb_gth64b66b_loopback/gt_txdata /tb_gth64b66b_loopback/tx_gb_word0_captured /tb_gth64b66b_loopback/tx_gb_word1_captured
+add_wave_divider "3. GTH RX (Block Lock, Slip & Output)"
+add_wave /tb_gth64b66b_loopback/rx0_clk /tb_gth64b66b_loopback/gth_rx_ready /tb_gth64b66b_loopback/rx_block_locked /tb_gth64b66b_loopback/gt_rxgearboxslip
+add_wave -radix hex /tb_gth64b66b_loopback/gt_rxdatavalid /tb_gth64b66b_loopback/gt_rxheadervalid /tb_gth64b66b_loopback/gt_rxheader /tb_gth64b66b_loopback/gt_rxdata
+add_wave /tb_gth64b66b_loopback/rx_down_dv
+add_wave -radix hex /tb_gth64b66b_loopback/rx_down_data /tb_gth64b66b_loopback/rx_byte_stream
+add_wave -radix unsigned /tb_gth64b66b_loopback/rx_frame_id /tb_gth64b66b_loopback/rx_clk_cnt /tb_gth64b66b_loopback/rx_byte_cnt
+add_wave_divider "4. Hasil pembanding (Scoreboard & Timing)"
+add_wave -radix unsigned /tb_gth64b66b_loopback/tx_target_bytes /tb_gth64b66b_loopback/rx_target_bytes /tb_gth64b66b_loopback/tx_target_words /tb_gth64b66b_loopback/rx_target_words /tb_gth64b66b_loopback/rx_mismatch_cnt /tb_gth64b66b_loopback/rx_zero_words_verified /tb_gth64b66b_loopback/tx_fifo_overflow_cnt /tb_gth64b66b_loopback/tx_fifo_underflow_cnt
+add_wave -radix hex /tb_gth64b66b_loopback/rx_first_word /tb_gth64b66b_loopback/rx_last_word
+add_wave /tb_gth64b66b_loopback/tx_first_word_ok /tb_gth64b66b_loopback/rx_first_word_ok /tb_gth64b66b_loopback/rx_last_word_ok /tb_gth64b66b_loopback/target_window_done /tb_gth64b66b_loopback/test_pass_status
+add_wave /tb_gth64b66b_loopback/GTH_312M5_Clock_MHz /tb_gth64b66b_loopback/GTH_312M5_Word_Period_ns /tb_gth64b66b_loopback/SDA_Frame_Duration_us /tb_gth64b66b_loopback/time_start /tb_gth64b66b_loopback/time_end
+run all
+wave zoom full
+relaunch_sim
+remove_wave [get_waves *]
+add_wave /tb_gth64b66b_loopback/clk_logic /tb_gth64b66b_loopback/clk_312_5 /tb_gth64b66b_loopback/tx0_clk /tb_gth64b66b_loopback/rx0_clk
+add_wave /tb_gth64b66b_loopback/sys_rst_n /tb_gth64b66b_loopback/gth_link_up /tb_gth64b66b_loopback/rx_block_locked
+add_wave -radix unsigned /tb_gth64b66b_loopback/frame_id /tb_gth64b66b_loopback/tx_frame_id /tb_gth64b66b_loopback/tx_clk_cnt /tb_gth64b66b_loopback/tx_byte_cnt /tb_gth64b66b_loopback/tx_word_cnt
+add_wave -radix hex /tb_gth64b66b_loopback/err_flag /tb_gth64b66b_loopback/err_data /tb_gth64b66b_loopback/tx_byte_stream
+add_wave -radix hex /tb_gth64b66b_loopback/gt_txdata /tb_gth64b66b_loopback/gt_txheader /tb_gth64b66b_loopback/gt_txsequence /tb_gth64b66b_loopback/tx_gb_word0_captured /tb_gth64b66b_loopback/tx_gb_word1_captured
+add_wave -radix hex /tb_gth64b66b_loopback/rx_down_dv /tb_gth64b66b_loopback/rx_down_data /tb_gth64b66b_loopback/rx_byte_stream
+add_wave -radix unsigned /tb_gth64b66b_loopback/rx_frame_id /tb_gth64b66b_loopback/rx_clk_cnt /tb_gth64b66b_loopback/rx_byte_cnt /tb_gth64b66b_loopback/rx_word_cnt /tb_gth64b66b_loopback/rx_zero_words_verified /tb_gth64b66b_loopback/rx_mismatch_cnt /tb_gth64b66b_loopback/rx_mid_burst_gap_cnt /tb_gth64b66b_loopback/timing_checked_frames
+add_wave /tb_gth64b66b_loopback/time_start /tb_gth64b66b_loopback/time_end /tb_gth64b66b_loopback/OISL_Frame_Duration_us /tb_gth64b66b_loopback/OISL_Effective_Data_Rate_Mbps /tb_gth64b66b_loopback/OISL_Frame_Rate_kHz /tb_gth64b66b_loopback/OISL_FCCH_Mbps
+run all
+relaunch_sim
+remove_wave [get_waves *]
+add_wave /tb_gth64b66b_loopback/clk_logic /tb_gth64b66b_loopback/clk_312_5 /tb_gth64b66b_loopback/tx0_clk /tb_gth64b66b_loopback/rx0_clk
+add_wave /tb_gth64b66b_loopback/sys_rst_n /tb_gth64b66b_loopback/gth_link_up /tb_gth64b66b_loopback/rx_block_locked
+add_wave -radix unsigned /tb_gth64b66b_loopback/frame_id /tb_gth64b66b_loopback/tx_frame_id /tb_gth64b66b_loopback/tx_clk_cnt /tb_gth64b66b_loopback/tx_byte_cnt /tb_gth64b66b_loopback/tx_word_cnt
+add_wave -radix hex /tb_gth64b66b_loopback/err_flag /tb_gth64b66b_loopback/err_data /tb_gth64b66b_loopback/tx_byte_stream
+add_wave -radix hex /tb_gth64b66b_loopback/gt_txdata /tb_gth64b66b_loopback/gt_txheader /tb_gth64b66b_loopback/gt_txsequence /tb_gth64b66b_loopback/tx_gb_word0_captured /tb_gth64b66b_loopback/tx_gb_word1_captured
+add_wave -radix hex /tb_gth64b66b_loopback/rx_down_dv /tb_gth64b66b_loopback/rx_down_data /tb_gth64b66b_loopback/rx_byte_stream
+add_wave -radix unsigned /tb_gth64b66b_loopback/rx_frame_id /tb_gth64b66b_loopback/rx_clk_cnt /tb_gth64b66b_loopback/rx_byte_cnt /tb_gth64b66b_loopback/rx_word_cnt /tb_gth64b66b_loopback/rx_zero_words_verified /tb_gth64b66b_loopback/rx_mismatch_cnt /tb_gth64b66b_loopback/rx_mid_burst_gap_cnt /tb_gth64b66b_loopback/timing_checked_frames
+add_wave /tb_gth64b66b_loopback/time_start /tb_gth64b66b_loopback/time_end /tb_gth64b66b_loopback/OISL_Frame_Duration_us /tb_gth64b66b_loopback/OISL_Effective_Data_Rate_Mbps /tb_gth64b66b_loopback/OISL_Frame_Rate_kHz /tb_gth64b66b_loopback/OISL_FCCH_Mbps
+run all
+relaunch_sim
+remove_wave [get_waves *]
+add_wave_divider "1. Input transport (Post-Injector 312.5 MHz)"
+add_wave /tb_gth64b66b_loopback/clk_312_5 /tb_gth64b66b_loopback/err_flag
+add_wave -radix hex /tb_gth64b66b_loopback/err_data /tb_gth64b66b_loopback/tx_byte_stream
+add_wave -radix unsigned /tb_gth64b66b_loopback/tx_frame_id /tb_gth64b66b_loopback/tx_clk_cnt /tb_gth64b66b_loopback/tx_byte_cnt /tb_gth64b66b_loopback/tx_target_words /tb_gth64b66b_loopback/tx_target_bytes
+add_wave_divider "2. GTH TX (Gearbox & Elastic FIFO 322.265 MHz)"
+add_wave /tb_gth64b66b_loopback/tx0_clk /tb_gth64b66b_loopback/gth_tx_ready /tb_gth64b66b_loopback/tx_accepted_read
+add_wave -radix unsigned /tb_gth64b66b_loopback/tx_fifo_occupancy /tb_gth64b66b_loopback/gt_txsequence
+add_wave -radix hex /tb_gth64b66b_loopback/gt_txheader /tb_gth64b66b_loopback/gt_txdata /tb_gth64b66b_loopback/tx_gb_word0_captured /tb_gth64b66b_loopback/tx_gb_word1_captured
+add_wave_divider "3. GTH RX (Block Lock, Slip & Output 312.5 MHz)"
+add_wave /tb_gth64b66b_loopback/rx0_clk /tb_gth64b66b_loopback/gth_rx_ready /tb_gth64b66b_loopback/rx_block_locked /tb_gth64b66b_loopback/gt_rxgearboxslip
+add_wave -radix hex /tb_gth64b66b_loopback/gt_rxdatavalid /tb_gth64b66b_loopback/gt_rxheadervalid /tb_gth64b66b_loopback/gt_rxheader /tb_gth64b66b_loopback/gt_rxdata
+add_wave /tb_gth64b66b_loopback/rx_down_dv
+add_wave -radix hex /tb_gth64b66b_loopback/rx_down_data /tb_gth64b66b_loopback/rx_byte_stream
+add_wave -radix unsigned /tb_gth64b66b_loopback/rx_frame_id /tb_gth64b66b_loopback/rx_clk_cnt /tb_gth64b66b_loopback/rx_byte_cnt
+add_wave_divider "4. Hasil pembanding (Scoreboard & Timing)"
+add_wave -radix unsigned /tb_gth64b66b_loopback/tx_target_bytes /tb_gth64b66b_loopback/rx_target_bytes /tb_gth64b66b_loopback/tx_target_words /tb_gth64b66b_loopback/rx_target_words /tb_gth64b66b_loopback/rx_mismatch_cnt /tb_gth64b66b_loopback/rx_mid_burst_gap_cnt /tb_gth64b66b_loopback/tx_fifo_overflow_cnt /tb_gth64b66b_loopback/tx_fifo_underflow_cnt /tb_gth64b66b_loopback/timing_checked_frames
+add_wave -radix hex /tb_gth64b66b_loopback/rx_first_word /tb_gth64b66b_loopback/rx_last_word
+add_wave /tb_gth64b66b_loopback/tx_first_word_ok /tb_gth64b66b_loopback/rx_first_word_ok /tb_gth64b66b_loopback/rx_last_word_ok /tb_gth64b66b_loopback/target_window_done /tb_gth64b66b_loopback/test_pass_status
+add_wave /tb_gth64b66b_loopback/GTH_312M5_Clock_MHz /tb_gth64b66b_loopback/GTH_312M5_Word_Period_ns /tb_gth64b66b_loopback/SDA_Frame_Duration_us /tb_gth64b66b_loopback/time_start /tb_gth64b66b_loopback/time_end
+run all
+wave zoom full
+relaunch_sim
+remove_wave [get_waves *]
+add_wave_divider "1. Input transport (Post-Injector on tx0_clk)"
+add_wave /tb_gth64b66b_loopback/gt_refclk_p /tb_gth64b66b_loopback/tx0_clk /tb_gth64b66b_loopback/err_flag
+add_wave -radix hex /tb_gth64b66b_loopback/err_data /tb_gth64b66b_loopback/tx_byte_stream
+add_wave -radix unsigned /tb_gth64b66b_loopback/tx_frame_id /tb_gth64b66b_loopback/tx_clk_cnt /tb_gth64b66b_loopback/tx_byte_cnt /tb_gth64b66b_loopback/tx_target_words /tb_gth64b66b_loopback/tx_target_bytes
+add_wave_divider "2. GTH TX (Gearbox & Elastic FIFO on tx0_clk)"
+add_wave /tb_gth64b66b_loopback/gth_tx_ready /tb_gth64b66b_loopback/tx_accepted_read
+add_wave -radix unsigned /tb_gth64b66b_loopback/tx_fifo_occupancy /tb_gth64b66b_loopback/gt_txsequence
+add_wave -radix hex /tb_gth64b66b_loopback/gt_txheader /tb_gth64b66b_loopback/gt_txdata /tb_gth64b66b_loopback/tx_gb_word0_captured /tb_gth64b66b_loopback/tx_gb_word1_captured
+add_wave_divider "3. GTH RX (Block Lock, Slip & Output on rx0_clk)"
+add_wave /tb_gth64b66b_loopback/rx0_clk /tb_gth64b66b_loopback/gth_rx_ready /tb_gth64b66b_loopback/rx_block_locked /tb_gth64b66b_loopback/gt_rxgearboxslip
+add_wave -radix hex /tb_gth64b66b_loopback/gt_rxdatavalid /tb_gth64b66b_loopback/gt_rxheadervalid /tb_gth64b66b_loopback/gt_rxheader /tb_gth64b66b_loopback/gt_rxdata
+add_wave /tb_gth64b66b_loopback/rx_down_dv
+add_wave -radix hex /tb_gth64b66b_loopback/rx_down_data /tb_gth64b66b_loopback/rx_byte_stream
+add_wave -radix unsigned /tb_gth64b66b_loopback/rx_frame_id /tb_gth64b66b_loopback/rx_clk_cnt /tb_gth64b66b_loopback/rx_byte_cnt
+add_wave_divider "4. Hasil pembanding & SDA OISL Table 2-4 Metrics"
+add_wave -radix unsigned /tb_gth64b66b_loopback/tx_target_bytes /tb_gth64b66b_loopback/rx_target_bytes /tb_gth64b66b_loopback/tx_target_words /tb_gth64b66b_loopback/rx_target_words /tb_gth64b66b_loopback/rx_zero_words_verified /tb_gth64b66b_loopback/rx_mismatch_cnt /tb_gth64b66b_loopback/rx_mid_burst_gap_cnt /tb_gth64b66b_loopback/tx_fifo_overflow_cnt /tb_gth64b66b_loopback/tx_fifo_underflow_cnt /tb_gth64b66b_loopback/timing_checked_frames
+add_wave -radix hex /tb_gth64b66b_loopback/rx_first_word /tb_gth64b66b_loopback/rx_last_word
+add_wave /tb_gth64b66b_loopback/tx_first_word_ok /tb_gth64b66b_loopback/tx_second_word_ok /tb_gth64b66b_loopback/rx_first_word_ok /tb_gth64b66b_loopback/rx_last_word_ok /tb_gth64b66b_loopback/target_window_done /tb_gth64b66b_loopback/test_pass_status
+add_wave /tb_gth64b66b_loopback/measured_refclk_mhz /tb_gth64b66b_loopback/GTH_312M5_Clock_MHz /tb_gth64b66b_loopback/GTH_312M5_Word_Period_ns /tb_gth64b66b_loopback/time_start /tb_gth64b66b_loopback/time_end /tb_gth64b66b_loopback/OISL_Frame_Duration_us /tb_gth64b66b_loopback/OISL_Effective_Data_Rate_Mbps /tb_gth64b66b_loopback/OISL_Frame_Rate_kHz /tb_gth64b66b_loopback/OISL_FCCH_Mbps
+run all
+wave zoom full
+relaunch_sim
+remove_wave [get_waves *]
+add_wave_divider "1. Input transport (Post-Injector on tx0_clk)"
+add_wave /tb_gth64b66b_loopback/gt_refclk_p /tb_gth64b66b_loopback/tx0_clk /tb_gth64b66b_loopback/err_flag
+add_wave -radix hex /tb_gth64b66b_loopback/err_data /tb_gth64b66b_loopback/tx_byte_stream
+add_wave -radix unsigned /tb_gth64b66b_loopback/tx_frame_id /tb_gth64b66b_loopback/tx_clk_cnt /tb_gth64b66b_loopback/tx_byte_cnt /tb_gth64b66b_loopback/tx_target_words /tb_gth64b66b_loopback/tx_target_bytes
+add_wave_divider "2. GTH TX (Gearbox & Elastic FIFO on tx0_clk)"
+add_wave /tb_gth64b66b_loopback/gth_tx_ready /tb_gth64b66b_loopback/tx_accepted_read
+add_wave -radix unsigned /tb_gth64b66b_loopback/tx_fifo_occupancy /tb_gth64b66b_loopback/gt_txsequence
+add_wave -radix hex /tb_gth64b66b_loopback/gt_txheader /tb_gth64b66b_loopback/gt_txdata /tb_gth64b66b_loopback/tx_gb_word0_captured /tb_gth64b66b_loopback/tx_gb_word1_captured
+add_wave_divider "3. GTH RX (Block Lock, Slip & Output on rx0_clk)"
+add_wave /tb_gth64b66b_loopback/rx0_clk /tb_gth64b66b_loopback/gth_rx_ready /tb_gth64b66b_loopback/rx_block_locked /tb_gth64b66b_loopback/gt_rxgearboxslip
+add_wave -radix hex /tb_gth64b66b_loopback/gt_rxdatavalid /tb_gth64b66b_loopback/gt_rxheadervalid /tb_gth64b66b_loopback/gt_rxheader /tb_gth64b66b_loopback/gt_rxdata
+add_wave /tb_gth64b66b_loopback/rx_down_dv
+add_wave -radix hex /tb_gth64b66b_loopback/rx_down_data /tb_gth64b66b_loopback/rx_byte_stream
+add_wave -radix unsigned /tb_gth64b66b_loopback/rx_frame_id /tb_gth64b66b_loopback/rx_clk_cnt /tb_gth64b66b_loopback/rx_byte_cnt
+add_wave_divider "4. Hasil pembanding & SDA OISL Table 2-4 Metrics"
+add_wave -radix unsigned /tb_gth64b66b_loopback/tx_target_bytes /tb_gth64b66b_loopback/rx_target_bytes /tb_gth64b66b_loopback/tx_target_words /tb_gth64b66b_loopback/rx_target_words /tb_gth64b66b_loopback/rx_zero_words_verified /tb_gth64b66b_loopback/rx_mismatch_cnt /tb_gth64b66b_loopback/rx_mid_burst_gap_cnt /tb_gth64b66b_loopback/tx_fifo_overflow_cnt /tb_gth64b66b_loopback/tx_fifo_underflow_cnt /tb_gth64b66b_loopback/timing_checked_frames
+add_wave -radix hex /tb_gth64b66b_loopback/rx_first_word /tb_gth64b66b_loopback/rx_last_word
+add_wave /tb_gth64b66b_loopback/tx_first_word_ok /tb_gth64b66b_loopback/tx_second_word_ok /tb_gth64b66b_loopback/rx_first_word_ok /tb_gth64b66b_loopback/rx_last_word_ok /tb_gth64b66b_loopback/target_window_done /tb_gth64b66b_loopback/test_pass_status
+add_wave /tb_gth64b66b_loopback/measured_refclk_mhz /tb_gth64b66b_loopback/GTH_312M5_Clock_MHz /tb_gth64b66b_loopback/GTH_312M5_Word_Period_ns /tb_gth64b66b_loopback/time_start /tb_gth64b66b_loopback/time_end /tb_gth64b66b_loopback/OISL_Frame_Duration_us /tb_gth64b66b_loopback/OISL_Effective_Data_Rate_Mbps /tb_gth64b66b_loopback/OISL_Frame_Rate_kHz /tb_gth64b66b_loopback/OISL_FCCH_Mbps
+run all
+wave zoom full
+relaunch_sim
+remove_wave [get_waves *]
+add_wave_divider "1. Input transport (Post-Injector on tx0_clk)"
+add_wave /tb_gth64b66b_loopback/gt_refclk_p /tb_gth64b66b_loopback/tx0_clk /tb_gth64b66b_loopback/err_flag
+add_wave -radix hex /tb_gth64b66b_loopback/err_data /tb_gth64b66b_loopback/tx_byte_stream
+add_wave -radix unsigned /tb_gth64b66b_loopback/tx_frame_id /tb_gth64b66b_loopback/tx_clk_cnt /tb_gth64b66b_loopback/tx_byte_cnt /tb_gth64b66b_loopback/tx_target_words /tb_gth64b66b_loopback/tx_target_bytes
+add_wave_divider "2. GTH TX (Gearbox & Elastic FIFO on tx0_clk)"
+add_wave /tb_gth64b66b_loopback/gth_tx_ready /tb_gth64b66b_loopback/tx_accepted_read
+add_wave -radix unsigned /tb_gth64b66b_loopback/tx_fifo_occupancy /tb_gth64b66b_loopback/gt_txsequence
+add_wave -radix hex /tb_gth64b66b_loopback/gt_txheader /tb_gth64b66b_loopback/gt_txdata /tb_gth64b66b_loopback/tx_gb_word0_captured /tb_gth64b66b_loopback/tx_gb_word1_captured
+add_wave_divider "3. GTH RX (Block Lock, Slip & Output on rx0_clk)"
+add_wave /tb_gth64b66b_loopback/rx0_clk /tb_gth64b66b_loopback/gth_rx_ready /tb_gth64b66b_loopback/rx_block_locked /tb_gth64b66b_loopback/gt_rxgearboxslip
+add_wave -radix hex /tb_gth64b66b_loopback/gt_rxdatavalid /tb_gth64b66b_loopback/gt_rxheadervalid /tb_gth64b66b_loopback/gt_rxheader /tb_gth64b66b_loopback/gt_rxdata
+add_wave /tb_gth64b66b_loopback/rx_down_dv
+add_wave -radix hex /tb_gth64b66b_loopback/rx_down_data /tb_gth64b66b_loopback/rx_byte_stream
+add_wave -radix unsigned /tb_gth64b66b_loopback/rx_frame_id /tb_gth64b66b_loopback/rx_clk_cnt /tb_gth64b66b_loopback/rx_byte_cnt
+add_wave_divider "4. Hasil pembanding & SDA OISL Table 2-4 Metrics"
+add_wave -radix unsigned /tb_gth64b66b_loopback/tx_target_bytes /tb_gth64b66b_loopback/rx_target_bytes /tb_gth64b66b_loopback/tx_target_words /tb_gth64b66b_loopback/rx_target_words /tb_gth64b66b_loopback/rx_zero_words_verified /tb_gth64b66b_loopback/rx_mismatch_cnt /tb_gth64b66b_loopback/rx_mid_burst_gap_cnt /tb_gth64b66b_loopback/tx_fifo_overflow_cnt /tb_gth64b66b_loopback/tx_fifo_underflow_cnt /tb_gth64b66b_loopback/timing_checked_frames
+add_wave -radix hex /tb_gth64b66b_loopback/rx_first_word /tb_gth64b66b_loopback/rx_last_word
+add_wave /tb_gth64b66b_loopback/tx_first_word_ok /tb_gth64b66b_loopback/tx_second_word_ok /tb_gth64b66b_loopback/rx_first_word_ok /tb_gth64b66b_loopback/rx_last_word_ok /tb_gth64b66b_loopback/target_window_done /tb_gth64b66b_loopback/test_pass_status
+add_wave /tb_gth64b66b_loopback/measured_refclk_mhz /tb_gth64b66b_loopback/GTH_312M5_Clock_MHz /tb_gth64b66b_loopback/GTH_312M5_Word_Period_ns /tb_gth64b66b_loopback/time_start /tb_gth64b66b_loopback/time_end /tb_gth64b66b_loopback/OISL_Frame_Duration_us /tb_gth64b66b_loopback/OISL_Effective_Data_Rate_Mbps /tb_gth64b66b_loopback/OISL_Frame_Rate_kHz /tb_gth64b66b_loopback/OISL_FCCH_Mbps
+run all
+wave zoom full
+close_sim
+set_property top tb_cdc3_rx_gth_logic [get_filesets sim_1]
+launch_simulation
+source tb_cdc3_rx_gth_logic.tcl
+relaunch_sim
+remove_wave [get_waves *]
+add_wave_divider "1. Data In from GTH RX (312.5 MHz: 3,117 Target + 3 Follow-On Words)"
+add_wave /tb_cdc3_rx_gth_logic/clk_gth /tb_cdc3_rx_gth_logic/rst_n /tb_cdc3_rx_gth_logic/gth_rx_dv
+add_wave -radix hex /tb_cdc3_rx_gth_logic/gth_rx_data /tb_cdc3_rx_gth_logic/in_byte_stream
+add_wave -radix unsigned /tb_cdc3_rx_gth_logic/in_frame_id /tb_cdc3_rx_gth_logic/in_clk_cnt /tb_cdc3_rx_gth_logic/in_byte_cnt /tb_cdc3_rx_gth_logic/in_target_words /tb_cdc3_rx_gth_logic/in_target_bytes /tb_cdc3_rx_gth_logic/in_follow_on_words /tb_cdc3_rx_gth_logic/in_follow_on_bytes /tb_cdc3_rx_gth_logic/in_total_stimulus_bytes
+add_wave_divider "2. Data Out from CDC 3 (200.0 MHz: 780 Words = 12,468 Target + 12 Follow-On Bytes)"
+add_wave /tb_cdc3_rx_gth_logic/clk_logic /tb_cdc3_rx_gth_logic/cdc3_flag_out
+add_wave -radix hex /tb_cdc3_rx_gth_logic/cdc3_data_out /tb_cdc3_rx_gth_logic/out_byte_stream
+add_wave -radix unsigned /tb_cdc3_rx_gth_logic/out_frame_id /tb_cdc3_rx_gth_logic/out_clk_cnt /tb_cdc3_rx_gth_logic/out_word128_cnt /tb_cdc3_rx_gth_logic/out_frame_byte_cnt /tb_cdc3_rx_gth_logic/out_total_bytes /tb_cdc3_rx_gth_logic/out_port_words128 /tb_cdc3_rx_gth_logic/out_port_target_bytes /tb_cdc3_rx_gth_logic/byte_mismatch_cnt /tb_cdc3_rx_gth_logic/follow_on_mismatch_cnt /tb_cdc3_rx_gth_logic/timing_checked_frames
+add_wave_divider "3. Actual Port Timestamps vs Visual Unpacker Schedule"
+add_wave /tb_cdc3_rx_gth_logic/port_first_word_ns /tb_cdc3_rx_gth_logic/port_last_word_ns /tb_cdc3_rx_gth_logic/port_transfer_span_us /tb_cdc3_rx_gth_logic/time_start /tb_cdc3_rx_gth_logic/time_end /tb_cdc3_rx_gth_logic/OISL_Frame_Duration_us /tb_cdc3_rx_gth_logic/OISL_Effective_Data_Rate_Mbps /tb_cdc3_rx_gth_logic/OISL_Frame_Rate_kHz /tb_cdc3_rx_gth_logic/OISL_FCCH_Mbps
+run all
+wave zoom full
+close_sim -force
+set_property top tb_demux_decoder [get_filesets sim_1]
+launch_simulation
+source tb_demux_decoder.tcl
+remove_wave [get_waves *]
+add_wave_divider "1. Input 128-Bit Stream from CDC 3 (200.0 MHz)"
+add_wave /tb_demux_decoder/clk /tb_demux_decoder/rst_n /tb_demux_decoder/cdc_valid_in
+add_wave -radix hex /tb_demux_decoder/cdc_data_in
+add_wave -radix unsigned /tb_demux_decoder/input_slot_index /tb_demux_decoder/input_frame_id /tb_demux_decoder/input_last_frame_id
+add_wave -radix ascii /tb_demux_decoder/input_frame_type /tb_demux_decoder/input_last_frame_type
+add_wave /tb_demux_decoder/input_crosses_boundary
+add_wave -radix unsigned /tb_demux_decoder/input_byte_first /tb_demux_decoder/input_byte_last /tb_demux_decoder/input_target_bytes /tb_demux_decoder/input_tail_bytes /tb_demux_decoder/input_accepted_bytes
+add_wave_divider "2. Extracted 72-Bit Preamble & Link Lock (Table 2-8)"
+add_wave /tb_demux_decoder/preamble_valid /tb_demux_decoder/link_locked
+add_wave -radix hex /tb_demux_decoder/preamble_extracted
+add_wave -radix unsigned /tb_demux_decoder/locked_frame_cnt /tb_demux_decoder/output_preamble_bytes
+add_wave_divider "3. Contiguous 96-Bit LPC Codeword Stream (259 Words/Frame)"
+add_wave /tb_demux_decoder/lpc_valid_out /tb_demux_decoder/output_frame_start /tb_demux_decoder/output_frame_end
+add_wave -radix hex /tb_demux_decoder/lpc_data_out
+add_wave -radix unsigned /tb_demux_decoder/output_frame_id
+add_wave -radix ascii /tb_demux_decoder/output_frame_type
+add_wave -radix unsigned /tb_demux_decoder/out_clk_cnt /tb_demux_decoder/output_byte_first /tb_demux_decoder/out_byte_cnt /tb_demux_decoder/output_accepted_beats /tb_demux_decoder/output_accepted_bytes /tb_demux_decoder/completed_frames /tb_demux_decoder/mismatch_count
+add_wave_divider "4. Actual Port Timestamps (ns)"
+add_wave /tb_demux_decoder/first_input_ns /tb_demux_decoder/last_input_ns /tb_demux_decoder/first_output_ns /tb_demux_decoder/last_output_ns /tb_demux_decoder/measured_preamble_interval_ns
+run all
+wave zoom full
+close_sim -force
+set_property top tb_cdc4_logic_gth [get_filesets sim_1]
+launch_simulation
+source tb_cdc4_logic_gth.tcl
+remove_wave [get_waves *]
+add_wave_divider "1. Write Domain Input (200.0 MHz from core_rx)"
+add_wave /tb_cdc4_logic_gth/clk_logic /tb_cdc4_logic_gth/rst_n /tb_cdc4_logic_gth/en_head /tb_cdc4_logic_gth/en_load
+add_wave -radix hex /tb_cdc4_logic_gth/header_in /tb_cdc4_logic_gth/payload_in
+add_wave -radix unsigned /tb_cdc4_logic_gth/wr_hdr_ptr /tb_cdc4_logic_gth/wr_pld_ptr
+add_wave_divider "2. Read Domain Output (312.5 MHz to Deframer)"
+add_wave /tb_cdc4_logic_gth/clk_gth /tb_cdc4_logic_gth/header_dv /tb_cdc4_logic_gth/payload_dv
+add_wave -radix hex /tb_cdc4_logic_gth/header_out /tb_cdc4_logic_gth/payload_out
+add_wave -radix unsigned /tb_cdc4_logic_gth/cdc4_frame_id
+add_wave -radix ascii /tb_cdc4_logic_gth/cdc4_frame_type_str
+add_wave -radix unsigned /tb_cdc4_logic_gth/out_hdr_byte_cnt /tb_cdc4_logic_gth/out_pld_word_cnt /tb_cdc4_logic_gth/out_pld_total_bytes /tb_cdc4_logic_gth/hdr_cnt /tb_cdc4_logic_gth/pld_cnt /tb_cdc4_logic_gth/hdr_mismatch_cnt /tb_cdc4_logic_gth/pld_mismatch_cnt
+add_wave_divider "3. Extracted SDA OISL Header & Payload Fields + Port Timestamps"
+add_wave -radix unsigned /tb_cdc4_logic_gth/cdc4_TXFN /tb_cdc4_logic_gth/cdc4_FRAME_TYPE
+add_wave -radix hex /tb_cdc4_logic_gth/cdc4_HDR_CRC16 /tb_cdc4_logic_gth/cdc4_FSO_PLD_HDR /tb_cdc4_logic_gth/cdc4_FSO_PKT_HDR
+add_wave -radix ascii /tb_cdc4_logic_gth/cdc4_ASCII_TAG
+add_wave -radix hex /tb_cdc4_logic_gth/cdc4_ETH_FCS /tb_cdc4_logic_gth/cdc4_MGMT_RANGE /tb_cdc4_logic_gth/cdc4_PLD_CRC32
+add_wave /tb_cdc4_logic_gth/hdr_port_first_ns /tb_cdc4_logic_gth/hdr_port_last_ns /tb_cdc4_logic_gth/pld_port_first_ns /tb_cdc4_logic_gth/pld_port_last_ns
+run all
+wave zoom full
+update_compile_order -fileset sources_1
+relaunch_sim
+run all
+wave zoom full
+update_compile_order -fileset sources_1
+close_sim
+close_sim -force
+launch_simulation
+source tb_cdc4_logic_gth.tcl
+close_sim -force
+set_property top tb_FEC_RS [get_filesets sim_1]
+launch_simulation
+source tb_FEC_RS.tcl
+remove_wave [get_waves *]
+add_wave_divider "1. Mode & Pre-CDC 1 Upstream Input (312.5 MHz)"
+add_wave -radix ascii /tb_FEC_RS/err_inj_mode_str /tb_FEC_RS/cdc1_in_frame_str
+add_wave /tb_FEC_RS/clk_gth /tb_FEC_RS/rst_n /tb_FEC_RS/cdc1_ready /tb_FEC_RS/cdc1_hdr_in_valid /tb_FEC_RS/cdc1_pld_in_valid
+add_wave -radix hex /tb_FEC_RS/cdc1_hdr_in_data /tb_FEC_RS/cdc1_pld_in_data
+add_wave -radix unsigned /tb_FEC_RS/cdc1_hdr_in_byte_cnt /tb_FEC_RS/cdc1_pld_in_byte_cnt /tb_FEC_RS/stg_cdc1_in_hdr_bytes /tb_FEC_RS/stg_cdc1_in_pld_words32
+add_wave_divider "2. CDC 1 Out -> core_tx -> MUX Gearbox 128 (200.0 MHz)"
+add_wave /tb_FEC_RS/clk /tb_FEC_RS/en_head /tb_FEC_RS/en_load /tb_FEC_RS/mux_dv /tb_FEC_RS/lpc_dv /tb_FEC_RS/gbx_dv
+add_wave -radix hex /tb_FEC_RS/header_in /tb_FEC_RS/payload_in /tb_FEC_RS/mux_data_out /tb_FEC_RS/lpc_data_out /tb_FEC_RS/gbx_data_out /tb_FEC_RS/gbx_keep_out
+add_wave -radix unsigned /tb_FEC_RS/stg_rs_mux_out_bytes /tb_FEC_RS/stg_lpc_out_bytes /tb_FEC_RS/stg_gbx_out_bytes /tb_FEC_RS/hdr_synd_pass_cnt /tb_FEC_RS/pld_synd_pass_cnt
+add_wave_divider "3. CDC 2 -> Error Injector -> GTH 64B/66B Loopback -> CDC 3"
+add_wave /tb_FEC_RS/cdc2_out_valid /tb_FEC_RS/err_inj_out_valid /tb_FEC_RS/rx_block_locked /tb_FEC_RS/gth_rx_valid /tb_FEC_RS/cdc3_out_valid
+add_wave -radix ascii /tb_FEC_RS/err_inj_zone_str
+add_wave -radix hex /tb_FEC_RS/cdc2_out_data /tb_FEC_RS/err_inj_xor_mask /tb_FEC_RS/err_inj_out_data /tb_FEC_RS/gth_rx_data /tb_FEC_RS/cdc3_out_data
+add_wave -radix unsigned /tb_FEC_RS/zone2_mask_positions_applied /tb_FEC_RS/inj_changed_words_cnt /tb_FEC_RS/inj_changed_bytes_cnt /tb_FEC_RS/inj_flipped_bits_cnt /tb_FEC_RS/stg_cdc3_target_bytes /tb_FEC_RS/stg_cdc3_follow_on_bytes /tb_FEC_RS/stg_cdc3_total_words128 /tb_FEC_RS/transport_target_mismatch_cnt
+add_wave_divider "4. core_rx (Demux 128 + LPC Dec + Descrambler + RS Decoders)"
+add_wave /tb_FEC_RS/rx_preamble_valid /tb_FEC_RS/rx_preamble_locked /tb_FEC_RS/rx_rs_hdr_in_valid /tb_FEC_RS/rx_rs_pld_in_valid /tb_FEC_RS/rx_rs_hdr_out_valid /tb_FEC_RS/rx_rs_pld_out_valid
+add_wave -radix hex /tb_FEC_RS/rx_preamble_extracted /tb_FEC_RS/rx_rs_hdr_out_data /tb_FEC_RS/rx_rs_pld_out_data
+add_wave -radix ascii /tb_FEC_RS/rs_lane_status_str
+add_wave -radix unsigned /tb_FEC_RS/rs_hdr_symbol_err_cnt /tb_FEC_RS/rs_lane0_symbol_err_cnt /tb_FEC_RS/rs_lane1_symbol_err_cnt /tb_FEC_RS/rs_lane2_symbol_err_cnt /tb_FEC_RS/rs_lane3_symbol_err_cnt /tb_FEC_RS/rs_lane4_symbol_err_cnt /tb_FEC_RS/rs_lane5_symbol_err_cnt /tb_FEC_RS/rs_lane6_symbol_err_cnt /tb_FEC_RS/rs_lane7_symbol_err_cnt
+add_wave_divider "5. CDC 4 Final Output & Scoreboard Verdict (312.5 MHz)"
+add_wave /tb_FEC_RS/cdc4_hdr_out_valid /tb_FEC_RS/cdc4_pld_out_valid
+add_wave -radix ascii /tb_FEC_RS/cdc4_out_frame_str
+add_wave -radix hex /tb_FEC_RS/cdc4_hdr_out_data /tb_FEC_RS/cdc4_pld_out_data
+add_wave -radix unsigned /tb_FEC_RS/stg_cdc4_target_hdr_bytes /tb_FEC_RS/stg_cdc4_target_pld_words /tb_FEC_RS/decoded_hdr_ok_cnt /tb_FEC_RS/decoded_pld_ok_cnt /tb_FEC_RS/total_hdr_info_mismatches /tb_FEC_RS/total_pld_info_mismatches /tb_FEC_RS/total_pld_byte_mismatches /tb_FEC_RS/within_t8_codewords_healed /tb_FEC_RS/within_t8_uncorrected_fails /tb_FEC_RS/exceeds_t8_codewords_cnt
+add_wave -radix ascii /tb_FEC_RS/cdc4_ASCII_TAG
+add_wave -radix hex /tb_FEC_RS/cdc4_ETH_FCS /tb_FEC_RS/cdc4_MGMT_RANGE
+run all
+wave zoom full
+relaunch_sim
+run all
+relaunch_sim
+run all
+relaunch_sim
+run all
+close_sim
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top tb_fso_ethernet_deframer [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+launch_simulation
+source tb_fso_ethernet_deframer.tcl
+close_sim -force
+set_property top tb_fso_ethernet_deframer [get_filesets sim_1]
+launch_simulation
+source tb_fso_ethernet_deframer.tcl
+remove_wave [get_waves *]
+add_wave_divider "1. Deframer Input Stream (312.5 MHz: 16B Header + 478W Payload)"
+add_wave /tb_fso_ethernet_deframer/clk /tb_fso_ethernet_deframer/rst_n /tb_fso_ethernet_deframer/s_axis_hdr_tvalid /tb_fso_ethernet_deframer/s_axis_fso_tvalid
+add_wave -radix hex /tb_fso_ethernet_deframer/s_axis_hdr_tdata /tb_fso_ethernet_deframer/s_axis_fso_tdata
+add_wave_divider "2. Event-Driven CRC Checks & 5 Local ARQ Feedback Events"
+add_wave /tb_fso_ethernet_deframer/hdr_check_done_evt /tb_fso_ethernet_deframer/hdr_crc_ok /tb_fso_ethernet_deframer/pld_check_done_evt /tb_fso_ethernet_deframer/pld_crc_ok /tb_fso_ethernet_deframer/local_fb_ack_valid /tb_fso_ethernet_deframer/local_fb_ack
+add_wave -radix unsigned /tb_fso_ethernet_deframer/rx_txfn /tb_fso_ethernet_deframer/rx_frame_type /tb_fso_ethernet_deframer/local_fb_rxfn /tb_fso_ethernet_deframer/expected_txfn /tb_fso_ethernet_deframer/hdr_crc_pass_cnt /tb_fso_ethernet_deframer/pld_crc_pass_cnt /tb_fso_ethernet_deframer/pld_crc_fail_cnt /tb_fso_ethernet_deframer/local_fb_total_cnt /tb_fso_ethernet_deframer/local_fb_data_cnt /tb_fso_ethernet_deframer/local_fb_mgmt_cnt /tb_fso_ethernet_deframer/local_fb_seq_err_cnt
+add_wave_divider "3. In-Order Payload Release (1,431 Words: TXFN 1 -> 2 -> 3) & MGMT Range"
+add_wave /tb_fso_ethernet_deframer/m_axis_fso_tvalid /tb_fso_ethernet_deframer/m_axis_fso_tready /tb_fso_ethernet_deframer/m_axis_fso_tlast /tb_fso_ethernet_deframer/mgmt_telemetry_valid
+add_wave -radix hex /tb_fso_ethernet_deframer/m_axis_fso_tdata /tb_fso_ethernet_deframer/mgmt_range_captured
+add_wave -radix unsigned /tb_fso_ethernet_deframer/words_drained_before_retx /tb_fso_ethernet_deframer/drained_data_frames /tb_fso_ethernet_deframer/drained_word_cnt /tb_fso_ethernet_deframer/drain_word_mismatch_cnt /tb_fso_ethernet_deframer/tlast_alignment_err_cnt
+run all
+wave zoom full
+close_sim -force
+set_property top tb_SDAOISL10Gto10G_top [get_filesets sim_1]
+launch_simulation
+source tb_SDAOISL10Gto10G_top.tcl
+remove_wave [get_waves *]
+add_wave_divider "1. Ingress Packet Gen & 14-Bit Segmentation (1900, 100, 1900, 100B)"
+add_wave /tb_SDAOISL10Gto10G_top/clk_tx /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_valid /tb_SDAOISL10Gto10G_top/grp1_seg_valid /tb_SDAOISL10Gto10G_top/grp1_seg_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_data /tb_SDAOISL10Gto10G_top/grp1_seg_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp1_seg_active_bytes /tb_SDAOISL10Gto10G_top/seg_completed_cnt /tb_SDAOISL10Gto10G_top/seg_size_mismatch_cnt
+add_wave_divider "2. TX FSO Framer, GTH Loopback & RX Pause Telemetry"
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/grp2_tx_frame_str
+add_wave /tb_SDAOISL10Gto10G_top/gth_link_up /tb_SDAOISL10Gto10G_top/rx_block_locked /tb_SDAOISL10Gto10G_top/rx_preamble_locked /tb_SDAOISL10Gto10G_top/grp5_rx_fso_valid
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp5_rx_fso_data /tb_SDAOISL10Gto10G_top/grp6_rx_preamble_72b
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/rx_fso_valid_words_total /tb_SDAOISL10Gto10G_top/rx_fso_valid_pause_events /tb_SDAOISL10Gto10G_top/rx_fso_valid_pause_cycles /tb_SDAOISL10Gto10G_top/lpc_completed_bursts /tb_SDAOISL10Gto10G_top/lpc_intra_burst_gap_cnt
+add_wave_divider "3. RX Deframer Event-Driven CRCs, IDLE & MGMT 5000km"
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/grp7_rx_frame_str
+add_wave /tb_SDAOISL10Gto10G_top/grp7_hdr_check_done /tb_SDAOISL10Gto10G_top/grp7_hdr_crc16_ok /tb_SDAOISL10Gto10G_top/grp7_pld_check_done /tb_SDAOISL10Gto10G_top/grp7_pld_crc32_ok /tb_SDAOISL10Gto10G_top/grp7_mgmt_valid
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/mgmt_captured_range
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/rx_hdr_crc_pass_cnt /tb_SDAOISL10Gto10G_top/rx_pld_crc_pass_cnt /tb_SDAOISL10Gto10G_top/tx_idle_frame_cnt /tb_SDAOISL10Gto10G_top/rx_idle_frame_cnt /tb_SDAOISL10Gto10G_top/mgmt_valid_event_cnt
+add_wave_divider "4. Reassembly (2x502W) & Post-Backend PC 2 XGMII Egress (2x2000B MAC)"
+add_wave /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_valid /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_data /tb_SDAOISL10Gto10G_top/pc2_xgmii_txd /tb_SDAOISL10Gto10G_top/pc2_xgmii_txc
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/reasm_pkt_502_cnt /tb_SDAOISL10Gto10G_top/scb_matched_words /tb_SDAOISL10Gto10G_top/xgmii_pkt_completed_cnt /tb_SDAOISL10Gto10G_top/xgmii_mac_words_ok /tb_SDAOISL10Gto10G_top/xgmii_mac_word_errors /tb_SDAOISL10Gto10G_top/xgmii_ctrl_errors /tb_SDAOISL10Gto10G_top/xgmii_min_ipg_observed
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/xgmii_captured_ascii
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/xgmii_captured_fcs
+run all
+wave zoom full
+relaunch_sim
+run all
+relaunch_sim
+run all
+close_sim -force
+set_property top tb_fso_ethernet_deframer [get_filesets sim_1]
+launch_simulation
+source tb_fso_ethernet_deframer.tcl
+remove_wave [get_waves *]
+add_wave_divider "1. Deframer Input Stream (312.5 MHz: 16B Header + 478W Payload)"
+add_wave /tb_fso_ethernet_deframer/clk /tb_fso_ethernet_deframer/rst_n /tb_fso_ethernet_deframer/s_axis_hdr_tvalid /tb_fso_ethernet_deframer/s_axis_fso_tvalid
+add_wave -radix hex /tb_fso_ethernet_deframer/s_axis_hdr_tdata /tb_fso_ethernet_deframer/s_axis_fso_tdata
+add_wave_divider "2. Event-Driven CRC Checks & 5 Local ARQ Feedback Events"
+add_wave /tb_fso_ethernet_deframer/hdr_check_done_evt /tb_fso_ethernet_deframer/hdr_crc_ok /tb_fso_ethernet_deframer/pld_check_done_evt /tb_fso_ethernet_deframer/pld_crc_ok /tb_fso_ethernet_deframer/local_fb_ack_valid /tb_fso_ethernet_deframer/local_fb_ack
+add_wave -radix unsigned /tb_fso_ethernet_deframer/rx_txfn /tb_fso_ethernet_deframer/rx_frame_type /tb_fso_ethernet_deframer/local_fb_rxfn /tb_fso_ethernet_deframer/expected_txfn /tb_fso_ethernet_deframer/hdr_crc_pass_cnt /tb_fso_ethernet_deframer/pld_crc_pass_cnt /tb_fso_ethernet_deframer/pld_crc_fail_cnt /tb_fso_ethernet_deframer/local_fb_total_cnt /tb_fso_ethernet_deframer/local_fb_data_cnt /tb_fso_ethernet_deframer/local_fb_mgmt_cnt /tb_fso_ethernet_deframer/local_fb_seq_err_cnt
+add_wave_divider "3. In-Order Payload Release (1,431 Words: TXFN 1 -> 2 -> 3) & MGMT Range"
+add_wave /tb_fso_ethernet_deframer/m_axis_fso_tvalid /tb_fso_ethernet_deframer/m_axis_fso_tready /tb_fso_ethernet_deframer/m_axis_fso_tlast /tb_fso_ethernet_deframer/mgmt_telemetry_valid
+add_wave -radix hex /tb_fso_ethernet_deframer/m_axis_fso_tdata /tb_fso_ethernet_deframer/mgmt_range_captured
+add_wave -radix unsigned /tb_fso_ethernet_deframer/words_drained_before_retx /tb_fso_ethernet_deframer/drained_data_frames /tb_fso_ethernet_deframer/drained_word_cnt /tb_fso_ethernet_deframer/drain_word_mismatch_cnt /tb_fso_ethernet_deframer/tlast_alignment_err_cnt
+run all
+wave zoom full
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 24
+wait_on_run impl_1
+set_property is_enabled false [get_files  {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/new/demux_preamble_hotswap.v}}]
+set_property is_enabled false [get_files  {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/new/tb_demux_preamble_hotswap.v}}]
+close [ open {/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/new/tb_fso_ethernet_deframer2.v} w ]
+add_files {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/new/tb_fso_ethernet_deframer2.v}}
+update_compile_order -fileset sources_1
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top tb_fso_ethernet_deframer2 [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+close_sim
+launch_simulation
+source tb_fso_ethernet_deframer2.tcl
+close_sim -force
+set_property top tb_fso_ethernet_deframer2 [get_filesets sim_1]
+launch_simulation
+source tb_fso_ethernet_deframer2.tcl
+remove_wave [get_waves *]
+add_wave_divider "1. CDC 4 Input (200.0 MHz: 16B Header + 239x64b Payload)"
+add_wave -radix ascii /tb_fso_ethernet_deframer2/test_mode_str /tb_fso_ethernet_deframer2/stim_label_str
+add_wave /tb_fso_ethernet_deframer2/clk_logic /tb_fso_ethernet_deframer2/rst_n /tb_fso_ethernet_deframer2/cdc4_en_head /tb_fso_ethernet_deframer2/cdc4_en_load
+add_wave -radix hex /tb_fso_ethernet_deframer2/cdc4_header_in /tb_fso_ethernet_deframer2/cdc4_payload_in
+add_wave_divider "2. CDC 4 Output -> CRC-16 & CRC-32 Checkers + ARQ RX Controller (312.5 MHz)"
+add_wave /tb_fso_ethernet_deframer2/clk_gth /tb_fso_ethernet_deframer2/cdc4_header_dv /tb_fso_ethernet_deframer2/cdc4_payload_dv /tb_fso_ethernet_deframer2/hdr_check_done_evt /tb_fso_ethernet_deframer2/hdr_crc_ok /tb_fso_ethernet_deframer2/pld_check_done_evt /tb_fso_ethernet_deframer2/pld_crc_ok /tb_fso_ethernet_deframer2/local_fb_ack_valid /tb_fso_ethernet_deframer2/local_fb_ack
+add_wave -radix hex /tb_fso_ethernet_deframer2/cdc4_header_out /tb_fso_ethernet_deframer2/cdc4_payload_out
+add_wave -radix unsigned /tb_fso_ethernet_deframer2/rx_txfn /tb_fso_ethernet_deframer2/rx_frame_type /tb_fso_ethernet_deframer2/local_fb_rxfn /tb_fso_ethernet_deframer2/hdr_crc_pass_cnt /tb_fso_ethernet_deframer2/hdr_crc_fail_cnt /tb_fso_ethernet_deframer2/pld_crc_pass_cnt /tb_fso_ethernet_deframer2/pld_fail_on_valid_hdr_cnt /tb_fso_ethernet_deframer2/local_fb_total_cnt
+add_wave_divider "3. Frame Demultiplexer: IDLE Discard, MGMT Extraction & ARQ Reorder RAM"
+add_wave /tb_fso_ethernet_deframer2/demux_idle_tvalid /tb_fso_ethernet_deframer2/demux_mgmt_tvalid /tb_fso_ethernet_deframer2/mgmt_telemetry_valid /tb_fso_ethernet_deframer2/reorder_in_tvalid
+add_wave -radix unsigned /tb_fso_ethernet_deframer2/idle_discard_frame_cnt /tb_fso_ethernet_deframer2/mgmt_extract_frame_cnt /tb_fso_ethernet_deframer2/reorder_ooo_buf_cnt /tb_fso_ethernet_deframer2/reorder_in_order_cnt /tb_fso_ethernet_deframer2/expected_txfn
+add_wave -radix hex /tb_fso_ethernet_deframer2/reorder_slot_valid_bmp /tb_fso_ethernet_deframer2/mgmt_range_captured
+add_wave_divider "4. Reorder Buffer Output -> Ethernet Frame Reassembly (2 x 502W = 1,004 Words)"
+add_wave /tb_fso_ethernet_deframer2/defr_m_axis_tvalid /tb_fso_ethernet_deframer2/defr_m_axis_tready /tb_fso_ethernet_deframer2/defr_m_axis_tlast /tb_fso_ethernet_deframer2/reasm_eth_tvalid /tb_fso_ethernet_deframer2/reasm_eth_tlast
+add_wave -radix hex /tb_fso_ethernet_deframer2/defr_m_axis_tdata /tb_fso_ethernet_deframer2/reasm_eth_tdata
+add_wave -radix unsigned /tb_fso_ethernet_deframer2/defr_data_words_checked /tb_fso_ethernet_deframer2/defr_data_frames_drained /tb_fso_ethernet_deframer2/reasm_words_checked /tb_fso_ethernet_deframer2/reasm_pkt_done_cnt /tb_fso_ethernet_deframer2/reasm_word_mismatches /tb_fso_ethernet_deframer2/reasm_tlast_err_cnt
+add_wave -radix ascii /tb_fso_ethernet_deframer2/reasm_pkt0_ascii
+add_wave -radix hex /tb_fso_ethernet_deframer2/reasm_pkt0_fcs /tb_fso_ethernet_deframer2/reasm_pkt1_fcs
+run all
+wave zoom full
+relaunch_sim
+run all
+relaunch_sim
+run all
+relaunch_sim
+run all
+relaunch_sim
+run all
+relaunch_sim
+run all
+relaunch_sim
+run all
+relaunch_sim
+run all
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top tb_SDAOISL10Gto10G_top [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+close_sim -force
+set_property top tb_SDAOISL10Gto10G_top [get_filesets sim_1]
+launch_simulation
+source tb_SDAOISL10Gto10G_top.tcl
+remove_wave [get_waves *]
+add_wave_divider "GRP 1: PC 1 Ingress Packet Gen & 1900B/100B Segmentation (clk_tx)"
+add_wave /tb_SDAOISL10Gto10G_top/clk_tx /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_valid /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_last /tb_SDAOISL10Gto10G_top/grp1_seg_valid /tb_SDAOISL10Gto10G_top/grp1_seg_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_data /tb_SDAOISL10Gto10G_top/grp1_seg_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp1_pc1_byte_cnt /tb_SDAOISL10Gto10G_top/gen_pkt_completed_cnt /tb_SDAOISL10Gto10G_top/grp1_seg_active_bytes /tb_SDAOISL10Gto10G_top/seg_completed_cnt /tb_SDAOISL10Gto10G_top/seg_size_mismatch_cnt
+add_wave_divider "GRP 2: TX FSO Framer (16B Header + 1912B Payload: IDLE, DAT1, DAT2, MGMT)"
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/grp2_tx_frame_str
+add_wave /tb_SDAOISL10Gto10G_top/grp2_hdr_valid /tb_SDAOISL10Gto10G_top/grp2_pld_valid /tb_SDAOISL10Gto10G_top/grp2_pld_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp2_hdr_data /tb_SDAOISL10Gto10G_top/grp2_pld_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp2_tx_txfn /tb_SDAOISL10Gto10G_top/grp2_hdr_byte_cnt /tb_SDAOISL10Gto10G_top/grp2_pld_byte_cnt /tb_SDAOISL10Gto10G_top/tx_idle_frame_cnt /tb_SDAOISL10Gto10G_top/tx_data_frame_cnt /tb_SDAOISL10Gto10G_top/tx_mgmt_frame_cnt
+add_wave_divider "GRP 3: TX CDC 1 & 200 MHz FEC Encoder (RS + Scrambler + LPC)"
+add_wave /tb_SDAOISL10Gto10G_top/clk_200m /tb_SDAOISL10Gto10G_top/grp3_cdc1_hdr_dv /tb_SDAOISL10Gto10G_top/grp3_cdc1_pld_dv /tb_SDAOISL10Gto10G_top/grp3_scr_dv /tb_SDAOISL10Gto10G_top/grp3_lpc_dv
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp3_cdc1_hdr_data /tb_SDAOISL10Gto10G_top/grp3_cdc1_pld_data /tb_SDAOISL10Gto10G_top/grp3_scr_data /tb_SDAOISL10Gto10G_top/grp3_lpc_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp3_scr_byte_cnt /tb_SDAOISL10Gto10G_top/grp3_lpc_byte_cnt
+add_wave_divider "GRP 4: TX Gearbox 128, CDC 2 & Channel Error Injector"
+add_wave /tb_SDAOISL10Gto10G_top/grp4_gb128_valid /tb_SDAOISL10Gto10G_top/grp4_cdc2_valid /tb_SDAOISL10Gto10G_top/grp4_tx_fso_valid
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp4_preamble_72b /tb_SDAOISL10Gto10G_top/grp4_tx_fso_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp4_tx_byte_cnt /tb_SDAOISL10Gto10G_top/grp4_tx_frame_id /tb_SDAOISL10Gto10G_top/grp4_corrupted_words
+add_wave_divider "GRP 5: GTH 64B/66B Optical Loopback & RX Elastic Pause Telemetry (clk_rx)"
+add_wave /tb_SDAOISL10Gto10G_top/clk_rx /tb_SDAOISL10Gto10G_top/gth_link_up /tb_SDAOISL10Gto10G_top/rx_block_locked /tb_SDAOISL10Gto10G_top/grp5_rx_fso_valid
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp5_rx_fso_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp5_rx_byte_cnt /tb_SDAOISL10Gto10G_top/grp5_rx_frame_id /tb_SDAOISL10Gto10G_top/rx_fso_valid_words_total /tb_SDAOISL10Gto10G_top/rx_fso_valid_pause_events /tb_SDAOISL10Gto10G_top/rx_fso_valid_pause_cycles
+add_wave_divider "GRP 6: RX CDC 3 & 200 MHz FEC Decoder (Demux 128, LPC Repair, RS Repair)"
+add_wave /tb_SDAOISL10Gto10G_top/rx_preamble_locked /tb_SDAOISL10Gto10G_top/grp6_cdc3_valid /tb_SDAOISL10Gto10G_top/grp6_rs_hdr_dv /tb_SDAOISL10Gto10G_top/grp6_rs_pld_dv
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp6_rx_preamble_72b /tb_SDAOISL10Gto10G_top/grp6_rs_hdr_data /tb_SDAOISL10Gto10G_top/grp6_rs_pld_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/lpc_completed_bursts /tb_SDAOISL10Gto10G_top/lpc_intra_burst_gap_cnt /tb_SDAOISL10Gto10G_top/grp6_lpc_repaired_bits /tb_SDAOISL10Gto10G_top/grp6_rs_repaired_syms /tb_SDAOISL10Gto10G_top/grp6_rs_pld_byte_cnt
+add_wave_divider "GRP 7: RX CDC 4, Deframer CRC-16/32, Closed-Loop ARQ & MGMT 5000km"
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/grp7_rx_frame_str
+add_wave /tb_SDAOISL10Gto10G_top/grp7_hdr_check_done /tb_SDAOISL10Gto10G_top/grp7_hdr_crc16_ok /tb_SDAOISL10Gto10G_top/grp7_pld_check_done /tb_SDAOISL10Gto10G_top/grp7_pld_crc32_ok /tb_SDAOISL10Gto10G_top/grp7_arq_fb_valid /tb_SDAOISL10Gto10G_top/grp7_arq_fb_ack /tb_SDAOISL10Gto10G_top/grp7_mgmt_valid
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp7_rx_txfn /tb_SDAOISL10Gto10G_top/grp7_arq_fb_rxfn /tb_SDAOISL10Gto10G_top/rx_hdr_crc_pass_cnt /tb_SDAOISL10Gto10G_top/rx_hdr_crc_fail_cnt /tb_SDAOISL10Gto10G_top/rx_pld_crc_pass_cnt /tb_SDAOISL10Gto10G_top/rx_pld_crc_fail_cnt /tb_SDAOISL10Gto10G_top/rx_idle_frame_cnt /tb_SDAOISL10Gto10G_top/rx_data_frame_cnt /tb_SDAOISL10Gto10G_top/mgmt_valid_event_cnt /tb_SDAOISL10Gto10G_top/mgmt_range_mismatch_cnt
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/mgmt_captured_range
+add_wave_divider "GRP 8: RX Ethernet Reassembly (2x502W) & PC 2 10G XGMII Egress (2x2000B MAC)"
+add_wave /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_valid /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_data /tb_SDAOISL10Gto10G_top/pc2_xgmii_txd /tb_SDAOISL10Gto10G_top/pc2_xgmii_txc
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/reasm_pkt_502_cnt /tb_SDAOISL10Gto10G_top/scb_matched_words /tb_SDAOISL10Gto10G_top/xgmii_pkt_completed_cnt /tb_SDAOISL10Gto10G_top/xgmii_mac_words_ok /tb_SDAOISL10Gto10G_top/xgmii_mac_word_errors /tb_SDAOISL10Gto10G_top/xgmii_ctrl_errors /tb_SDAOISL10Gto10G_top/xgmii_min3_idle_verified_pkts /tb_SDAOISL10Gto10G_top/inter_pkt1_to_pkt2_idle_cycles
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/xgmii_captured_ascii
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/xgmii_captured_fcs
+run all
+close_sim -force
+set_property top tb_SDAOISL10Gto10G_top [get_filesets sim_1]
+launch_simulation
+source tb_SDAOISL10Gto10G_top.tcl
+remove_wave [get_waves *]
+add_wave_divider "1. Ingress Packet Gen & Segmentation (1900, 100, 1900, 100B)"
+add_wave /tb_SDAOISL10Gto10G_top/clk_tx /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_valid /tb_SDAOISL10Gto10G_top/grp1_seg_valid /tb_SDAOISL10Gto10G_top/grp1_seg_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_data /tb_SDAOISL10Gto10G_top/grp1_seg_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp1_seg_active_bytes /tb_SDAOISL10Gto10G_top/seg_completed_cnt /tb_SDAOISL10Gto10G_top/seg_size_mismatch_cnt
+add_wave_divider "2. TX Framer, Error Injector, GTH Lock & RX FEC Repair (LPC + RS)"
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/grp2_tx_frame_str
+add_wave /tb_SDAOISL10Gto10G_top/gth_link_up /tb_SDAOISL10Gto10G_top/rx_block_locked /tb_SDAOISL10Gto10G_top/rx_preamble_locked /tb_SDAOISL10Gto10G_top/grp5_rx_fso_valid
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp5_rx_fso_data /tb_SDAOISL10Gto10G_top/grp6_rx_preamble_72b
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp4_corrupted_words /tb_SDAOISL10Gto10G_top/grp6_lpc_repaired_bits /tb_SDAOISL10Gto10G_top/grp6_rs_repaired_syms /tb_SDAOISL10Gto10G_top/rx_fso_valid_words_total /tb_SDAOISL10Gto10G_top/rx_fso_valid_pause_events /tb_SDAOISL10Gto10G_top/lpc_completed_bursts /tb_SDAOISL10Gto10G_top/lpc_intra_burst_gap_cnt
+add_wave_divider "3. RX Deframer: Event-Driven CRCs, Closed-Loop ARQ, IDLE & MGMT 5000km"
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/grp7_rx_frame_str
+add_wave /tb_SDAOISL10Gto10G_top/grp7_hdr_check_done /tb_SDAOISL10Gto10G_top/grp7_hdr_crc16_ok /tb_SDAOISL10Gto10G_top/grp7_pld_check_done /tb_SDAOISL10Gto10G_top/grp7_pld_crc32_ok /tb_SDAOISL10Gto10G_top/grp7_arq_fb_valid /tb_SDAOISL10Gto10G_top/grp7_arq_fb_ack /tb_SDAOISL10Gto10G_top/grp7_mgmt_valid
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/mgmt_captured_range
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp7_rx_txfn /tb_SDAOISL10Gto10G_top/rx_hdr_crc_pass_cnt /tb_SDAOISL10Gto10G_top/rx_hdr_crc_fail_cnt /tb_SDAOISL10Gto10G_top/rx_pld_crc_pass_cnt /tb_SDAOISL10Gto10G_top/rx_pld_crc_fail_cnt /tb_SDAOISL10Gto10G_top/tx_idle_frame_cnt /tb_SDAOISL10Gto10G_top/rx_idle_frame_cnt /tb_SDAOISL10Gto10G_top/mgmt_valid_event_cnt
+add_wave_divider "4. Reassembly (2x502W) & Post-Backend XGMII Egress (2x2000B MAC)"
+add_wave /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_valid /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_data /tb_SDAOISL10Gto10G_top/pc2_xgmii_txd /tb_SDAOISL10Gto10G_top/pc2_xgmii_txc
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/reasm_pkt_502_cnt /tb_SDAOISL10Gto10G_top/scb_matched_words /tb_SDAOISL10Gto10G_top/xgmii_pkt_completed_cnt /tb_SDAOISL10Gto10G_top/xgmii_mac_words_ok /tb_SDAOISL10Gto10G_top/xgmii_mac_word_errors /tb_SDAOISL10Gto10G_top/xgmii_ctrl_errors /tb_SDAOISL10Gto10G_top/xgmii_min3_idle_verified_pkts /tb_SDAOISL10Gto10G_top/inter_pkt1_to_pkt2_idle_cycles
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/xgmii_captured_ascii
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/xgmii_captured_fcs
+run all
+close_sim -force
+set_property top tb_SDAOISL10Gto10G_top [get_filesets sim_1]
+launch_simulation
+source tb_SDAOISL10Gto10G_top.tcl
+remove_wave [get_waves *]
+add_wave_divider "1. Ingress Packet Gen & Segmentation (1900, 100, 1900, 100B)"
+add_wave /tb_SDAOISL10Gto10G_top/clk_tx /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_valid /tb_SDAOISL10Gto10G_top/grp1_seg_valid /tb_SDAOISL10Gto10G_top/grp1_seg_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_data /tb_SDAOISL10Gto10G_top/grp1_seg_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp1_seg_active_bytes /tb_SDAOISL10Gto10G_top/seg_completed_cnt /tb_SDAOISL10Gto10G_top/seg_size_mismatch_cnt
+add_wave_divider "2. TX Framer, Error Injector, GTH Lock & RX FEC Repair (LPC + RS)"
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/grp2_tx_frame_str
+add_wave /tb_SDAOISL10Gto10G_top/gth_link_up /tb_SDAOISL10Gto10G_top/rx_block_locked /tb_SDAOISL10Gto10G_top/rx_preamble_locked /tb_SDAOISL10Gto10G_top/grp5_rx_fso_valid
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp5_rx_fso_data /tb_SDAOISL10Gto10G_top/grp6_rx_preamble_72b
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp4_corrupted_words /tb_SDAOISL10Gto10G_top/grp6_lpc_repaired_bits /tb_SDAOISL10Gto10G_top/grp6_rs_repaired_syms /tb_SDAOISL10Gto10G_top/rx_fso_valid_words_total /tb_SDAOISL10Gto10G_top/rx_fso_valid_pause_events /tb_SDAOISL10Gto10G_top/lpc_completed_bursts /tb_SDAOISL10Gto10G_top/lpc_intra_burst_gap_cnt
+add_wave_divider "3. RX Deframer: Event-Driven CRCs, Closed-Loop ARQ, IDLE & MGMT 5000km"
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/grp7_rx_frame_str
+add_wave /tb_SDAOISL10Gto10G_top/grp7_hdr_check_done /tb_SDAOISL10Gto10G_top/grp7_hdr_crc16_ok /tb_SDAOISL10Gto10G_top/grp7_pld_check_done /tb_SDAOISL10Gto10G_top/grp7_pld_crc32_ok /tb_SDAOISL10Gto10G_top/grp7_arq_fb_valid /tb_SDAOISL10Gto10G_top/grp7_arq_fb_ack /tb_SDAOISL10Gto10G_top/grp7_mgmt_valid
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/mgmt_captured_range
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp7_rx_txfn /tb_SDAOISL10Gto10G_top/rx_hdr_crc_pass_cnt /tb_SDAOISL10Gto10G_top/rx_hdr_crc_fail_cnt /tb_SDAOISL10Gto10G_top/rx_pld_crc_pass_cnt /tb_SDAOISL10Gto10G_top/rx_pld_crc_fail_cnt /tb_SDAOISL10Gto10G_top/tx_idle_frame_cnt /tb_SDAOISL10Gto10G_top/rx_idle_frame_cnt /tb_SDAOISL10Gto10G_top/mgmt_valid_event_cnt
+add_wave_divider "4. Reassembly (2x502W) & Post-Backend XGMII Egress (2x2000B MAC)"
+add_wave /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_valid /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_data /tb_SDAOISL10Gto10G_top/pc2_xgmii_txd /tb_SDAOISL10Gto10G_top/pc2_xgmii_txc
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/reasm_pkt_502_cnt /tb_SDAOISL10Gto10G_top/scb_matched_words /tb_SDAOISL10Gto10G_top/xgmii_pkt_completed_cnt /tb_SDAOISL10Gto10G_top/xgmii_mac_words_ok /tb_SDAOISL10Gto10G_top/xgmii_mac_word_errors /tb_SDAOISL10Gto10G_top/xgmii_ctrl_errors /tb_SDAOISL10Gto10G_top/xgmii_min3_idle_verified_pkts /tb_SDAOISL10Gto10G_top/inter_pkt1_to_pkt2_idle_cycles
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/xgmii_captured_ascii
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/xgmii_captured_fcs
+run all
+close_sim -force
+set_property top tb_SDAOISL10Gto10G_top [get_filesets sim_1]
+launch_simulation
+source tb_SDAOISL10Gto10G_top.tcl
+remove_wave [get_waves *]
+add_wave_divider "1. Ingress Packet Gen & Segmentation (1900, 100, 1900, 100B)"
+add_wave /tb_SDAOISL10Gto10G_top/clk_tx /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_valid /tb_SDAOISL10Gto10G_top/grp1_seg_valid /tb_SDAOISL10Gto10G_top/grp1_seg_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_data /tb_SDAOISL10Gto10G_top/grp1_seg_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp1_seg_active_bytes /tb_SDAOISL10Gto10G_top/seg_completed_cnt /tb_SDAOISL10Gto10G_top/seg_size_mismatch_cnt
+add_wave_divider "2. TX Framer, Error Injector, GTH Lock & RX FEC Repair (LPC + RS)"
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/grp2_tx_frame_str
+add_wave /tb_SDAOISL10Gto10G_top/gth_link_up /tb_SDAOISL10Gto10G_top/rx_block_locked /tb_SDAOISL10Gto10G_top/rx_preamble_locked /tb_SDAOISL10Gto10G_top/grp5_rx_fso_valid
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp5_rx_fso_data /tb_SDAOISL10Gto10G_top/grp6_rx_preamble_72b
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp4_corrupted_words /tb_SDAOISL10Gto10G_top/grp6_lpc_repaired_bits /tb_SDAOISL10Gto10G_top/grp6_rs_repaired_syms /tb_SDAOISL10Gto10G_top/rx_fso_valid_words_total /tb_SDAOISL10Gto10G_top/rx_fso_valid_pause_events /tb_SDAOISL10Gto10G_top/lpc_completed_bursts /tb_SDAOISL10Gto10G_top/lpc_intra_burst_gap_cnt
+add_wave_divider "3. RX Deframer: Event-Driven CRCs, Closed-Loop ARQ, IDLE & MGMT 5000km"
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/grp7_rx_frame_str
+add_wave /tb_SDAOISL10Gto10G_top/grp7_hdr_check_done /tb_SDAOISL10Gto10G_top/grp7_hdr_crc16_ok /tb_SDAOISL10Gto10G_top/grp7_pld_check_done /tb_SDAOISL10Gto10G_top/grp7_pld_crc32_ok /tb_SDAOISL10Gto10G_top/grp7_arq_fb_valid /tb_SDAOISL10Gto10G_top/grp7_arq_fb_ack /tb_SDAOISL10Gto10G_top/grp7_mgmt_valid
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/mgmt_captured_range
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp7_rx_txfn /tb_SDAOISL10Gto10G_top/rx_hdr_crc_pass_cnt /tb_SDAOISL10Gto10G_top/rx_hdr_crc_fail_cnt /tb_SDAOISL10Gto10G_top/rx_pld_crc_pass_cnt /tb_SDAOISL10Gto10G_top/rx_pld_crc_fail_cnt /tb_SDAOISL10Gto10G_top/tx_idle_frame_cnt /tb_SDAOISL10Gto10G_top/rx_idle_frame_cnt /tb_SDAOISL10Gto10G_top/mgmt_valid_event_cnt
+add_wave_divider "4. Reassembly (2x502W) & Post-Backend XGMII Egress (2x2000B MAC)"
+add_wave /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_valid /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_data /tb_SDAOISL10Gto10G_top/pc2_xgmii_txd /tb_SDAOISL10Gto10G_top/pc2_xgmii_txc
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/reasm_pkt_502_cnt /tb_SDAOISL10Gto10G_top/scb_matched_words /tb_SDAOISL10Gto10G_top/xgmii_pkt_completed_cnt /tb_SDAOISL10Gto10G_top/xgmii_mac_words_ok /tb_SDAOISL10Gto10G_top/xgmii_mac_word_errors /tb_SDAOISL10Gto10G_top/xgmii_ctrl_errors /tb_SDAOISL10Gto10G_top/xgmii_min3_idle_verified_pkts /tb_SDAOISL10Gto10G_top/inter_pkt1_to_pkt2_idle_cycles
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/xgmii_captured_ascii
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/xgmii_captured_fcs
+run all
+puts [format "MODE=%d | InjectedErrWords=%d | LPC_RepairedBits=%d | RS_RepairedSyms=%d" [get_value -radix unsigned /tb_SDAOISL10Gto10G_top/CH_ERROR_MODE] [get_value -radix unsigned /tb_SDAOISL10Gto10G_top/grp4_corrupted_words] [get_value -radix unsigned /tb_SDAOISL10Gto10G_top/grp6_lpc_repaired_bits] [get_value -radix unsigned /tb_SDAOISL10Gto10G_top/grp6_rs_repaired_syms]]
+close_sim -force
+set_property top tb_SDAOISL10Gto10G_top [get_filesets sim_1]
+launch_simulation
+source tb_SDAOISL10Gto10G_top.tcl
+remove_wave [get_waves *]
+add_wave_divider "GRP 1: PC 1 Ingress Packet Gen & 1900B/100B Segmentation (clk_tx)"
+add_wave /tb_SDAOISL10Gto10G_top/clk_tx /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_valid /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_last /tb_SDAOISL10Gto10G_top/grp1_seg_valid /tb_SDAOISL10Gto10G_top/grp1_seg_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_data /tb_SDAOISL10Gto10G_top/grp1_seg_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp1_pc1_byte_cnt /tb_SDAOISL10Gto10G_top/gen_pkt_completed_cnt /tb_SDAOISL10Gto10G_top/grp1_seg_active_bytes /tb_SDAOISL10Gto10G_top/seg_completed_cnt /tb_SDAOISL10Gto10G_top/seg_size_mismatch_cnt
+add_wave_divider "GRP 2: TX FSO Framer (16B Header + 1912B Payload: IDLE, DAT1, DAT2, MGMT)"
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/grp2_tx_frame_str
+add_wave /tb_SDAOISL10Gto10G_top/grp2_hdr_valid /tb_SDAOISL10Gto10G_top/grp2_pld_valid /tb_SDAOISL10Gto10G_top/grp2_pld_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp2_hdr_data /tb_SDAOISL10Gto10G_top/grp2_pld_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp2_tx_txfn /tb_SDAOISL10Gto10G_top/grp2_hdr_byte_cnt /tb_SDAOISL10Gto10G_top/grp2_pld_byte_cnt /tb_SDAOISL10Gto10G_top/tx_idle_frame_cnt /tb_SDAOISL10Gto10G_top/tx_data_frame_cnt /tb_SDAOISL10Gto10G_top/tx_mgmt_frame_cnt
+add_wave_divider "GRP 3: TX CDC 1 & 200 MHz FEC Encoder (RS + Scrambler + LPC)"
+add_wave /tb_SDAOISL10Gto10G_top/clk_200m /tb_SDAOISL10Gto10G_top/grp3_cdc1_hdr_dv /tb_SDAOISL10Gto10G_top/grp3_cdc1_pld_dv /tb_SDAOISL10Gto10G_top/grp3_scr_dv /tb_SDAOISL10Gto10G_top/grp3_lpc_dv
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp3_cdc1_hdr_data /tb_SDAOISL10Gto10G_top/grp3_cdc1_pld_data /tb_SDAOISL10Gto10G_top/grp3_scr_data /tb_SDAOISL10Gto10G_top/grp3_lpc_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp3_scr_byte_cnt /tb_SDAOISL10Gto10G_top/grp3_lpc_byte_cnt
+add_wave_divider "GRP 4: TX Gearbox 128, CDC 2 & Channel Error Injector"
+add_wave /tb_SDAOISL10Gto10G_top/grp4_gb128_valid /tb_SDAOISL10Gto10G_top/grp4_cdc2_valid /tb_SDAOISL10Gto10G_top/grp4_tx_fso_valid
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp4_preamble_72b /tb_SDAOISL10Gto10G_top/grp4_tx_fso_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp4_tx_byte_cnt /tb_SDAOISL10Gto10G_top/grp4_tx_frame_id /tb_SDAOISL10Gto10G_top/grp4_corrupted_words
+add_wave_divider "GRP 5: GTH 64B/66B Optical Loopback & RX Elastic Pause Telemetry (clk_rx)"
+add_wave /tb_SDAOISL10Gto10G_top/clk_rx /tb_SDAOISL10Gto10G_top/gth_link_up /tb_SDAOISL10Gto10G_top/rx_block_locked /tb_SDAOISL10Gto10G_top/grp5_rx_fso_valid
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp5_rx_fso_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp5_rx_byte_cnt /tb_SDAOISL10Gto10G_top/grp5_rx_frame_id /tb_SDAOISL10Gto10G_top/rx_fso_valid_words_total /tb_SDAOISL10Gto10G_top/rx_fso_valid_pause_events /tb_SDAOISL10Gto10G_top/rx_fso_valid_pause_cycles
+add_wave_divider "GRP 6: RX CDC 3 & 200 MHz FEC Decoder (Demux 128, LPC Repair, RS Repair)"
+add_wave /tb_SDAOISL10Gto10G_top/rx_preamble_locked /tb_SDAOISL10Gto10G_top/grp6_cdc3_valid /tb_SDAOISL10Gto10G_top/grp6_rs_hdr_dv /tb_SDAOISL10Gto10G_top/grp6_rs_pld_dv
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp6_rx_preamble_72b /tb_SDAOISL10Gto10G_top/grp6_rs_hdr_data /tb_SDAOISL10Gto10G_top/grp6_rs_pld_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/lpc_completed_bursts /tb_SDAOISL10Gto10G_top/lpc_intra_burst_gap_cnt /tb_SDAOISL10Gto10G_top/grp6_lpc_repaired_bits /tb_SDAOISL10Gto10G_top/grp6_rs_repaired_syms /tb_SDAOISL10Gto10G_top/grp6_rs_pld_byte_cnt
+add_wave_divider "GRP 7: RX CDC 4, Deframer CRC-16/32, Closed-Loop ARQ & MGMT 5000km"
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/grp7_rx_frame_str
+add_wave /tb_SDAOISL10Gto10G_top/grp7_hdr_check_done /tb_SDAOISL10Gto10G_top/grp7_hdr_crc16_ok /tb_SDAOISL10Gto10G_top/grp7_pld_check_done /tb_SDAOISL10Gto10G_top/grp7_pld_crc32_ok /tb_SDAOISL10Gto10G_top/grp7_arq_fb_valid /tb_SDAOISL10Gto10G_top/grp7_arq_fb_ack /tb_SDAOISL10Gto10G_top/grp7_mgmt_valid
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp7_rx_txfn /tb_SDAOISL10Gto10G_top/grp7_arq_fb_rxfn /tb_SDAOISL10Gto10G_top/rx_hdr_crc_pass_cnt /tb_SDAOISL10Gto10G_top/rx_hdr_crc_fail_cnt /tb_SDAOISL10Gto10G_top/rx_pld_crc_pass_cnt /tb_SDAOISL10Gto10G_top/rx_pld_crc_fail_cnt /tb_SDAOISL10Gto10G_top/rx_idle_frame_cnt /tb_SDAOISL10Gto10G_top/rx_data_frame_cnt /tb_SDAOISL10Gto10G_top/mgmt_valid_event_cnt /tb_SDAOISL10Gto10G_top/mgmt_range_mismatch_cnt
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/mgmt_captured_range
+add_wave_divider "GRP 8: RX Ethernet Reassembly (2x502W) & PC 2 10G XGMII Egress (2x2000B MAC)"
+add_wave /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_valid /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_data /tb_SDAOISL10Gto10G_top/pc2_xgmii_txd /tb_SDAOISL10Gto10G_top/pc2_xgmii_txc
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/reasm_pkt_502_cnt /tb_SDAOISL10Gto10G_top/scb_matched_words /tb_SDAOISL10Gto10G_top/xgmii_pkt_completed_cnt /tb_SDAOISL10Gto10G_top/xgmii_mac_words_ok /tb_SDAOISL10Gto10G_top/xgmii_mac_word_errors /tb_SDAOISL10Gto10G_top/xgmii_ctrl_errors /tb_SDAOISL10Gto10G_top/xgmii_min3_idle_verified_pkts /tb_SDAOISL10Gto10G_top/inter_pkt1_to_pkt2_idle_cycles
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/xgmii_captured_ascii
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/xgmii_captured_fcs
+run all
+close_sim
+launch_simulation
+launch_simulation
+source tb_SDAOISL10Gto10G_top.tcl
+close_sim -force
+set_property top tb_SDAOISL10Gto10G_top [get_filesets sim_1]
+launch_simulation
+source tb_SDAOISL10Gto10G_top.tcl
+remove_wave [get_waves *]
+add_wave_divider "GRP 1: PC 1 Ingress Packet Gen & 1900B/100B Segmentation (clk_tx)"
+add_wave /tb_SDAOISL10Gto10G_top/clk_tx /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_valid /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_last /tb_SDAOISL10Gto10G_top/grp1_seg_valid /tb_SDAOISL10Gto10G_top/grp1_seg_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_data /tb_SDAOISL10Gto10G_top/grp1_seg_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp1_pc1_byte_cnt /tb_SDAOISL10Gto10G_top/gen_pkt_completed_cnt /tb_SDAOISL10Gto10G_top/grp1_seg_active_bytes /tb_SDAOISL10Gto10G_top/seg_completed_cnt /tb_SDAOISL10Gto10G_top/seg_size_mismatch_cnt
+add_wave_divider "GRP 2: TX FSO Framer (16B Header + 1912B Payload: IDLE, DAT1, DAT2, MGMT)"
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/grp2_tx_frame_str
+add_wave /tb_SDAOISL10Gto10G_top/grp2_hdr_valid /tb_SDAOISL10Gto10G_top/grp2_pld_valid /tb_SDAOISL10Gto10G_top/grp2_pld_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp2_hdr_data /tb_SDAOISL10Gto10G_top/grp2_pld_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp2_tx_txfn /tb_SDAOISL10Gto10G_top/grp2_hdr_byte_cnt /tb_SDAOISL10Gto10G_top/grp2_pld_byte_cnt /tb_SDAOISL10Gto10G_top/tx_idle_frame_cnt /tb_SDAOISL10Gto10G_top/tx_data_frame_cnt /tb_SDAOISL10Gto10G_top/tx_mgmt_frame_cnt
+add_wave_divider "GRP 3: TX CDC 1 & 200 MHz FEC Encoder (RS + Scrambler + LPC)"
+add_wave /tb_SDAOISL10Gto10G_top/clk_200m /tb_SDAOISL10Gto10G_top/grp3_cdc1_hdr_dv /tb_SDAOISL10Gto10G_top/grp3_cdc1_pld_dv /tb_SDAOISL10Gto10G_top/grp3_scr_dv /tb_SDAOISL10Gto10G_top/grp3_lpc_dv
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp3_cdc1_hdr_data /tb_SDAOISL10Gto10G_top/grp3_cdc1_pld_data /tb_SDAOISL10Gto10G_top/grp3_scr_data /tb_SDAOISL10Gto10G_top/grp3_lpc_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp3_scr_byte_cnt /tb_SDAOISL10Gto10G_top/grp3_lpc_byte_cnt
+add_wave_divider "GRP 4: TX Gearbox 128, CDC 2 & Channel Error Injector"
+add_wave /tb_SDAOISL10Gto10G_top/grp4_gb128_valid /tb_SDAOISL10Gto10G_top/grp4_cdc2_valid /tb_SDAOISL10Gto10G_top/grp4_tx_fso_valid
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp4_preamble_72b /tb_SDAOISL10Gto10G_top/grp4_tx_fso_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp4_tx_byte_cnt /tb_SDAOISL10Gto10G_top/grp4_tx_frame_id /tb_SDAOISL10Gto10G_top/grp4_corrupted_words
+add_wave_divider "GRP 5: GTH 64B/66B Optical Loopback & RX Elastic Pause Telemetry (clk_rx)"
+add_wave /tb_SDAOISL10Gto10G_top/clk_rx /tb_SDAOISL10Gto10G_top/gth_link_up /tb_SDAOISL10Gto10G_top/rx_block_locked /tb_SDAOISL10Gto10G_top/grp5_rx_fso_valid
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp5_rx_fso_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp5_rx_byte_cnt /tb_SDAOISL10Gto10G_top/grp5_rx_frame_id /tb_SDAOISL10Gto10G_top/rx_fso_valid_words_total /tb_SDAOISL10Gto10G_top/rx_fso_valid_pause_events /tb_SDAOISL10Gto10G_top/rx_fso_valid_pause_cycles
+add_wave_divider "GRP 6: RX CDC 3 & 200 MHz FEC Decoder (Demux 128, LPC Repair, RS Repair)"
+add_wave /tb_SDAOISL10Gto10G_top/rx_preamble_locked /tb_SDAOISL10Gto10G_top/grp6_cdc3_valid /tb_SDAOISL10Gto10G_top/grp6_rs_hdr_dv /tb_SDAOISL10Gto10G_top/grp6_rs_pld_dv
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp6_rx_preamble_72b /tb_SDAOISL10Gto10G_top/grp6_rs_hdr_data /tb_SDAOISL10Gto10G_top/grp6_rs_pld_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/lpc_completed_bursts /tb_SDAOISL10Gto10G_top/lpc_intra_burst_gap_cnt /tb_SDAOISL10Gto10G_top/grp6_lpc_repaired_bits /tb_SDAOISL10Gto10G_top/grp6_rs_repaired_syms /tb_SDAOISL10Gto10G_top/grp6_rs_pld_byte_cnt
+add_wave_divider "GRP 7: RX CDC 4, Deframer CRC-16/32, Closed-Loop ARQ & MGMT 5000km"
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/grp7_rx_frame_str
+add_wave /tb_SDAOISL10Gto10G_top/grp7_hdr_check_done /tb_SDAOISL10Gto10G_top/grp7_hdr_crc16_ok /tb_SDAOISL10Gto10G_top/grp7_pld_check_done /tb_SDAOISL10Gto10G_top/grp7_pld_crc32_ok /tb_SDAOISL10Gto10G_top/grp7_arq_fb_valid /tb_SDAOISL10Gto10G_top/grp7_arq_fb_ack /tb_SDAOISL10Gto10G_top/grp7_mgmt_valid
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp7_rx_txfn /tb_SDAOISL10Gto10G_top/grp7_arq_fb_rxfn /tb_SDAOISL10Gto10G_top/rx_hdr_crc_pass_cnt /tb_SDAOISL10Gto10G_top/rx_hdr_crc_fail_cnt /tb_SDAOISL10Gto10G_top/rx_pld_crc_pass_cnt /tb_SDAOISL10Gto10G_top/rx_pld_crc_fail_cnt /tb_SDAOISL10Gto10G_top/rx_idle_frame_cnt /tb_SDAOISL10Gto10G_top/rx_data_frame_cnt /tb_SDAOISL10Gto10G_top/mgmt_valid_event_cnt /tb_SDAOISL10Gto10G_top/mgmt_range_mismatch_cnt
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/mgmt_captured_range
+add_wave_divider "GRP 8: RX Ethernet Reassembly (2x502W) & PC 2 10G XGMII Egress (2x2000B MAC)"
+add_wave /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_valid /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_data /tb_SDAOISL10Gto10G_top/pc2_xgmii_txd /tb_SDAOISL10Gto10G_top/pc2_xgmii_txc
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/reasm_pkt_502_cnt /tb_SDAOISL10Gto10G_top/scb_matched_words /tb_SDAOISL10Gto10G_top/xgmii_pkt_completed_cnt /tb_SDAOISL10Gto10G_top/xgmii_mac_words_ok /tb_SDAOISL10Gto10G_top/xgmii_mac_word_errors /tb_SDAOISL10Gto10G_top/xgmii_ctrl_errors /tb_SDAOISL10Gto10G_top/xgmii_min3_idle_verified_pkts /tb_SDAOISL10Gto10G_top/inter_pkt1_to_pkt2_idle_cycles
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/xgmii_captured_ascii
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/xgmii_captured_fcs
+run all
+close_sim -force
+set_property top tb_SDAOISL10Gto10G_top [get_filesets sim_1]
+launch_simulation
+source tb_SDAOISL10Gto10G_top.tcl
+remove_wave [get_waves *]
+add_wave_divider "GRP 1: PC 1 Ingress Packet Gen & 1900B/100B Segmentation (clk_tx)"
+add_wave /tb_SDAOISL10Gto10G_top/clk_tx /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_valid /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_last /tb_SDAOISL10Gto10G_top/grp1_seg_valid /tb_SDAOISL10Gto10G_top/grp1_seg_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_data /tb_SDAOISL10Gto10G_top/grp1_seg_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp1_pc1_byte_cnt /tb_SDAOISL10Gto10G_top/gen_pkt_completed_cnt /tb_SDAOISL10Gto10G_top/grp1_seg_active_bytes /tb_SDAOISL10Gto10G_top/seg_completed_cnt /tb_SDAOISL10Gto10G_top/seg_size_mismatch_cnt
+add_wave_divider "GRP 2: TX FSO Framer (16B Header + 1912B Payload: IDLE, DAT1, DAT2, MGMT)"
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/grp2_tx_frame_str
+add_wave /tb_SDAOISL10Gto10G_top/grp2_hdr_valid /tb_SDAOISL10Gto10G_top/grp2_pld_valid /tb_SDAOISL10Gto10G_top/grp2_pld_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp2_hdr_data /tb_SDAOISL10Gto10G_top/grp2_pld_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp2_tx_txfn /tb_SDAOISL10Gto10G_top/grp2_hdr_byte_cnt /tb_SDAOISL10Gto10G_top/grp2_pld_byte_cnt /tb_SDAOISL10Gto10G_top/tx_idle_frame_cnt /tb_SDAOISL10Gto10G_top/tx_data_frame_cnt /tb_SDAOISL10Gto10G_top/tx_mgmt_frame_cnt
+add_wave_divider "GRP 3: TX CDC 1 & 200 MHz FEC Encoder (RS + Scrambler + LPC)"
+add_wave /tb_SDAOISL10Gto10G_top/clk_200m /tb_SDAOISL10Gto10G_top/grp3_cdc1_hdr_dv /tb_SDAOISL10Gto10G_top/grp3_cdc1_pld_dv /tb_SDAOISL10Gto10G_top/grp3_scr_dv /tb_SDAOISL10Gto10G_top/grp3_lpc_dv
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp3_cdc1_hdr_data /tb_SDAOISL10Gto10G_top/grp3_cdc1_pld_data /tb_SDAOISL10Gto10G_top/grp3_scr_data /tb_SDAOISL10Gto10G_top/grp3_lpc_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp3_scr_byte_cnt /tb_SDAOISL10Gto10G_top/grp3_lpc_byte_cnt
+add_wave_divider "GRP 4: TX Gearbox 128, CDC 2 & Channel Error Injector"
+add_wave /tb_SDAOISL10Gto10G_top/grp4_gb128_valid /tb_SDAOISL10Gto10G_top/grp4_cdc2_valid /tb_SDAOISL10Gto10G_top/grp4_tx_fso_valid
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp4_preamble_72b /tb_SDAOISL10Gto10G_top/grp4_tx_fso_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp4_tx_byte_cnt /tb_SDAOISL10Gto10G_top/grp4_tx_frame_id /tb_SDAOISL10Gto10G_top/grp4_corrupted_words
+add_wave_divider "GRP 5: GTH 64B/66B Optical Loopback & RX Elastic Pause Telemetry (clk_rx)"
+add_wave /tb_SDAOISL10Gto10G_top/clk_rx /tb_SDAOISL10Gto10G_top/gth_link_up /tb_SDAOISL10Gto10G_top/rx_block_locked /tb_SDAOISL10Gto10G_top/grp5_rx_fso_valid
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp5_rx_fso_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp5_rx_byte_cnt /tb_SDAOISL10Gto10G_top/grp5_rx_frame_id /tb_SDAOISL10Gto10G_top/rx_fso_valid_words_total /tb_SDAOISL10Gto10G_top/rx_fso_valid_pause_events /tb_SDAOISL10Gto10G_top/rx_fso_valid_pause_cycles
+add_wave_divider "GRP 6: RX CDC 3 & 200 MHz FEC Decoder (Demux 128, LPC Repair, RS Repair)"
+add_wave /tb_SDAOISL10Gto10G_top/rx_preamble_locked /tb_SDAOISL10Gto10G_top/grp6_cdc3_valid /tb_SDAOISL10Gto10G_top/grp6_rs_hdr_dv /tb_SDAOISL10Gto10G_top/grp6_rs_pld_dv
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp6_rx_preamble_72b /tb_SDAOISL10Gto10G_top/grp6_rs_hdr_data /tb_SDAOISL10Gto10G_top/grp6_rs_pld_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/lpc_completed_bursts /tb_SDAOISL10Gto10G_top/lpc_intra_burst_gap_cnt /tb_SDAOISL10Gto10G_top/grp6_lpc_repaired_bits /tb_SDAOISL10Gto10G_top/grp6_rs_repaired_syms /tb_SDAOISL10Gto10G_top/grp6_rs_pld_byte_cnt
+add_wave_divider "GRP 7: RX CDC 4, Deframer CRC-16/32, Closed-Loop ARQ & MGMT 5000km"
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/grp7_rx_frame_str
+add_wave /tb_SDAOISL10Gto10G_top/grp7_hdr_check_done /tb_SDAOISL10Gto10G_top/grp7_hdr_crc16_ok /tb_SDAOISL10Gto10G_top/grp7_pld_check_done /tb_SDAOISL10Gto10G_top/grp7_pld_crc32_ok /tb_SDAOISL10Gto10G_top/grp7_arq_fb_valid /tb_SDAOISL10Gto10G_top/grp7_arq_fb_ack /tb_SDAOISL10Gto10G_top/grp7_mgmt_valid
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp7_rx_txfn /tb_SDAOISL10Gto10G_top/grp7_arq_fb_rxfn /tb_SDAOISL10Gto10G_top/rx_hdr_crc_pass_cnt /tb_SDAOISL10Gto10G_top/rx_hdr_crc_fail_cnt /tb_SDAOISL10Gto10G_top/rx_pld_crc_pass_cnt /tb_SDAOISL10Gto10G_top/rx_pld_crc_fail_cnt /tb_SDAOISL10Gto10G_top/rx_idle_frame_cnt /tb_SDAOISL10Gto10G_top/rx_data_frame_cnt /tb_SDAOISL10Gto10G_top/mgmt_valid_event_cnt /tb_SDAOISL10Gto10G_top/mgmt_range_mismatch_cnt
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/mgmt_captured_range
+add_wave_divider "GRP 8: RX Ethernet Reassembly (2x502W) & PC 2 10G XGMII Egress (2x2000B MAC)"
+add_wave /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_valid /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_data /tb_SDAOISL10Gto10G_top/pc2_xgmii_txd /tb_SDAOISL10Gto10G_top/pc2_xgmii_txc
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/reasm_pkt_502_cnt /tb_SDAOISL10Gto10G_top/scb_matched_words /tb_SDAOISL10Gto10G_top/xgmii_pkt_completed_cnt /tb_SDAOISL10Gto10G_top/xgmii_mac_words_ok /tb_SDAOISL10Gto10G_top/xgmii_mac_word_errors /tb_SDAOISL10Gto10G_top/xgmii_ctrl_errors /tb_SDAOISL10Gto10G_top/xgmii_min3_idle_verified_pkts /tb_SDAOISL10Gto10G_top/inter_pkt1_to_pkt2_idle_cycles
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/xgmii_captured_ascii
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/xgmii_captured_fcs
+run all
+puts [format "target_inj_corrupted_frames=%d (exp 5) | clean_retx5=%d (exp 1) | leak=%d (exp 0) | fso_seq=%d,%d,%d,%d | ooo_cnt=%d | mode2_ok=%d" [get_value -radix unsigned /tb_SDAOISL10Gto10G_top/target_inj_corrupted_frames] [get_value -radix unsigned /tb_SDAOISL10Gto10G_top/target_inj_clean_retx5_ok] [get_value -radix unsigned /tb_SDAOISL10Gto10G_top/non_target_inj_leak_err] [get_value -radix unsigned {/tb_SDAOISL10Gto10G_top/defr_drained_fso_seq[0]}] [get_value -radix unsigned {/tb_SDAOISL10Gto10G_top/defr_drained_fso_seq[1]}] [get_value -radix unsigned {/tb_SDAOISL10Gto10G_top/defr_drained_fso_seq[2]}] [get_value -radix unsigned {/tb_SDAOISL10Gto10G_top/defr_drained_fso_seq[3]}] [get_value -radix unsigned /tb_SDAOISL10Gto10G_top/chk_reorder_ooo_cnt] [get_value -radix unsigned /tb_SDAOISL10Gto10G_top/mode2_arq_recovery_pass_ok]]
+close_sim -force
+set_property top tb_SDAOISL10Gto10G_top [get_filesets sim_1]
+launch_simulation
+source tb_SDAOISL10Gto10G_top.tcl
+remove_wave [get_waves *]
+add_wave_divider "GRP 1: PC 1 Ingress Packet Gen & 1900B/100B Segmentation (clk_tx)"
+add_wave /tb_SDAOISL10Gto10G_top/clk_tx /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_valid /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_last /tb_SDAOISL10Gto10G_top/grp1_seg_valid /tb_SDAOISL10Gto10G_top/grp1_seg_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_data /tb_SDAOISL10Gto10G_top/grp1_seg_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp1_pc1_byte_cnt /tb_SDAOISL10Gto10G_top/gen_pkt_completed_cnt /tb_SDAOISL10Gto10G_top/grp1_seg_active_bytes /tb_SDAOISL10Gto10G_top/seg_completed_cnt /tb_SDAOISL10Gto10G_top/seg_size_mismatch_cnt
+add_wave_divider "GRP 2: TX FSO Framer (16B Header + 1912B Payload: IDLE, DAT1, DAT2, MGMT)"
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/grp2_tx_frame_str
+add_wave /tb_SDAOISL10Gto10G_top/grp2_hdr_valid /tb_SDAOISL10Gto10G_top/grp2_pld_valid /tb_SDAOISL10Gto10G_top/grp2_pld_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp2_hdr_data /tb_SDAOISL10Gto10G_top/grp2_pld_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp2_tx_txfn /tb_SDAOISL10Gto10G_top/grp2_hdr_byte_cnt /tb_SDAOISL10Gto10G_top/grp2_pld_byte_cnt /tb_SDAOISL10Gto10G_top/tx_idle_frame_cnt /tb_SDAOISL10Gto10G_top/tx_data_frame_cnt /tb_SDAOISL10Gto10G_top/tx_mgmt_frame_cnt
+add_wave_divider "GRP 3: TX CDC 1 & 200 MHz FEC Encoder (RS + Scrambler + LPC)"
+add_wave /tb_SDAOISL10Gto10G_top/clk_200m /tb_SDAOISL10Gto10G_top/grp3_cdc1_hdr_dv /tb_SDAOISL10Gto10G_top/grp3_cdc1_pld_dv /tb_SDAOISL10Gto10G_top/grp3_scr_dv /tb_SDAOISL10Gto10G_top/grp3_lpc_dv
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp3_cdc1_hdr_data /tb_SDAOISL10Gto10G_top/grp3_cdc1_pld_data /tb_SDAOISL10Gto10G_top/grp3_scr_data /tb_SDAOISL10Gto10G_top/grp3_lpc_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp3_scr_byte_cnt /tb_SDAOISL10Gto10G_top/grp3_lpc_byte_cnt
+add_wave_divider "GRP 4: TX Gearbox 128, CDC 2 & Channel Error Injector"
+add_wave /tb_SDAOISL10Gto10G_top/grp4_gb128_valid /tb_SDAOISL10Gto10G_top/grp4_cdc2_valid /tb_SDAOISL10Gto10G_top/grp4_tx_fso_valid
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp4_preamble_72b /tb_SDAOISL10Gto10G_top/grp4_tx_fso_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp4_tx_byte_cnt /tb_SDAOISL10Gto10G_top/grp4_tx_frame_id /tb_SDAOISL10Gto10G_top/grp4_corrupted_words
+add_wave_divider "GRP 5: GTH 64B/66B Optical Loopback & RX Elastic Pause Telemetry (clk_rx)"
+add_wave /tb_SDAOISL10Gto10G_top/clk_rx /tb_SDAOISL10Gto10G_top/gth_link_up /tb_SDAOISL10Gto10G_top/rx_block_locked /tb_SDAOISL10Gto10G_top/grp5_rx_fso_valid
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp5_rx_fso_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp5_rx_byte_cnt /tb_SDAOISL10Gto10G_top/grp5_rx_frame_id /tb_SDAOISL10Gto10G_top/rx_fso_valid_words_total /tb_SDAOISL10Gto10G_top/rx_fso_valid_pause_events /tb_SDAOISL10Gto10G_top/rx_fso_valid_pause_cycles
+add_wave_divider "GRP 6: RX CDC 3 & 200 MHz FEC Decoder (Demux 128, LPC Repair, RS Repair)"
+add_wave /tb_SDAOISL10Gto10G_top/rx_preamble_locked /tb_SDAOISL10Gto10G_top/grp6_cdc3_valid /tb_SDAOISL10Gto10G_top/grp6_rs_hdr_dv /tb_SDAOISL10Gto10G_top/grp6_rs_pld_dv
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp6_rx_preamble_72b /tb_SDAOISL10Gto10G_top/grp6_rs_hdr_data /tb_SDAOISL10Gto10G_top/grp6_rs_pld_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/lpc_completed_bursts /tb_SDAOISL10Gto10G_top/lpc_intra_burst_gap_cnt /tb_SDAOISL10Gto10G_top/grp6_lpc_repaired_bits /tb_SDAOISL10Gto10G_top/grp6_rs_repaired_syms /tb_SDAOISL10Gto10G_top/grp6_rs_pld_byte_cnt
+add_wave_divider "GRP 7: RX CDC 4, Deframer CRC-16/32, Closed-Loop ARQ & MGMT 5000km"
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/grp7_rx_frame_str
+add_wave /tb_SDAOISL10Gto10G_top/grp7_hdr_check_done /tb_SDAOISL10Gto10G_top/grp7_hdr_crc16_ok /tb_SDAOISL10Gto10G_top/grp7_pld_check_done /tb_SDAOISL10Gto10G_top/grp7_pld_crc32_ok /tb_SDAOISL10Gto10G_top/grp7_arq_fb_valid /tb_SDAOISL10Gto10G_top/grp7_arq_fb_ack /tb_SDAOISL10Gto10G_top/grp7_mgmt_valid
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp7_rx_txfn /tb_SDAOISL10Gto10G_top/grp7_arq_fb_rxfn /tb_SDAOISL10Gto10G_top/rx_hdr_crc_pass_cnt /tb_SDAOISL10Gto10G_top/rx_hdr_crc_fail_cnt /tb_SDAOISL10Gto10G_top/rx_pld_crc_pass_cnt /tb_SDAOISL10Gto10G_top/rx_pld_crc_fail_cnt /tb_SDAOISL10Gto10G_top/rx_idle_frame_cnt /tb_SDAOISL10Gto10G_top/rx_data_frame_cnt /tb_SDAOISL10Gto10G_top/mgmt_valid_event_cnt /tb_SDAOISL10Gto10G_top/mgmt_range_mismatch_cnt
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/mgmt_captured_range
+add_wave_divider "GRP 8: RX Ethernet Reassembly (2x502W) & PC 2 10G XGMII Egress (2x2000B MAC)"
+add_wave /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_valid /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_data /tb_SDAOISL10Gto10G_top/pc2_xgmii_txd /tb_SDAOISL10Gto10G_top/pc2_xgmii_txc
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/reasm_pkt_502_cnt /tb_SDAOISL10Gto10G_top/scb_matched_words /tb_SDAOISL10Gto10G_top/xgmii_pkt_completed_cnt /tb_SDAOISL10Gto10G_top/xgmii_mac_words_ok /tb_SDAOISL10Gto10G_top/xgmii_mac_word_errors /tb_SDAOISL10Gto10G_top/xgmii_ctrl_errors /tb_SDAOISL10Gto10G_top/xgmii_min3_idle_verified_pkts /tb_SDAOISL10Gto10G_top/inter_pkt1_to_pkt2_idle_cycles
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/xgmii_captured_ascii
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/xgmii_captured_fcs
+run all
+puts [format "target_inj_corrupted_frames=%d (exp 5) | clean_retx5=%d (exp 1) | leak=%d (exp 0) | fso_seq=%d,%d,%d,%d | ooo_cnt=%d | mode2_ok=%d" [get_value -radix unsigned /tb_SDAOISL10Gto10G_top/target_inj_corrupted_frames] [get_value -radix unsigned /tb_SDAOISL10Gto10G_top/target_inj_clean_retx5_ok] [get_value -radix unsigned /tb_SDAOISL10Gto10G_top/non_target_inj_leak_err] [get_value -radix unsigned {/tb_SDAOISL10Gto10G_top/defr_drained_fso_seq[0]}] [get_value -radix unsigned {/tb_SDAOISL10Gto10G_top/defr_drained_fso_seq[1]}] [get_value -radix unsigned {/tb_SDAOISL10Gto10G_top/defr_drained_fso_seq[2]}] [get_value -radix unsigned {/tb_SDAOISL10Gto10G_top/defr_drained_fso_seq[3]}] [get_value -radix unsigned /tb_SDAOISL10Gto10G_top/chk_reorder_ooo_cnt] [get_value -radix unsigned /tb_SDAOISL10Gto10G_top/mode2_arq_recovery_pass_ok]]
+close_sim -force
+set_property top tb_SDAOISL10Gto10G_top [get_filesets sim_1]
+launch_simulation
+source tb_SDAOISL10Gto10G_top.tcl
+remove_wave [get_waves *]
+add_wave_divider "GRP 1: PC 1 Ingress Packet Gen & 1900B/100B Segmentation (clk_tx)"
+add_wave /tb_SDAOISL10Gto10G_top/clk_tx /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_valid /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_last /tb_SDAOISL10Gto10G_top/grp1_seg_valid /tb_SDAOISL10Gto10G_top/grp1_seg_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_data /tb_SDAOISL10Gto10G_top/grp1_seg_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp1_pc1_byte_cnt /tb_SDAOISL10Gto10G_top/gen_pkt_completed_cnt /tb_SDAOISL10Gto10G_top/grp1_seg_active_bytes /tb_SDAOISL10Gto10G_top/seg_completed_cnt /tb_SDAOISL10Gto10G_top/seg_size_mismatch_cnt
+add_wave_divider "GRP 2: TX FSO Framer (16B Header + 1912B Payload: IDLE, DAT1, DAT2, MGMT)"
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/grp2_tx_frame_str
+add_wave /tb_SDAOISL10Gto10G_top/grp2_hdr_valid /tb_SDAOISL10Gto10G_top/grp2_pld_valid /tb_SDAOISL10Gto10G_top/grp2_pld_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp2_hdr_data /tb_SDAOISL10Gto10G_top/grp2_pld_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp2_tx_txfn /tb_SDAOISL10Gto10G_top/grp2_hdr_byte_cnt /tb_SDAOISL10Gto10G_top/grp2_pld_byte_cnt /tb_SDAOISL10Gto10G_top/tx_idle_frame_cnt /tb_SDAOISL10Gto10G_top/tx_data_frame_cnt /tb_SDAOISL10Gto10G_top/tx_mgmt_frame_cnt
+add_wave_divider "GRP 3: TX CDC 1 & 200 MHz FEC Encoder (RS + Scrambler + LPC)"
+add_wave /tb_SDAOISL10Gto10G_top/clk_200m /tb_SDAOISL10Gto10G_top/grp3_cdc1_hdr_dv /tb_SDAOISL10Gto10G_top/grp3_cdc1_pld_dv /tb_SDAOISL10Gto10G_top/grp3_scr_dv /tb_SDAOISL10Gto10G_top/grp3_lpc_dv
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp3_cdc1_hdr_data /tb_SDAOISL10Gto10G_top/grp3_cdc1_pld_data /tb_SDAOISL10Gto10G_top/grp3_scr_data /tb_SDAOISL10Gto10G_top/grp3_lpc_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp3_scr_byte_cnt /tb_SDAOISL10Gto10G_top/grp3_lpc_byte_cnt
+add_wave_divider "GRP 4: TX Gearbox 128, CDC 2 & Channel Error Injector"
+add_wave /tb_SDAOISL10Gto10G_top/grp4_gb128_valid /tb_SDAOISL10Gto10G_top/grp4_cdc2_valid /tb_SDAOISL10Gto10G_top/grp4_tx_fso_valid
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp4_preamble_72b /tb_SDAOISL10Gto10G_top/grp4_tx_fso_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp4_tx_byte_cnt /tb_SDAOISL10Gto10G_top/grp4_tx_frame_id /tb_SDAOISL10Gto10G_top/grp4_corrupted_words
+add_wave_divider "GRP 5: GTH 64B/66B Optical Loopback & RX Elastic Pause Telemetry (clk_rx)"
+add_wave /tb_SDAOISL10Gto10G_top/clk_rx /tb_SDAOISL10Gto10G_top/gth_link_up /tb_SDAOISL10Gto10G_top/rx_block_locked /tb_SDAOISL10Gto10G_top/grp5_rx_fso_valid
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp5_rx_fso_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp5_rx_byte_cnt /tb_SDAOISL10Gto10G_top/grp5_rx_frame_id /tb_SDAOISL10Gto10G_top/rx_fso_valid_words_total /tb_SDAOISL10Gto10G_top/rx_fso_valid_pause_events /tb_SDAOISL10Gto10G_top/rx_fso_valid_pause_cycles
+add_wave_divider "GRP 6: RX CDC 3 & 200 MHz FEC Decoder (Demux 128, LPC Repair, RS Repair)"
+add_wave /tb_SDAOISL10Gto10G_top/rx_preamble_locked /tb_SDAOISL10Gto10G_top/grp6_cdc3_valid /tb_SDAOISL10Gto10G_top/grp6_rs_hdr_dv /tb_SDAOISL10Gto10G_top/grp6_rs_pld_dv
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp6_rx_preamble_72b /tb_SDAOISL10Gto10G_top/grp6_rs_hdr_data /tb_SDAOISL10Gto10G_top/grp6_rs_pld_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/lpc_completed_bursts /tb_SDAOISL10Gto10G_top/lpc_intra_burst_gap_cnt /tb_SDAOISL10Gto10G_top/grp6_lpc_repaired_bits /tb_SDAOISL10Gto10G_top/grp6_rs_repaired_syms /tb_SDAOISL10Gto10G_top/grp6_rs_pld_byte_cnt
+add_wave_divider "GRP 7: RX CDC 4, Deframer CRC-16/32, Closed-Loop ARQ & MGMT 5000km"
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/grp7_rx_frame_str
+add_wave /tb_SDAOISL10Gto10G_top/grp7_hdr_check_done /tb_SDAOISL10Gto10G_top/grp7_hdr_crc16_ok /tb_SDAOISL10Gto10G_top/grp7_pld_check_done /tb_SDAOISL10Gto10G_top/grp7_pld_crc32_ok /tb_SDAOISL10Gto10G_top/grp7_arq_fb_valid /tb_SDAOISL10Gto10G_top/grp7_arq_fb_ack /tb_SDAOISL10Gto10G_top/grp7_mgmt_valid
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp7_rx_txfn /tb_SDAOISL10Gto10G_top/grp7_arq_fb_rxfn /tb_SDAOISL10Gto10G_top/rx_hdr_crc_pass_cnt /tb_SDAOISL10Gto10G_top/rx_hdr_crc_fail_cnt /tb_SDAOISL10Gto10G_top/rx_pld_crc_pass_cnt /tb_SDAOISL10Gto10G_top/rx_pld_crc_fail_cnt /tb_SDAOISL10Gto10G_top/rx_idle_frame_cnt /tb_SDAOISL10Gto10G_top/rx_data_frame_cnt /tb_SDAOISL10Gto10G_top/mgmt_valid_event_cnt /tb_SDAOISL10Gto10G_top/mgmt_range_mismatch_cnt
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/mgmt_captured_range
+add_wave_divider "GRP 8: RX Ethernet Reassembly (2x502W) & PC 2 10G XGMII Egress (2x2000B MAC)"
+add_wave /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_valid /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_data /tb_SDAOISL10Gto10G_top/pc2_xgmii_txd /tb_SDAOISL10Gto10G_top/pc2_xgmii_txc
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/reasm_pkt_502_cnt /tb_SDAOISL10Gto10G_top/scb_matched_words /tb_SDAOISL10Gto10G_top/xgmii_pkt_completed_cnt /tb_SDAOISL10Gto10G_top/xgmii_mac_words_ok /tb_SDAOISL10Gto10G_top/xgmii_mac_word_errors /tb_SDAOISL10Gto10G_top/xgmii_ctrl_errors /tb_SDAOISL10Gto10G_top/xgmii_min3_idle_verified_pkts /tb_SDAOISL10Gto10G_top/inter_pkt1_to_pkt2_idle_cycles
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/xgmii_captured_ascii
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/xgmii_captured_fcs
+run all
+puts [format "target_inj_corrupted_frames=%d (exp 5) | clean_retx5=%d (exp 1) | leak=%d (exp 0) | fso_seq=%d,%d,%d,%d | ooo_cnt=%d | mode2_ok=%d" [get_value -radix unsigned /tb_SDAOISL10Gto10G_top/target_inj_corrupted_frames] [get_value -radix unsigned /tb_SDAOISL10Gto10G_top/target_inj_clean_retx5_ok] [get_value -radix unsigned /tb_SDAOISL10Gto10G_top/non_target_inj_leak_err] [get_value -radix unsigned {/tb_SDAOISL10Gto10G_top/defr_drained_fso_seq[0]}] [get_value -radix unsigned {/tb_SDAOISL10Gto10G_top/defr_drained_fso_seq[1]}] [get_value -radix unsigned {/tb_SDAOISL10Gto10G_top/defr_drained_fso_seq[2]}] [get_value -radix unsigned {/tb_SDAOISL10Gto10G_top/defr_drained_fso_seq[3]}] [get_value -radix unsigned /tb_SDAOISL10Gto10G_top/chk_reorder_ooo_cnt] [get_value -radix unsigned /tb_SDAOISL10Gto10G_top/mode2_arq_recovery_pass_ok]]
+close_sim -force
+set_property top tb_SDAOISL10Gto10G_top [get_filesets sim_1]
+launch_simulation
+source tb_SDAOISL10Gto10G_top.tcl
+remove_wave [get_waves *]
+add_wave_divider "GRP 1: PC 1 Ingress Packet Gen & 1900B/100B Segmentation (clk_tx)"
+add_wave /tb_SDAOISL10Gto10G_top/clk_tx /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_valid /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_last /tb_SDAOISL10Gto10G_top/grp1_seg_valid /tb_SDAOISL10Gto10G_top/grp1_seg_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_data /tb_SDAOISL10Gto10G_top/grp1_seg_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp1_pc1_byte_cnt /tb_SDAOISL10Gto10G_top/gen_pkt_completed_cnt /tb_SDAOISL10Gto10G_top/grp1_seg_active_bytes /tb_SDAOISL10Gto10G_top/seg_completed_cnt /tb_SDAOISL10Gto10G_top/seg_size_mismatch_cnt
+add_wave_divider "GRP 2: TX FSO Framer (16B Header + 1912B Payload: IDLE, DAT1, DAT2, MGMT)"
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/grp2_tx_frame_str
+add_wave /tb_SDAOISL10Gto10G_top/grp2_hdr_valid /tb_SDAOISL10Gto10G_top/grp2_pld_valid /tb_SDAOISL10Gto10G_top/grp2_pld_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp2_hdr_data /tb_SDAOISL10Gto10G_top/grp2_pld_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp2_tx_txfn /tb_SDAOISL10Gto10G_top/grp2_hdr_byte_cnt /tb_SDAOISL10Gto10G_top/grp2_pld_byte_cnt /tb_SDAOISL10Gto10G_top/tx_idle_frame_cnt /tb_SDAOISL10Gto10G_top/tx_data_frame_cnt /tb_SDAOISL10Gto10G_top/tx_mgmt_frame_cnt
+add_wave_divider "GRP 3: TX CDC 1 & 200 MHz FEC Encoder (RS + Scrambler + LPC)"
+add_wave /tb_SDAOISL10Gto10G_top/clk_200m /tb_SDAOISL10Gto10G_top/grp3_cdc1_hdr_dv /tb_SDAOISL10Gto10G_top/grp3_cdc1_pld_dv /tb_SDAOISL10Gto10G_top/grp3_scr_dv /tb_SDAOISL10Gto10G_top/grp3_lpc_dv
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp3_cdc1_hdr_data /tb_SDAOISL10Gto10G_top/grp3_cdc1_pld_data /tb_SDAOISL10Gto10G_top/grp3_scr_data /tb_SDAOISL10Gto10G_top/grp3_lpc_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp3_scr_byte_cnt /tb_SDAOISL10Gto10G_top/grp3_lpc_byte_cnt
+add_wave_divider "GRP 4: TX Gearbox 128, CDC 2 & Channel Error Injector"
+add_wave /tb_SDAOISL10Gto10G_top/grp4_gb128_valid /tb_SDAOISL10Gto10G_top/grp4_cdc2_valid /tb_SDAOISL10Gto10G_top/grp4_tx_fso_valid
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp4_preamble_72b /tb_SDAOISL10Gto10G_top/grp4_tx_fso_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp4_tx_byte_cnt /tb_SDAOISL10Gto10G_top/grp4_tx_frame_id /tb_SDAOISL10Gto10G_top/grp4_corrupted_words
+add_wave_divider "GRP 5: GTH 64B/66B Optical Loopback & RX Elastic Pause Telemetry (clk_rx)"
+add_wave /tb_SDAOISL10Gto10G_top/clk_rx /tb_SDAOISL10Gto10G_top/gth_link_up /tb_SDAOISL10Gto10G_top/rx_block_locked /tb_SDAOISL10Gto10G_top/grp5_rx_fso_valid
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp5_rx_fso_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp5_rx_byte_cnt /tb_SDAOISL10Gto10G_top/grp5_rx_frame_id /tb_SDAOISL10Gto10G_top/rx_fso_valid_words_total /tb_SDAOISL10Gto10G_top/rx_fso_valid_pause_events /tb_SDAOISL10Gto10G_top/rx_fso_valid_pause_cycles
+add_wave_divider "GRP 6: RX CDC 3 & 200 MHz FEC Decoder (Demux 128, LPC Repair, RS Repair)"
+add_wave /tb_SDAOISL10Gto10G_top/rx_preamble_locked /tb_SDAOISL10Gto10G_top/grp6_cdc3_valid /tb_SDAOISL10Gto10G_top/grp6_rs_hdr_dv /tb_SDAOISL10Gto10G_top/grp6_rs_pld_dv
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp6_rx_preamble_72b /tb_SDAOISL10Gto10G_top/grp6_rs_hdr_data /tb_SDAOISL10Gto10G_top/grp6_rs_pld_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/lpc_completed_bursts /tb_SDAOISL10Gto10G_top/lpc_intra_burst_gap_cnt /tb_SDAOISL10Gto10G_top/grp6_lpc_repaired_bits /tb_SDAOISL10Gto10G_top/grp6_rs_repaired_syms /tb_SDAOISL10Gto10G_top/grp6_rs_pld_byte_cnt
+add_wave_divider "GRP 7: RX CDC 4, Deframer CRC-16/32, Closed-Loop ARQ & MGMT 5000km"
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/grp7_rx_frame_str
+add_wave /tb_SDAOISL10Gto10G_top/grp7_hdr_check_done /tb_SDAOISL10Gto10G_top/grp7_hdr_crc16_ok /tb_SDAOISL10Gto10G_top/grp7_pld_check_done /tb_SDAOISL10Gto10G_top/grp7_pld_crc32_ok /tb_SDAOISL10Gto10G_top/grp7_arq_fb_valid /tb_SDAOISL10Gto10G_top/grp7_arq_fb_ack /tb_SDAOISL10Gto10G_top/grp7_mgmt_valid
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp7_rx_txfn /tb_SDAOISL10Gto10G_top/grp7_arq_fb_rxfn /tb_SDAOISL10Gto10G_top/rx_hdr_crc_pass_cnt /tb_SDAOISL10Gto10G_top/rx_hdr_crc_fail_cnt /tb_SDAOISL10Gto10G_top/rx_pld_crc_pass_cnt /tb_SDAOISL10Gto10G_top/rx_pld_crc_fail_cnt /tb_SDAOISL10Gto10G_top/rx_idle_frame_cnt /tb_SDAOISL10Gto10G_top/rx_data_frame_cnt /tb_SDAOISL10Gto10G_top/mgmt_valid_event_cnt /tb_SDAOISL10Gto10G_top/mgmt_range_mismatch_cnt
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/mgmt_captured_range
+add_wave_divider "GRP 8: RX Ethernet Reassembly (2x502W) & PC 2 10G XGMII Egress (2x2000B MAC)"
+add_wave /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_valid /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_data /tb_SDAOISL10Gto10G_top/pc2_xgmii_txd /tb_SDAOISL10Gto10G_top/pc2_xgmii_txc
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/reasm_pkt_502_cnt /tb_SDAOISL10Gto10G_top/scb_matched_words /tb_SDAOISL10Gto10G_top/xgmii_pkt_completed_cnt /tb_SDAOISL10Gto10G_top/xgmii_mac_words_ok /tb_SDAOISL10Gto10G_top/xgmii_mac_word_errors /tb_SDAOISL10Gto10G_top/xgmii_ctrl_errors /tb_SDAOISL10Gto10G_top/xgmii_min3_idle_verified_pkts /tb_SDAOISL10Gto10G_top/inter_pkt1_to_pkt2_idle_cycles
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/xgmii_captured_ascii
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/xgmii_captured_fcs
+run all
+close_sim -force
+set_property top tb_SDAOISL10Gto10G_top [get_filesets sim_1]
+launch_simulation
+source tb_SDAOISL10Gto10G_top.tcl
+remove_wave [get_waves *]
+add_wave_divider "GRP 1: PC 1 Ingress Packet Gen & 1900B/100B Segmentation (clk_tx)"
+add_wave /tb_SDAOISL10Gto10G_top/clk_tx /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_valid /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_last /tb_SDAOISL10Gto10G_top/grp1_seg_valid /tb_SDAOISL10Gto10G_top/grp1_seg_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_data /tb_SDAOISL10Gto10G_top/grp1_seg_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp1_pc1_byte_cnt /tb_SDAOISL10Gto10G_top/gen_pkt_completed_cnt /tb_SDAOISL10Gto10G_top/grp1_seg_active_bytes /tb_SDAOISL10Gto10G_top/seg_completed_cnt /tb_SDAOISL10Gto10G_top/seg_size_mismatch_cnt
+add_wave_divider "GRP 2: TX FSO Framer (16B Header + 1912B Payload: IDLE, DAT1, DAT2, MGMT)"
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/grp2_tx_frame_str
+add_wave /tb_SDAOISL10Gto10G_top/grp2_hdr_valid /tb_SDAOISL10Gto10G_top/grp2_pld_valid /tb_SDAOISL10Gto10G_top/grp2_pld_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp2_hdr_data /tb_SDAOISL10Gto10G_top/grp2_pld_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp2_tx_txfn /tb_SDAOISL10Gto10G_top/grp2_hdr_byte_cnt /tb_SDAOISL10Gto10G_top/grp2_pld_byte_cnt /tb_SDAOISL10Gto10G_top/tx_idle_frame_cnt /tb_SDAOISL10Gto10G_top/tx_data_frame_cnt /tb_SDAOISL10Gto10G_top/tx_mgmt_frame_cnt
+add_wave_divider "GRP 3: TX CDC 1 & 200 MHz FEC Encoder (RS + Scrambler + LPC)"
+add_wave /tb_SDAOISL10Gto10G_top/clk_200m /tb_SDAOISL10Gto10G_top/grp3_cdc1_hdr_dv /tb_SDAOISL10Gto10G_top/grp3_cdc1_pld_dv /tb_SDAOISL10Gto10G_top/grp3_scr_dv /tb_SDAOISL10Gto10G_top/grp3_lpc_dv
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp3_cdc1_hdr_data /tb_SDAOISL10Gto10G_top/grp3_cdc1_pld_data /tb_SDAOISL10Gto10G_top/grp3_scr_data /tb_SDAOISL10Gto10G_top/grp3_lpc_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp3_scr_byte_cnt /tb_SDAOISL10Gto10G_top/grp3_lpc_byte_cnt
+add_wave_divider "GRP 4: TX Gearbox 128, CDC 2 & Channel Error Injector"
+add_wave /tb_SDAOISL10Gto10G_top/grp4_gb128_valid /tb_SDAOISL10Gto10G_top/grp4_cdc2_valid /tb_SDAOISL10Gto10G_top/grp4_tx_fso_valid
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp4_preamble_72b /tb_SDAOISL10Gto10G_top/grp4_tx_fso_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp4_tx_byte_cnt /tb_SDAOISL10Gto10G_top/grp4_tx_frame_id /tb_SDAOISL10Gto10G_top/grp4_corrupted_words
+add_wave_divider "GRP 5: GTH 64B/66B Optical Loopback & RX Elastic Pause Telemetry (clk_rx)"
+add_wave /tb_SDAOISL10Gto10G_top/clk_rx /tb_SDAOISL10Gto10G_top/gth_link_up /tb_SDAOISL10Gto10G_top/rx_block_locked /tb_SDAOISL10Gto10G_top/grp5_rx_fso_valid
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp5_rx_fso_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp5_rx_byte_cnt /tb_SDAOISL10Gto10G_top/grp5_rx_frame_id /tb_SDAOISL10Gto10G_top/rx_fso_valid_words_total /tb_SDAOISL10Gto10G_top/rx_fso_valid_pause_events /tb_SDAOISL10Gto10G_top/rx_fso_valid_pause_cycles
+add_wave_divider "GRP 6: RX CDC 3 & 200 MHz FEC Decoder (Demux 128, LPC Repair, RS Repair)"
+add_wave /tb_SDAOISL10Gto10G_top/rx_preamble_locked /tb_SDAOISL10Gto10G_top/grp6_cdc3_valid /tb_SDAOISL10Gto10G_top/grp6_rs_hdr_dv /tb_SDAOISL10Gto10G_top/grp6_rs_pld_dv
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp6_rx_preamble_72b /tb_SDAOISL10Gto10G_top/grp6_rs_hdr_data /tb_SDAOISL10Gto10G_top/grp6_rs_pld_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/lpc_completed_bursts /tb_SDAOISL10Gto10G_top/lpc_intra_burst_gap_cnt /tb_SDAOISL10Gto10G_top/grp6_lpc_repaired_bits /tb_SDAOISL10Gto10G_top/grp6_rs_repaired_syms /tb_SDAOISL10Gto10G_top/grp6_rs_pld_byte_cnt
+add_wave_divider "GRP 7: RX CDC 4, Deframer CRC-16/32, Closed-Loop ARQ & MGMT 5000km"
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/grp7_rx_frame_str
+add_wave /tb_SDAOISL10Gto10G_top/grp7_hdr_check_done /tb_SDAOISL10Gto10G_top/grp7_hdr_crc16_ok /tb_SDAOISL10Gto10G_top/grp7_pld_check_done /tb_SDAOISL10Gto10G_top/grp7_pld_crc32_ok /tb_SDAOISL10Gto10G_top/grp7_arq_fb_valid /tb_SDAOISL10Gto10G_top/grp7_arq_fb_ack /tb_SDAOISL10Gto10G_top/grp7_mgmt_valid
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp7_rx_txfn /tb_SDAOISL10Gto10G_top/grp7_arq_fb_rxfn /tb_SDAOISL10Gto10G_top/rx_hdr_crc_pass_cnt /tb_SDAOISL10Gto10G_top/rx_hdr_crc_fail_cnt /tb_SDAOISL10Gto10G_top/rx_pld_crc_pass_cnt /tb_SDAOISL10Gto10G_top/rx_pld_crc_fail_cnt /tb_SDAOISL10Gto10G_top/rx_idle_frame_cnt /tb_SDAOISL10Gto10G_top/rx_data_frame_cnt /tb_SDAOISL10Gto10G_top/mgmt_valid_event_cnt /tb_SDAOISL10Gto10G_top/mgmt_range_mismatch_cnt
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/mgmt_captured_range
+add_wave_divider "GRP 8: RX Ethernet Reassembly (2x502W) & PC 2 10G XGMII Egress (2x2000B MAC)"
+add_wave /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_valid /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_data /tb_SDAOISL10Gto10G_top/pc2_xgmii_txd /tb_SDAOISL10Gto10G_top/pc2_xgmii_txc
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/reasm_pkt_502_cnt /tb_SDAOISL10Gto10G_top/scb_matched_words /tb_SDAOISL10Gto10G_top/xgmii_pkt_completed_cnt /tb_SDAOISL10Gto10G_top/xgmii_mac_words_ok /tb_SDAOISL10Gto10G_top/xgmii_mac_word_errors /tb_SDAOISL10Gto10G_top/xgmii_ctrl_errors /tb_SDAOISL10Gto10G_top/xgmii_min3_idle_verified_pkts /tb_SDAOISL10Gto10G_top/inter_pkt1_to_pkt2_idle_cycles
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/xgmii_captured_ascii
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/xgmii_captured_fcs
+run all
+close_sim -force
+set_property top tb_SDAOISL10Gto10G_top [get_filesets sim_1]
+launch_simulation
+close_sim -force
+launch_simulation
+launch_simulation
+source tb_SDAOISL10Gto10G_top.tcl
+close_sim -force
+set_property top tb_SDAOISL10Gto10G_top [get_filesets sim_1]
+launch_simulation
+source tb_SDAOISL10Gto10G_top.tcl
+remove_wave [get_waves *]
+add_wave_divider "GRP 1: PC 1 Ingress Packet Gen & 1900B/100B Segmentation (clk_tx)"
+add_wave /tb_SDAOISL10Gto10G_top/clk_tx /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_valid /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_last /tb_SDAOISL10Gto10G_top/grp1_seg_valid /tb_SDAOISL10Gto10G_top/grp1_seg_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_data /tb_SDAOISL10Gto10G_top/grp1_seg_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp1_pc1_byte_cnt /tb_SDAOISL10Gto10G_top/gen_pkt_completed_cnt /tb_SDAOISL10Gto10G_top/grp1_seg_active_bytes /tb_SDAOISL10Gto10G_top/seg_completed_cnt /tb_SDAOISL10Gto10G_top/seg_size_mismatch_cnt
+add_wave_divider "GRP 2: TX FSO Framer (16B Header + 1912B Payload: IDLE, DAT1, DAT2, MGMT)"
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/grp2_tx_frame_str
+add_wave /tb_SDAOISL10Gto10G_top/grp2_hdr_valid /tb_SDAOISL10Gto10G_top/grp2_pld_valid /tb_SDAOISL10Gto10G_top/grp2_pld_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp2_hdr_data /tb_SDAOISL10Gto10G_top/grp2_pld_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp2_tx_txfn /tb_SDAOISL10Gto10G_top/grp2_hdr_byte_cnt /tb_SDAOISL10Gto10G_top/grp2_pld_byte_cnt /tb_SDAOISL10Gto10G_top/tx_idle_frame_cnt /tb_SDAOISL10Gto10G_top/tx_data_frame_cnt /tb_SDAOISL10Gto10G_top/tx_mgmt_frame_cnt
+add_wave_divider "GRP 3: TX CDC 1 & 200 MHz FEC Encoder (RS + Scrambler + LPC)"
+add_wave /tb_SDAOISL10Gto10G_top/clk_200m /tb_SDAOISL10Gto10G_top/grp3_cdc1_hdr_dv /tb_SDAOISL10Gto10G_top/grp3_cdc1_pld_dv /tb_SDAOISL10Gto10G_top/grp3_scr_dv /tb_SDAOISL10Gto10G_top/grp3_lpc_dv
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp3_cdc1_hdr_data /tb_SDAOISL10Gto10G_top/grp3_cdc1_pld_data /tb_SDAOISL10Gto10G_top/grp3_scr_data /tb_SDAOISL10Gto10G_top/grp3_lpc_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp3_scr_byte_cnt /tb_SDAOISL10Gto10G_top/grp3_lpc_byte_cnt
+add_wave_divider "GRP 4: TX Gearbox 128, CDC 2 & Channel Error Injector"
+add_wave /tb_SDAOISL10Gto10G_top/grp4_gb128_valid /tb_SDAOISL10Gto10G_top/grp4_cdc2_valid /tb_SDAOISL10Gto10G_top/grp4_tx_fso_valid
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp4_preamble_72b /tb_SDAOISL10Gto10G_top/grp4_tx_fso_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp4_tx_byte_cnt /tb_SDAOISL10Gto10G_top/grp4_tx_frame_id /tb_SDAOISL10Gto10G_top/grp4_corrupted_words
+add_wave_divider "GRP 5: GTH 64B/66B Optical Loopback & RX Elastic Pause Telemetry (clk_rx)"
+add_wave /tb_SDAOISL10Gto10G_top/clk_rx /tb_SDAOISL10Gto10G_top/gth_link_up /tb_SDAOISL10Gto10G_top/rx_block_locked /tb_SDAOISL10Gto10G_top/grp5_rx_fso_valid
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp5_rx_fso_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp5_rx_byte_cnt /tb_SDAOISL10Gto10G_top/grp5_rx_frame_id /tb_SDAOISL10Gto10G_top/rx_fso_valid_words_total /tb_SDAOISL10Gto10G_top/rx_fso_valid_pause_events /tb_SDAOISL10Gto10G_top/rx_fso_valid_pause_cycles
+add_wave_divider "GRP 6: RX CDC 3 & 200 MHz FEC Decoder (Demux 128, LPC Repair, RS Repair)"
+add_wave /tb_SDAOISL10Gto10G_top/rx_preamble_locked /tb_SDAOISL10Gto10G_top/grp6_cdc3_valid /tb_SDAOISL10Gto10G_top/grp6_rs_hdr_dv /tb_SDAOISL10Gto10G_top/grp6_rs_pld_dv
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp6_rx_preamble_72b /tb_SDAOISL10Gto10G_top/grp6_rs_hdr_data /tb_SDAOISL10Gto10G_top/grp6_rs_pld_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/lpc_completed_bursts /tb_SDAOISL10Gto10G_top/lpc_intra_burst_gap_cnt /tb_SDAOISL10Gto10G_top/grp6_lpc_repaired_bits /tb_SDAOISL10Gto10G_top/grp6_rs_repaired_syms /tb_SDAOISL10Gto10G_top/grp6_rs_pld_byte_cnt
+add_wave_divider "GRP 7: RX CDC 4, Deframer CRC-16/32, Closed-Loop ARQ & MGMT 5000km"
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/grp7_rx_frame_str
+add_wave /tb_SDAOISL10Gto10G_top/grp7_hdr_check_done /tb_SDAOISL10Gto10G_top/grp7_hdr_crc16_ok /tb_SDAOISL10Gto10G_top/grp7_pld_check_done /tb_SDAOISL10Gto10G_top/grp7_pld_crc32_ok /tb_SDAOISL10Gto10G_top/grp7_arq_fb_valid /tb_SDAOISL10Gto10G_top/grp7_arq_fb_ack /tb_SDAOISL10Gto10G_top/grp7_mgmt_valid
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp7_rx_txfn /tb_SDAOISL10Gto10G_top/grp7_arq_fb_rxfn /tb_SDAOISL10Gto10G_top/rx_hdr_crc_pass_cnt /tb_SDAOISL10Gto10G_top/rx_hdr_crc_fail_cnt /tb_SDAOISL10Gto10G_top/rx_pld_crc_pass_cnt /tb_SDAOISL10Gto10G_top/rx_pld_crc_fail_cnt /tb_SDAOISL10Gto10G_top/rx_idle_frame_cnt /tb_SDAOISL10Gto10G_top/rx_data_frame_cnt /tb_SDAOISL10Gto10G_top/mgmt_valid_event_cnt /tb_SDAOISL10Gto10G_top/mgmt_range_mismatch_cnt
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/mgmt_captured_range
+add_wave_divider "GRP 8: RX Ethernet Reassembly (2x502W) & PC 2 10G XGMII Egress (2x2000B MAC)"
+add_wave /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_valid /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_data /tb_SDAOISL10Gto10G_top/pc2_xgmii_txd /tb_SDAOISL10Gto10G_top/pc2_xgmii_txc
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/reasm_pkt_502_cnt /tb_SDAOISL10Gto10G_top/scb_matched_words /tb_SDAOISL10Gto10G_top/xgmii_pkt_completed_cnt /tb_SDAOISL10Gto10G_top/xgmii_mac_words_ok /tb_SDAOISL10Gto10G_top/xgmii_mac_word_errors /tb_SDAOISL10Gto10G_top/xgmii_ctrl_errors /tb_SDAOISL10Gto10G_top/xgmii_min3_idle_verified_pkts /tb_SDAOISL10Gto10G_top/inter_pkt1_to_pkt2_idle_cycles
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/xgmii_captured_ascii
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/xgmii_captured_fcs
+run all
+close_sim -force
+set_property top tb_SDAOISL10Gto10G_top [get_filesets sim_1]
+launch_simulation
+source tb_SDAOISL10Gto10G_top.tcl
+remove_wave [get_waves *]
+add_wave_divider "GRP 1: PC 1 Ingress Packet Gen & 1900B/100B Segmentation (clk_tx)"
+add_wave /tb_SDAOISL10Gto10G_top/clk_tx /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_valid /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_last /tb_SDAOISL10Gto10G_top/grp1_seg_valid /tb_SDAOISL10Gto10G_top/grp1_seg_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_data /tb_SDAOISL10Gto10G_top/grp1_seg_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp1_pc1_byte_cnt /tb_SDAOISL10Gto10G_top/gen_pkt_completed_cnt /tb_SDAOISL10Gto10G_top/grp1_seg_active_bytes /tb_SDAOISL10Gto10G_top/seg_completed_cnt /tb_SDAOISL10Gto10G_top/seg_size_mismatch_cnt
+add_wave_divider "GRP 2: TX FSO Framer (16B Header + 1912B Payload: IDLE, DAT1, DAT2, MGMT)"
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/grp2_tx_frame_str
+add_wave /tb_SDAOISL10Gto10G_top/grp2_hdr_valid /tb_SDAOISL10Gto10G_top/grp2_pld_valid /tb_SDAOISL10Gto10G_top/grp2_pld_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp2_hdr_data /tb_SDAOISL10Gto10G_top/grp2_pld_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp2_tx_txfn /tb_SDAOISL10Gto10G_top/grp2_hdr_byte_cnt /tb_SDAOISL10Gto10G_top/grp2_pld_byte_cnt /tb_SDAOISL10Gto10G_top/tx_idle_frame_cnt /tb_SDAOISL10Gto10G_top/tx_data_frame_cnt /tb_SDAOISL10Gto10G_top/tx_mgmt_frame_cnt
+add_wave_divider "GRP 3: TX CDC 1 & 200 MHz FEC Encoder (RS + Scrambler + LPC)"
+add_wave /tb_SDAOISL10Gto10G_top/clk_200m /tb_SDAOISL10Gto10G_top/grp3_cdc1_hdr_dv /tb_SDAOISL10Gto10G_top/grp3_cdc1_pld_dv /tb_SDAOISL10Gto10G_top/grp3_scr_dv /tb_SDAOISL10Gto10G_top/grp3_lpc_dv
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp3_cdc1_hdr_data /tb_SDAOISL10Gto10G_top/grp3_cdc1_pld_data /tb_SDAOISL10Gto10G_top/grp3_scr_data /tb_SDAOISL10Gto10G_top/grp3_lpc_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp3_scr_byte_cnt /tb_SDAOISL10Gto10G_top/grp3_lpc_byte_cnt
+add_wave_divider "GRP 4: TX Gearbox 128, CDC 2 & Channel Error Injector"
+add_wave /tb_SDAOISL10Gto10G_top/grp4_gb128_valid /tb_SDAOISL10Gto10G_top/grp4_cdc2_valid /tb_SDAOISL10Gto10G_top/grp4_tx_fso_valid
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp4_preamble_72b /tb_SDAOISL10Gto10G_top/grp4_tx_fso_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp4_tx_byte_cnt /tb_SDAOISL10Gto10G_top/grp4_tx_frame_id /tb_SDAOISL10Gto10G_top/grp4_corrupted_words
+add_wave_divider "GRP 5: GTH 64B/66B Optical Loopback & RX Elastic Pause Telemetry (clk_rx)"
+add_wave /tb_SDAOISL10Gto10G_top/clk_rx /tb_SDAOISL10Gto10G_top/gth_link_up /tb_SDAOISL10Gto10G_top/rx_block_locked /tb_SDAOISL10Gto10G_top/grp5_rx_fso_valid
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp5_rx_fso_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp5_rx_byte_cnt /tb_SDAOISL10Gto10G_top/grp5_rx_frame_id /tb_SDAOISL10Gto10G_top/rx_fso_valid_words_total /tb_SDAOISL10Gto10G_top/rx_fso_valid_pause_events /tb_SDAOISL10Gto10G_top/rx_fso_valid_pause_cycles
+add_wave_divider "GRP 6: RX CDC 3 & 200 MHz FEC Decoder (Demux 128, LPC Repair, RS Repair)"
+add_wave /tb_SDAOISL10Gto10G_top/rx_preamble_locked /tb_SDAOISL10Gto10G_top/grp6_cdc3_valid /tb_SDAOISL10Gto10G_top/grp6_rs_hdr_dv /tb_SDAOISL10Gto10G_top/grp6_rs_pld_dv
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp6_rx_preamble_72b /tb_SDAOISL10Gto10G_top/grp6_rs_hdr_data /tb_SDAOISL10Gto10G_top/grp6_rs_pld_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/lpc_completed_bursts /tb_SDAOISL10Gto10G_top/lpc_intra_burst_gap_cnt /tb_SDAOISL10Gto10G_top/grp6_lpc_repaired_bits /tb_SDAOISL10Gto10G_top/grp6_rs_repaired_syms /tb_SDAOISL10Gto10G_top/grp6_rs_pld_byte_cnt
+add_wave_divider "GRP 7: RX CDC 4, Deframer CRC-16/32, Closed-Loop ARQ & MGMT 5000km"
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/grp7_rx_frame_str
+add_wave /tb_SDAOISL10Gto10G_top/grp7_hdr_check_done /tb_SDAOISL10Gto10G_top/grp7_hdr_crc16_ok /tb_SDAOISL10Gto10G_top/grp7_pld_check_done /tb_SDAOISL10Gto10G_top/grp7_pld_crc32_ok /tb_SDAOISL10Gto10G_top/grp7_arq_fb_valid /tb_SDAOISL10Gto10G_top/grp7_arq_fb_ack /tb_SDAOISL10Gto10G_top/grp7_mgmt_valid
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp7_rx_txfn /tb_SDAOISL10Gto10G_top/grp7_arq_fb_rxfn /tb_SDAOISL10Gto10G_top/rx_hdr_crc_pass_cnt /tb_SDAOISL10Gto10G_top/rx_hdr_crc_fail_cnt /tb_SDAOISL10Gto10G_top/rx_pld_crc_pass_cnt /tb_SDAOISL10Gto10G_top/rx_pld_crc_fail_cnt /tb_SDAOISL10Gto10G_top/rx_idle_frame_cnt /tb_SDAOISL10Gto10G_top/rx_data_frame_cnt /tb_SDAOISL10Gto10G_top/mgmt_valid_event_cnt /tb_SDAOISL10Gto10G_top/mgmt_range_mismatch_cnt
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/mgmt_captured_range
+add_wave_divider "GRP 8: RX Ethernet Reassembly (2x502W) & PC 2 10G XGMII Egress (2x2000B MAC)"
+add_wave /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_valid /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_data /tb_SDAOISL10Gto10G_top/pc2_xgmii_txd /tb_SDAOISL10Gto10G_top/pc2_xgmii_txc
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/reasm_pkt_502_cnt /tb_SDAOISL10Gto10G_top/scb_matched_words /tb_SDAOISL10Gto10G_top/xgmii_pkt_completed_cnt /tb_SDAOISL10Gto10G_top/xgmii_mac_words_ok /tb_SDAOISL10Gto10G_top/xgmii_mac_word_errors /tb_SDAOISL10Gto10G_top/xgmii_ctrl_errors /tb_SDAOISL10Gto10G_top/xgmii_min3_idle_verified_pkts /tb_SDAOISL10Gto10G_top/inter_pkt1_to_pkt2_idle_cycles
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/xgmii_captured_ascii
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/xgmii_captured_fcs
+run all
+close_sim -force
+set_property top tb_SDAOISL10Gto10G_top [get_filesets sim_1]
+launch_simulation
+source tb_SDAOISL10Gto10G_top.tcl
+remove_wave [get_waves *]
+add_wave_divider "GRP 1: PC 1 Ingress Packet Gen & 1900B/100B Segmentation (clk_tx)"
+add_wave /tb_SDAOISL10Gto10G_top/clk_tx /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_valid /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_last /tb_SDAOISL10Gto10G_top/grp1_seg_valid /tb_SDAOISL10Gto10G_top/grp1_seg_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_data /tb_SDAOISL10Gto10G_top/grp1_seg_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp1_pc1_byte_cnt /tb_SDAOISL10Gto10G_top/gen_pkt_completed_cnt /tb_SDAOISL10Gto10G_top/grp1_seg_active_bytes /tb_SDAOISL10Gto10G_top/seg_completed_cnt /tb_SDAOISL10Gto10G_top/seg_size_mismatch_cnt
+add_wave_divider "GRP 2: TX FSO Framer (16B Header + 1912B Payload: IDLE, DAT1, DAT2, MGMT)"
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/grp2_tx_frame_str
+add_wave /tb_SDAOISL10Gto10G_top/grp2_hdr_valid /tb_SDAOISL10Gto10G_top/grp2_pld_valid /tb_SDAOISL10Gto10G_top/grp2_pld_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp2_hdr_data /tb_SDAOISL10Gto10G_top/grp2_pld_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp2_tx_txfn /tb_SDAOISL10Gto10G_top/grp2_hdr_byte_cnt /tb_SDAOISL10Gto10G_top/grp2_pld_byte_cnt /tb_SDAOISL10Gto10G_top/tx_idle_frame_cnt /tb_SDAOISL10Gto10G_top/tx_data_frame_cnt /tb_SDAOISL10Gto10G_top/tx_mgmt_frame_cnt
+add_wave_divider "GRP 3: TX CDC 1 & 200 MHz FEC Encoder (RS + Scrambler + LPC)"
+add_wave /tb_SDAOISL10Gto10G_top/clk_200m /tb_SDAOISL10Gto10G_top/grp3_cdc1_hdr_dv /tb_SDAOISL10Gto10G_top/grp3_cdc1_pld_dv /tb_SDAOISL10Gto10G_top/grp3_scr_dv /tb_SDAOISL10Gto10G_top/grp3_lpc_dv
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp3_cdc1_hdr_data /tb_SDAOISL10Gto10G_top/grp3_cdc1_pld_data /tb_SDAOISL10Gto10G_top/grp3_scr_data /tb_SDAOISL10Gto10G_top/grp3_lpc_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp3_scr_byte_cnt /tb_SDAOISL10Gto10G_top/grp3_lpc_byte_cnt
+add_wave_divider "GRP 4: TX Gearbox 128, CDC 2 & Channel Error Injector"
+add_wave /tb_SDAOISL10Gto10G_top/grp4_gb128_valid /tb_SDAOISL10Gto10G_top/grp4_cdc2_valid /tb_SDAOISL10Gto10G_top/grp4_tx_fso_valid
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp4_preamble_72b /tb_SDAOISL10Gto10G_top/grp4_tx_fso_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp4_tx_byte_cnt /tb_SDAOISL10Gto10G_top/grp4_tx_frame_id /tb_SDAOISL10Gto10G_top/grp4_corrupted_words
+add_wave_divider "GRP 5: GTH 64B/66B Optical Loopback & RX Elastic Pause Telemetry (clk_rx)"
+add_wave /tb_SDAOISL10Gto10G_top/clk_rx /tb_SDAOISL10Gto10G_top/gth_link_up /tb_SDAOISL10Gto10G_top/rx_block_locked /tb_SDAOISL10Gto10G_top/grp5_rx_fso_valid
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp5_rx_fso_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp5_rx_byte_cnt /tb_SDAOISL10Gto10G_top/grp5_rx_frame_id /tb_SDAOISL10Gto10G_top/rx_fso_valid_words_total /tb_SDAOISL10Gto10G_top/rx_fso_valid_pause_events /tb_SDAOISL10Gto10G_top/rx_fso_valid_pause_cycles
+add_wave_divider "GRP 6: RX CDC 3 & 200 MHz FEC Decoder (Demux 128, LPC Repair, RS Repair)"
+add_wave /tb_SDAOISL10Gto10G_top/rx_preamble_locked /tb_SDAOISL10Gto10G_top/grp6_cdc3_valid /tb_SDAOISL10Gto10G_top/grp6_rs_hdr_dv /tb_SDAOISL10Gto10G_top/grp6_rs_pld_dv
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp6_rx_preamble_72b /tb_SDAOISL10Gto10G_top/grp6_rs_hdr_data /tb_SDAOISL10Gto10G_top/grp6_rs_pld_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/lpc_completed_bursts /tb_SDAOISL10Gto10G_top/lpc_intra_burst_gap_cnt /tb_SDAOISL10Gto10G_top/grp6_lpc_repaired_bits /tb_SDAOISL10Gto10G_top/grp6_rs_repaired_syms /tb_SDAOISL10Gto10G_top/grp6_rs_pld_byte_cnt
+add_wave_divider "GRP 7: RX CDC 4, Deframer CRC-16/32, Closed-Loop ARQ & MGMT 5000km"
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/grp7_rx_frame_str
+add_wave /tb_SDAOISL10Gto10G_top/grp7_hdr_check_done /tb_SDAOISL10Gto10G_top/grp7_hdr_crc16_ok /tb_SDAOISL10Gto10G_top/grp7_pld_check_done /tb_SDAOISL10Gto10G_top/grp7_pld_crc32_ok /tb_SDAOISL10Gto10G_top/grp7_arq_fb_valid /tb_SDAOISL10Gto10G_top/grp7_arq_fb_ack /tb_SDAOISL10Gto10G_top/grp7_mgmt_valid
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp7_rx_txfn /tb_SDAOISL10Gto10G_top/grp7_arq_fb_rxfn /tb_SDAOISL10Gto10G_top/rx_hdr_crc_pass_cnt /tb_SDAOISL10Gto10G_top/rx_hdr_crc_fail_cnt /tb_SDAOISL10Gto10G_top/rx_pld_crc_pass_cnt /tb_SDAOISL10Gto10G_top/rx_pld_crc_fail_cnt /tb_SDAOISL10Gto10G_top/rx_idle_frame_cnt /tb_SDAOISL10Gto10G_top/rx_data_frame_cnt /tb_SDAOISL10Gto10G_top/mgmt_valid_event_cnt /tb_SDAOISL10Gto10G_top/mgmt_range_mismatch_cnt
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/mgmt_captured_range
+add_wave_divider "GRP 8: RX Ethernet Reassembly (2x502W) & PC 2 10G XGMII Egress (2x2000B MAC)"
+add_wave /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_valid /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_data /tb_SDAOISL10Gto10G_top/pc2_xgmii_txd /tb_SDAOISL10Gto10G_top/pc2_xgmii_txc
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/reasm_pkt_502_cnt /tb_SDAOISL10Gto10G_top/scb_matched_words /tb_SDAOISL10Gto10G_top/xgmii_pkt_completed_cnt /tb_SDAOISL10Gto10G_top/xgmii_mac_words_ok /tb_SDAOISL10Gto10G_top/xgmii_mac_word_errors /tb_SDAOISL10Gto10G_top/xgmii_ctrl_errors /tb_SDAOISL10Gto10G_top/xgmii_min3_idle_verified_pkts /tb_SDAOISL10Gto10G_top/inter_pkt1_to_pkt2_idle_cycles
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/xgmii_captured_ascii
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/xgmii_captured_fcs
+run all
+close_sim
+set_property is_enabled false [get_files  {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/new/tb_SDAOISL10Gto10G_top.v}}]
+update_compile_order -fileset sim_1
+set_property source_mgmt_mode DisplayOnly [current_project]
+set_property is_enabled true [get_files  {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/new/tb_SDAOISL10Gto10G_top.v}}]
+set_property is_enabled false [get_files  {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/new/tb_SDAOISL10Gto10G_top.v}}]
+synth_design -rtl -rtl_skip_mlo -name rtl_1
+write_schematic -format pdf -orientation landscape {/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/schematic.pdf}
+write_schematic -format pdf -orientation portrait -force {/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/schematic.pdf}
+write_schematic -format pdf -orientation landscape -force {/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/schematic.pdf}
+write_schematic -format pdf -orientation portrait {/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/schematichalfduplexpotrait.pdf}
+write_schematic -format pdf -orientation landscape {/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/schematichalfduplexlandscape.pdf}
+foreach p {U4 U3 T2 T1 W4 W3 V2 V1 T6 T5 V6 V5} {
+    set obj [get_package_pins $p]
+    puts "$p -> Bank: [get_property BANK $obj] | Func: [get_property PIN_FUNC $obj] | Site: [get_sites -quiet -of $obj]"
+}
+copy_ip -name Eth_10G_PCS_PMA_RX_TX -dir {/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip} [get_ips  eth_10g_pcs_pma_rx_0]
+set_property -dict [list \
+  CONFIG.CHANNEL_ENABLE {X1Y9} \
+  CONFIG.LOCATE_COMMON {EXAMPLE_DESIGN} \
+  CONFIG.RX_REFCLK_SOURCE {X1Y9 clk1} \
+  CONFIG.TX_REFCLK_SOURCE {X1Y9 clk1} \
+] [get_ips gth_fso_64b66b]
+generate_target all [get_files  {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/gth_fso_64b66b/gth_fso_64b66b.xci}}]
+catch { config_ip_cache -export [get_ips -all gth_fso_64b66b] }
+export_ip_user_files -of_objects [get_files {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/gth_fso_64b66b/gth_fso_64b66b.xci}}] -no_script -sync -force -quiet
+create_ip_run [get_files -of_objects [get_fileset sources_1] {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/gth_fso_64b66b/gth_fso_64b66b.xci}}]
+launch_runs gth_fso_64b66b_synth_1 -jobs 24
+wait_on_run gth_fso_64b66b_synth_1
+export_simulation -lib_map_path [list {modelsim=/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.cache/compile_simlib/modelsim} {questa=/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.cache/compile_simlib/questa} {xcelium=/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.cache/compile_simlib/xcelium} {vcs=/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.cache/compile_simlib/vcs} {riviera=/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.cache/compile_simlib/riviera}] -of_objects [get_files {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/gth_fso_64b66b/gth_fso_64b66b.xci}}] -directory {/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.ip_user_files/sim_scripts} -ip_user_files_dir {/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.ip_user_files} -ipstatic_source_dir {/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.ip_user_files/ipstatic} -use_ip_compiled_libs -force -quiet
+open_example_project -force -dir {/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code} [get_ips  gth_fso_64b66b]
+import_files -norecurse {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gth_fso_64b66b_ex/imports/gth_fso_64b66b_example_wrapper.v} {/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gth_fso_64b66b_ex/imports/gth_fso_64b66b_gthe3_common_wrapper.v}}
+set_property CONFIG.RefClk {clk1} [get_ips Eth_10G_PCS_PMA_RX_TX]
+generate_target all [get_files  {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/Eth_10G_PCS_PMA_RX_TX/Eth_10G_PCS_PMA_RX_TX.xci}}]
+catch { config_ip_cache -export [get_ips -all Eth_10G_PCS_PMA_RX_TX] }
+export_ip_user_files -of_objects [get_files {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/Eth_10G_PCS_PMA_RX_TX/Eth_10G_PCS_PMA_RX_TX.xci}}] -no_script -sync -force -quiet
+create_ip_run [get_files -of_objects [get_fileset sources_1] {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/Eth_10G_PCS_PMA_RX_TX/Eth_10G_PCS_PMA_RX_TX.xci}}]
+launch_runs Eth_10G_PCS_PMA_RX_TX_synth_1 -jobs 24
+wait_on_run Eth_10G_PCS_PMA_RX_TX_synth_1
+export_simulation -lib_map_path [list {modelsim=/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.cache/compile_simlib/modelsim} {questa=/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.cache/compile_simlib/questa} {xcelium=/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.cache/compile_simlib/xcelium} {vcs=/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.cache/compile_simlib/vcs} {riviera=/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.cache/compile_simlib/riviera}] -of_objects [get_files {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/Eth_10G_PCS_PMA_RX_TX/Eth_10G_PCS_PMA_RX_TX.xci}}] -directory {/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.ip_user_files/sim_scripts} -ip_user_files_dir {/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.ip_user_files} -ipstatic_source_dir {/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.ip_user_files/ipstatic} -use_ip_compiled_libs -force -quiet
+set_property CONFIG.Locations {X1Y10} [get_ips Eth_10G_PCS_PMA_RX_TX]
+generate_target all [get_files  {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/Eth_10G_PCS_PMA_RX_TX/Eth_10G_PCS_PMA_RX_TX.xci}}]
+catch { config_ip_cache -export [get_ips -all Eth_10G_PCS_PMA_RX_TX] }
+export_ip_user_files -of_objects [get_files {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/Eth_10G_PCS_PMA_RX_TX/Eth_10G_PCS_PMA_RX_TX.xci}}] -no_script -sync -force -quiet
+reset_run Eth_10G_PCS_PMA_RX_TX_synth_1
+launch_runs Eth_10G_PCS_PMA_RX_TX_synth_1 -jobs 24
+wait_on_run Eth_10G_PCS_PMA_RX_TX_synth_1
+export_simulation -lib_map_path [list {modelsim=/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.cache/compile_simlib/modelsim} {questa=/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.cache/compile_simlib/questa} {xcelium=/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.cache/compile_simlib/xcelium} {vcs=/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.cache/compile_simlib/vcs} {riviera=/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.cache/compile_simlib/riviera}] -of_objects [get_files {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/Eth_10G_PCS_PMA_RX_TX/Eth_10G_PCS_PMA_RX_TX.xci}}] -directory {/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.ip_user_files/sim_scripts} -ip_user_files_dir {/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.ip_user_files} -ipstatic_source_dir {/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.ip_user_files/ipstatic} -use_ip_compiled_libs -force -quiet
+import_files -norecurse {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gth_fso_64b66b_ex/imports/gtwizard_ultrascale_v1_7_gthe3_common.v}}
+export_ip_user_files -of_objects  [get_files {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/imports/imports/gth_fso_64b66b_example_wrapper.v}}] -no_script -reset -force -quiet
+remove_files  {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/imports/imports/gth_fso_64b66b_example_wrapper.v}}
+foreach p {U4 U3 T2 T1 W4 W3 V2 V1 T6 T5 V6 V5} {
+    set obj [get_package_pins $p]
+    puts "$p -> Bank: [get_property BANK $obj] | Func: [get_property PIN_FUNC $obj] | Site: [get_sites -quiet -of $obj]"
+}
+namespace eval ::sda_audit_1b1 {
+    proc prop {obj key} {
+        if {[lsearch -exact [list_property $obj] $key] < 0} {
+            return {<not exposed>}
+        }
+        return [get_property $key $obj]
+    }
+
+    proc run {} {
+        set project [current_project]
+        if {[llength $project] != 1} {
+            error {Open the current gt_ex_code Vivado project first.}
+        }
+        set project_dir [get_property DIRECTORY $project]
+        set project_name [get_property NAME $project]
+        set stamp [clock format [clock seconds] -format {%Y%m%d_%H%M%S}]
+        set outdir [file normalize [file join $project_dir "audit_1b1_${stamp}_[pid]"]]
+        if {[file exists $outdir]} {
+            error "Evidence directory already exists: $outdir"
+        }
+        file mkdir $outdir
+        set report [open [file join $outdir project_and_xdc.txt] w]
+        puts $report "Vivado: [version -short]"
+        puts $report "Project: $project_name"
+        puts $report "Project directory: $project_dir"
+        puts $report "Part: [get_property PART $project]"
+
+        foreach run [get_runs -quiet] {
+            puts $report "\nRUN: $run"
+            foreach key {SRCSET CONSTRSET STATUS} {
+                puts $report "$key = [prop $run $key]"
+            }
+        }
+        foreach fs [get_filesets -quiet] {
+            if {[prop $fs FILESET_TYPE] eq {Constrs}} {
+                puts $report "\nCONSTRAINT FILESET: $fs"
+                puts $report "TARGET_CONSTRS_FILE = [prop $fs TARGET_CONSTRS_FILE]"
+            }
+        }
+
+        set xdc_files [get_files -all -quiet -filter {FILE_TYPE == XDC}]
+        puts $report "\nREGISTERED XDC OBJECTS: [llength $xdc_files]"
+        foreach f $xdc_files {
+            puts $report "\nXDC: [get_property NAME $f]"
+            foreach key {IS_ENABLED USED_IN USED_IN_SYNTHESIS USED_IN_IMPLEMENTATION PROCESSING_ORDER SCOPED_TO_REF SCOPED_TO_CELLS PARENT_COMPOSITE_FILE} {
+                puts $report "$key = [prop $f $key]"
+            }
+        }
+        set constraints [open [file join $outdir project_constraints_sources.txt] w]
+        foreach f $xdc_files {
+            set path [get_property NAME $f]
+            if {[file tail $path] in {SDAOISL10Gto10G.xdc gt_example_top.xdc} &&
+                [file isfile $path] && [file readable $path]} {
+                set input [open $path r]
+                puts $constraints "==> $path <=="
+                puts $constraints "# IS_ENABLED = [prop $f IS_ENABLED]"
+                puts $constraints [read $input]
+                close $input
+            }
+        }
+        close $constraints
+        foreach usage {synthesis implementation} {
+            set orderfile [file join $outdir "xdc_order_${usage}.txt"]
+            if {[catch {report_compile_order -constraints -used_in $usage -file $orderfile} message]} {
+                puts $report "\nCOMPILE ORDER ERROR ($usage): $message"
+            } else {
+                puts $report "\nCOMPILE ORDER ($usage): $orderfile"
+            }
+        }
+
+        # Capture lower-level Ethernet Wizard/reset HDL needed for literal FSM tracing.
+        # Use registered file objects first, then generated IP paths as a fallback.
+        set candidates {}
+        foreach f [get_files -all -quiet *.v] {
+            set path [get_property NAME $f]
+            set leaf [file tail $path]
+            if {[string match {Eth_10G_PCS_PMA_RX_TX_gt_gtwizard*.v} $leaf] ||
+                ($leaf eq {gtwizard_ultrascale_v1_7_gtwiz_reset.v} &&
+                 [string match {*Eth_10G_PCS_PMA_RX_TX/*} $path])} {
+                if {![string match {*/sim/*} $path]} {
+                    lappend candidates $path
+                }
+            }
+        }
+        set iproot [file join $project_dir "${project_name}.gen" sources_1 ip Eth_10G_PCS_PMA_RX_TX]
+        foreach folder [list [file join $iproot ip_0 synth] [file join $iproot ip_0 hdl] [file join $iproot hdl]] {
+            foreach pattern {Eth_10G_PCS_PMA_RX_TX_gt_gtwizard*.v gtwizard_ultrascale_v1_7_gtwiz_reset.v} {
+                foreach path [glob -nocomplain -directory $folder $pattern] {
+                    lappend candidates $path
+                }
+            }
+        }
+
+        set bundle [open [file join $outdir ethernet_reset_dependencies.txt] w]
+        set copied 0
+        foreach path [lsort -unique $candidates] {
+            if {![file isfile $path] || ![file readable $path]} {
+                puts $report "UNREADABLE HDL: $path"
+                continue
+            }
+            set input [open $path r]
+            set data [read $input]
+            close $input
+            puts $bundle "==> $path <=="
+            puts $bundle $data
+            puts $report "CAPTURED HDL: $path"
+            incr copied
+        }
+        close $bundle
+        puts $report "\nLower-level Ethernet HDL files captured: $copied"
+        if {$copied == 0} {
+            puts $report {HDL capture is incomplete. Check the IP output directory and generated products.}
+        }
+        puts $report {Evidence collection is not a simulation, synthesis, or implementation pass.}
+        close $report
+        puts "Batch 1B.1 evidence written to: $outdir"
+    }
+}
+::sda_audit_1b1::run
+# 1. Cek referensi sebelum menonaktifkan kedua IP Ethernet lama (rx_0 & tx_0)
+foreach ip_old {eth_10g_pcs_pma_rx_0.xci eth_10g_pcs_pma_tx_0.xci} {
+    set f [get_files -quiet $ip_old]
+    if {[llength $f] > 0} {
+        set_property IS_ENABLED false $f
+        puts "Disabled unused PHY IP: $ip_old"
+    }
+}
+# 2. Uji Elaborasi Mode Simulasi (SIM_MODE = 1, tanpa makro SYNTHESIS)
+synth_design -rtl -name rtl_elab_sim1 -top SDAOISL10Gto10G_top -generic SIM_MODE=1
+set_property is_enabled true [get_files  {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/new/tb_SDAOISL10Gto10G_top.v}}]
+# 1. Periksa referensi aktif lalu nonaktifkan 4 IP legacy bila sudah tidak dipanggil
+foreach ip_name {serdes_assembler serdes_framer reset_0 gt} {
+    set hits {}
+    foreach vf [get_files -quiet -of_objects [get_filesets {sources_1 sim_1}] -filter {IS_ENABLED && (FILE_TYPE == "Verilog" || FILE_TYPE == "SystemVerilog")}] {
+        set fp [open $vf r]
+        set txt [read $fp]
+        close $fp
+        if {[regexp -line "^\\s*${ip_name}\\s+(\\(|#|\[a-zA-Z_\]\\w*)" $txt]} {
+            lappend hits [file tail $vf]
+        }
+    }
+    if {[llength $hits] == 0} {
+        set xci [get_files -quiet "${ip_name}.xci"]
+        if {[llength $xci] > 0} {
+            set_property IS_ENABLED false $xci
+            puts "SAFE DISABLED : ${ip_name}.xci (0 active HDL instantiations)"
+        }
+    } else {
+        puts "KEPT ENABLED  : ${ip_name}.xci (referenced by: $hits)"
+    }
+}
+# 2. Uji Elaborasi RTL Mode Hardware (SIM_MODE = 0)
+synth_design -rtl -name rtl_elab_hw0 -top SDAOISL10Gto10G_top -generic SIM_MODE=0
+puts "HW Elab Eth Duplex PHY : [get_cells -quiet -hierarchical -filter {REF_NAME == Eth_10G_PCS_PMA_RX_TX || ORIG_REF_NAME == Eth_10G_PCS_PMA_RX_TX}]"
+puts "HW Elab FSO GTH Core   : [get_cells -quiet -hierarchical -filter {REF_NAME == gth_fso_64b66b || ORIG_REF_NAME == gth_fso_64b66b}]"
+puts "HW Elab VIO Core       : [get_cells -quiet -hierarchical -filter {REF_NAME == gt_vio_0 || ORIG_REF_NAME == gt_vio_0}]"
+puts "HW Elab Sim Common     : [get_cells -quiet -hierarchical *u_sim_local_gthe3_common*]"
+close_design
+# 1. Periksa referensi aktif lalu nonaktifkan 4 IP legacy bila sudah tidak dipanggil
+foreach ip_name {serdes_assembler serdes_framer reset_0 gt} {
+    set hits {}
+    foreach vf [get_files -quiet -of_objects [get_filesets {sources_1 sim_1}] -filter {IS_ENABLED && (FILE_TYPE == "Verilog" || FILE_TYPE == "SystemVerilog")}] {
+        set fp [open $vf r]
+        set txt [read $fp]
+        close $fp
+        if {[regexp -line "^\\s*${ip_name}\\s+(\\(|#|\[a-zA-Z_\]\\w*)" $txt]} {
+            lappend hits [file tail $vf]
+        }
+    }
+    if {[llength $hits] == 0} {
+        set xci [get_files -quiet "${ip_name}.xci"]
+        if {[llength $xci] > 0} {
+            set_property IS_ENABLED false $xci
+            puts "SAFE DISABLED : ${ip_name}.xci (0 active HDL instantiations)"
+        }
+    } else {
+        puts "KEPT ENABLED  : ${ip_name}.xci (referenced by: $hits)"
+    }
+}
+# 2. Uji Elaborasi RTL Mode Hardware (SIM_MODE = 0)
+synth_design -rtl -name rtl_elab_hw0 -top SDAOISL10Gto10G_top -generic SIM_MODE=0
+puts "HW Elab Eth Duplex PHY : [get_cells -quiet -hierarchical -filter {REF_NAME == Eth_10G_PCS_PMA_RX_TX || ORIG_REF_NAME == Eth_10G_PCS_PMA_RX_TX}]"
+puts "HW Elab FSO GTH Core   : [get_cells -quiet -hierarchical -filter {REF_NAME == gth_fso_64b66b || ORIG_REF_NAME == gth_fso_64b66b}]"
+puts "HW Elab VIO Core       : [get_cells -quiet -hierarchical -filter {REF_NAME == gt_vio_0 || ORIG_REF_NAME == gt_vio_0}]"
+puts "HW Elab Sim Common     : [get_cells -quiet -hierarchical *u_sim_local_gthe3_common*]"
+close_design
+set_property is_enabled false [get_files  {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/new/top.v}}]
+set_property is_enabled false [get_files  {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/new/encoder/framer.v}}]
+set_property is_enabled false [get_files  {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/new/encoder/framer_top.v}}]
+set_property is_enabled false [get_files  {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/new/decoder/assembler.v}}]
+# 1. Periksa referensi aktif lalu nonaktifkan 4 IP legacy bila sudah tidak dipanggil
+foreach ip_name {serdes_assembler serdes_framer reset_0 gt} {
+    set hits {}
+    foreach vf [get_files -quiet -of_objects [get_filesets {sources_1 sim_1}] -filter {IS_ENABLED && (FILE_TYPE == "Verilog" || FILE_TYPE == "SystemVerilog")}] {
+        set fp [open $vf r]
+        set txt [read $fp]
+        close $fp
+        if {[regexp -line "^\\s*${ip_name}\\s+(\\(|#|\[a-zA-Z_\]\\w*)" $txt]} {
+            lappend hits [file tail $vf]
+        }
+    }
+    if {[llength $hits] == 0} {
+        set xci [get_files -quiet "${ip_name}.xci"]
+        if {[llength $xci] > 0} {
+            set_property IS_ENABLED false $xci
+            puts "SAFE DISABLED : ${ip_name}.xci (0 active HDL instantiations)"
+        }
+    } else {
+        puts "KEPT ENABLED  : ${ip_name}.xci (referenced by: $hits)"
+    }
+}
+# 2. Uji Elaborasi RTL Mode Hardware (SIM_MODE = 0)
+synth_design -rtl -name rtl_elab_hw0 -top SDAOISL10Gto10G_top -generic SIM_MODE=0
+puts "HW Elab Eth Duplex PHY : [get_cells -quiet -hierarchical -filter {REF_NAME == Eth_10G_PCS_PMA_RX_TX || ORIG_REF_NAME == Eth_10G_PCS_PMA_RX_TX}]"
+puts "HW Elab FSO GTH Core   : [get_cells -quiet -hierarchical -filter {REF_NAME == gth_fso_64b66b || ORIG_REF_NAME == gth_fso_64b66b}]"
+puts "HW Elab VIO Core       : [get_cells -quiet -hierarchical -filter {REF_NAME == gt_vio_0 || ORIG_REF_NAME == gt_vio_0}]"
+puts "HW Elab Sim Common     : [get_cells -quiet -hierarchical *u_sim_local_gthe3_common*]"
+close_design
+set_property is_enabled false [get_files  {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/imports/gt_example_wrapper.v}}]
+set_property is_enabled true [get_files  {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/imports/gt_example_wrapper.v}}]
+# 1. Periksa referensi aktif lalu nonaktifkan 4 IP legacy bila sudah tidak dipanggil
+foreach ip_name {serdes_assembler serdes_framer reset_0 gt} {
+    set hits {}
+    foreach vf [get_files -quiet -of_objects [get_filesets {sources_1 sim_1}] -filter {IS_ENABLED && (FILE_TYPE == "Verilog" || FILE_TYPE == "SystemVerilog")}] {
+        set fp [open $vf r]
+        set txt [read $fp]
+        close $fp
+        if {[regexp -line "^\\s*${ip_name}\\s+(\\(|#|\[a-zA-Z_\]\\w*)" $txt]} {
+            lappend hits [file tail $vf]
+        }
+    }
+    if {[llength $hits] == 0} {
+        set xci [get_files -quiet "${ip_name}.xci"]
+        if {[llength $xci] > 0} {
+            set_property IS_ENABLED false $xci
+            puts "SAFE DISABLED : ${ip_name}.xci (0 active HDL instantiations)"
+        }
+    } else {
+        puts "KEPT ENABLED  : ${ip_name}.xci (referenced by: $hits)"
+    }
+}
+# 2. Uji Elaborasi RTL Mode Hardware (SIM_MODE = 0)
+synth_design -rtl -name rtl_elab_hw0 -top SDAOISL10Gto10G_top -generic SIM_MODE=0
+puts "HW Elab Eth Duplex PHY : [get_cells -quiet -hierarchical -filter {REF_NAME == Eth_10G_PCS_PMA_RX_TX || ORIG_REF_NAME == Eth_10G_PCS_PMA_RX_TX}]"
+puts "HW Elab FSO GTH Core   : [get_cells -quiet -hierarchical -filter {REF_NAME == gth_fso_64b66b || ORIG_REF_NAME == gth_fso_64b66b}]"
+puts "HW Elab VIO Core       : [get_cells -quiet -hierarchical -filter {REF_NAME == gt_vio_0 || ORIG_REF_NAME == gt_vio_0}]"
+puts "HW Elab Sim Common     : [get_cells -quiet -hierarchical *u_sim_local_gthe3_common*]"
+close_design
+set_property is_enabled false [get_files  {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/new/encoder/encoder_top.v}}]
+set_property is_enabled false [get_files  {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/new/decoder/decoder_top.v}}]
+set_property is_enabled false [get_files  {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/new/decoder/assembler_top.v}}]
+set_property is_enabled false [get_files  {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/new/packet_rec.v}}]
+set_property is_enabled false [get_files  {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/new/encoder/crc_16.v} {/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/new/encoder/crc_32.v}}]
+set legacy_gt_files [get_files -quiet {
+    *gt_example_top.v *gt_example_wrapper.v *gt_example_wrapper_functions.v
+    *gt_example_init.v *gt_example_bit_sync.v *gt_example_reset_sync.v
+    *gt_example_gtwiz_userclk_tx.v *gt_example_gtwiz_userclk_rx.v
+    *gt_example_stimulus*.v *gt_example_checking*.v *gt_prbs_any.v
+}]
+if {[llength $legacy_gt_files] > 0} { set_property IS_ENABLED false $legacy_gt_files }
+if {[llength [get_files -quiet gt.xci]] > 0} { set_property IS_ENABLED false [get_files -quiet gt.xci] }
+set_property USED_IN_SYNTHESIS false [get_files -quiet *tb_SDAOISL10Gto10G_top.v]
+set_property USED_IN_IMPLEMENTATION false [get_files -quiet *tb_SDAOISL10Gto10G_top.v]
+set_property top SDAOISL10Gto10G_top [get_filesets sources_1]
+set_property top tb_SDAOISL10Gto10G_top [get_filesets sim_1]
+update_compile_order -fileset sources_1
+update_compile_order -fileset sim_1
+synth_design -rtl -name rtl_elab_hw0 -top SDAOISL10Gto10G_top -generic SIM_MODE=0
+close_design
+launch_simulation
+source tb_SDAOISL10Gto10G_top.tcl
+close_sim -force
+set_property top tb_SDAOISL10Gto10G_top [get_filesets sim_1]
+launch_simulation
+source tb_SDAOISL10Gto10G_top.tcl
+remove_wave [get_waves *]
+add_wave_divider "GRP 1: PC 1 Ingress Packet Gen & 1900B/100B Segmentation (clk_tx)"
+add_wave /tb_SDAOISL10Gto10G_top/clk_tx /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_valid /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_last /tb_SDAOISL10Gto10G_top/grp1_seg_valid /tb_SDAOISL10Gto10G_top/grp1_seg_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp1_pc1_gen_data /tb_SDAOISL10Gto10G_top/grp1_seg_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp1_pc1_byte_cnt /tb_SDAOISL10Gto10G_top/gen_pkt_completed_cnt /tb_SDAOISL10Gto10G_top/grp1_seg_active_bytes /tb_SDAOISL10Gto10G_top/seg_completed_cnt /tb_SDAOISL10Gto10G_top/seg_size_mismatch_cnt
+add_wave_divider "GRP 2: TX FSO Framer (16B Header + 1912B Payload: IDLE, DAT1, DAT2, MGMT)"
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/grp2_tx_frame_str
+add_wave /tb_SDAOISL10Gto10G_top/grp2_hdr_valid /tb_SDAOISL10Gto10G_top/grp2_pld_valid /tb_SDAOISL10Gto10G_top/grp2_pld_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp2_hdr_data /tb_SDAOISL10Gto10G_top/grp2_pld_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp2_tx_txfn /tb_SDAOISL10Gto10G_top/grp2_hdr_byte_cnt /tb_SDAOISL10Gto10G_top/grp2_pld_byte_cnt /tb_SDAOISL10Gto10G_top/tx_idle_frame_cnt /tb_SDAOISL10Gto10G_top/tx_data_frame_cnt /tb_SDAOISL10Gto10G_top/tx_mgmt_frame_cnt
+add_wave_divider "GRP 3: TX CDC 1 & 200 MHz FEC Encoder (RS + Scrambler + LPC)"
+add_wave /tb_SDAOISL10Gto10G_top/clk_200m /tb_SDAOISL10Gto10G_top/grp3_cdc1_hdr_dv /tb_SDAOISL10Gto10G_top/grp3_cdc1_pld_dv /tb_SDAOISL10Gto10G_top/grp3_scr_dv /tb_SDAOISL10Gto10G_top/grp3_lpc_dv
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp3_cdc1_hdr_data /tb_SDAOISL10Gto10G_top/grp3_cdc1_pld_data /tb_SDAOISL10Gto10G_top/grp3_scr_data /tb_SDAOISL10Gto10G_top/grp3_lpc_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp3_scr_byte_cnt /tb_SDAOISL10Gto10G_top/grp3_lpc_byte_cnt
+add_wave_divider "GRP 4: TX Gearbox 128, CDC 2 & Channel Error Injector"
+add_wave /tb_SDAOISL10Gto10G_top/grp4_gb128_valid /tb_SDAOISL10Gto10G_top/grp4_cdc2_valid /tb_SDAOISL10Gto10G_top/grp4_tx_fso_valid
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp4_preamble_72b /tb_SDAOISL10Gto10G_top/grp4_tx_fso_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp4_tx_byte_cnt /tb_SDAOISL10Gto10G_top/grp4_tx_frame_id /tb_SDAOISL10Gto10G_top/grp4_corrupted_words
+add_wave_divider "GRP 5: GTH 64B/66B Optical Loopback & RX Elastic Pause Telemetry (clk_rx)"
+add_wave /tb_SDAOISL10Gto10G_top/clk_rx /tb_SDAOISL10Gto10G_top/gth_link_up /tb_SDAOISL10Gto10G_top/rx_block_locked /tb_SDAOISL10Gto10G_top/grp5_rx_fso_valid
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp5_rx_fso_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp5_rx_byte_cnt /tb_SDAOISL10Gto10G_top/grp5_rx_frame_id /tb_SDAOISL10Gto10G_top/rx_fso_valid_words_total /tb_SDAOISL10Gto10G_top/rx_fso_valid_pause_events /tb_SDAOISL10Gto10G_top/rx_fso_valid_pause_cycles
+add_wave_divider "GRP 6: RX CDC 3 & 200 MHz FEC Decoder (Demux 128, LPC Repair, RS Repair)"
+add_wave /tb_SDAOISL10Gto10G_top/rx_preamble_locked /tb_SDAOISL10Gto10G_top/grp6_cdc3_valid /tb_SDAOISL10Gto10G_top/grp6_rs_hdr_dv /tb_SDAOISL10Gto10G_top/grp6_rs_pld_dv
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp6_rx_preamble_72b /tb_SDAOISL10Gto10G_top/grp6_rs_hdr_data /tb_SDAOISL10Gto10G_top/grp6_rs_pld_data
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/lpc_completed_bursts /tb_SDAOISL10Gto10G_top/lpc_intra_burst_gap_cnt /tb_SDAOISL10Gto10G_top/grp6_lpc_repaired_bits /tb_SDAOISL10Gto10G_top/grp6_rs_repaired_syms /tb_SDAOISL10Gto10G_top/grp6_rs_pld_byte_cnt
+add_wave_divider "GRP 7: RX CDC 4, Deframer CRC-16/32, Closed-Loop ARQ & MGMT 5000km"
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/grp7_rx_frame_str
+add_wave /tb_SDAOISL10Gto10G_top/grp7_hdr_check_done /tb_SDAOISL10Gto10G_top/grp7_hdr_crc16_ok /tb_SDAOISL10Gto10G_top/grp7_pld_check_done /tb_SDAOISL10Gto10G_top/grp7_pld_crc32_ok /tb_SDAOISL10Gto10G_top/grp7_arq_fb_valid /tb_SDAOISL10Gto10G_top/grp7_arq_fb_ack /tb_SDAOISL10Gto10G_top/grp7_mgmt_valid
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/grp7_rx_txfn /tb_SDAOISL10Gto10G_top/grp7_arq_fb_rxfn /tb_SDAOISL10Gto10G_top/rx_hdr_crc_pass_cnt /tb_SDAOISL10Gto10G_top/rx_hdr_crc_fail_cnt /tb_SDAOISL10Gto10G_top/rx_pld_crc_pass_cnt /tb_SDAOISL10Gto10G_top/rx_pld_crc_fail_cnt /tb_SDAOISL10Gto10G_top/rx_idle_frame_cnt /tb_SDAOISL10Gto10G_top/rx_data_frame_cnt /tb_SDAOISL10Gto10G_top/mgmt_valid_event_cnt /tb_SDAOISL10Gto10G_top/mgmt_range_mismatch_cnt
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/mgmt_captured_range
+add_wave_divider "GRP 8: RX Ethernet Reassembly (2x502W) & PC 2 10G XGMII Egress (2x2000B MAC)"
+add_wave /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_valid /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_last
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/grp8_reasm_eth_data /tb_SDAOISL10Gto10G_top/pc2_xgmii_txd /tb_SDAOISL10Gto10G_top/pc2_xgmii_txc
+add_wave -radix unsigned /tb_SDAOISL10Gto10G_top/reasm_pkt_502_cnt /tb_SDAOISL10Gto10G_top/scb_matched_words /tb_SDAOISL10Gto10G_top/xgmii_pkt_completed_cnt /tb_SDAOISL10Gto10G_top/xgmii_mac_words_ok /tb_SDAOISL10Gto10G_top/xgmii_mac_word_errors /tb_SDAOISL10Gto10G_top/xgmii_ctrl_errors /tb_SDAOISL10Gto10G_top/xgmii_min3_idle_verified_pkts /tb_SDAOISL10Gto10G_top/inter_pkt1_to_pkt2_idle_cycles
+add_wave -radix ascii /tb_SDAOISL10Gto10G_top/xgmii_captured_ascii
+add_wave -radix hex /tb_SDAOISL10Gto10G_top/xgmii_captured_fcs
+close_sim
+restart
+launch_simulation
+source tb_SDAOISL10Gto10G_top.tcl
+restart
+run all
+restart
+run all
+restart
+run all
+restart
+run all
+close_sim -force
+set_property generic {CH_ERROR_MODE=1} [get_filesets sim_1]
+launch_simulation
+source tb_SDAOISL10Gto10G_top.tcl
+run all
+close_sim -force
+set_property generic {CH_ERROR_MODE=2} [get_filesets sim_1]
+launch_simulation
+source tb_SDAOISL10Gto10G_top.tcl
+run all
+set_property generic {} [get_filesets sim_1]
+restart
+run all
+close_sim -force
+set_property generic {CH_ERROR_MODE=0} [get_filesets sim_1]
+launch_simulation
+source tb_SDAOISL10Gto10G_top.tcl
+run all
+relaunch_sim
+set_property generic {} [get_filesets sim_1]
+close_sim -force
+launch_simulation
+source tb_SDAOISL10Gto10G_top.tcl
+run all
+close_sim -force
+launch_simulation
+source tb_SDAOISL10Gto10G_top.tcl
+run all
+close_sim -force
+launch_simulation
+source tb_SDAOISL10Gto10G_top.tcl
+run all
+close_sim -force
+launch_simulation
+source tb_SDAOISL10Gto10G_top.tcl
+run all
+close_sim
+close [ open {/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/new/tb_SDAOISL_shared_qpll0_hw_mode.v} w ]
+add_files {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/new/tb_SDAOISL_shared_qpll0_hw_mode.v}}
+close [ open {/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/new/tb_SDAOISL10Gto10G_top_Hardwaremode.v} w ]
+add_files {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/new/tb_SDAOISL10Gto10G_top_Hardwaremode.v}}
+export_ip_user_files -of_objects  [get_files {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/new/tb_SDAOISL_shared_qpll0_hw_mode.v}}] -no_script -reset -force -quiet
+remove_files  {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/new/tb_SDAOISL_shared_qpll0_hw_mode.v}}
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top tb_SDAOISL10Gto10G_top_Hardwaremode [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode DisplayOnly [current_project]
+launch_simulation
+source tb_SDAOISL10Gto10G_top_Hardwaremode.tcl
+close_sim -force
+set_property generic {} [get_filesets sim_1]
+set_property USED_IN_SYNTHESIS false [get_files -quiet *tb_SDAOISL10Gto10G_top_Hardwaremode.v]
+set_property USED_IN_IMPLEMENTATION false [get_files -quiet *tb_SDAOISL10Gto10G_top_Hardwaremode.v]
+set_property top tb_SDAOISL10Gto10G_top_Hardwaremode [get_filesets sim_1]
+launch_simulation
+source tb_SDAOISL10Gto10G_top_Hardwaremode.tcl
+remove_wave [get_waves *]
+add_wave_divider "1. SHARED QPLL0 & OWNER SUPERVISOR (100 MHz)"
+add_wave /tb_SDAOISL10Gto10G_top_Hardwaremode/clk_100m /tb_SDAOISL10Gto10G_top_Hardwaremode/shared_qpll0_lock /tb_SDAOISL10Gto10G_top_Hardwaremode/eth_reset /tb_SDAOISL10Gto10G_top_Hardwaremode/qpllreset_owner /tb_SDAOISL10Gto10G_top_Hardwaremode/qpll_sup_state /tb_SDAOISL10Gto10G_top_Hardwaremode/qpll_retry_cnt
+add_wave_divider "2. SFP1 ETHERNET 10GBASE-R OWNER (X1Y10)"
+add_wave /tb_SDAOISL10Gto10G_top_Hardwaremode/eth_txuserrdy /tb_SDAOISL10Gto10G_top_Hardwaremode/eth_resetdone /tb_SDAOISL10Gto10G_top_Hardwaremode/eth_dp_rst_n /tb_SDAOISL10Gto10G_top_Hardwaremode/eth_pcs_block_lock
+add_wave_divider "3. SFP2 FSO 64B/66B & PG182 RECOVERY (X1Y9)"
+add_wave /tb_SDAOISL10Gto10G_top_Hardwaremode/fso_gtpowergood /tb_SDAOISL10Gto10G_top_Hardwaremode/fso_rec_state /tb_SDAOISL10Gto10G_top_Hardwaremode/fso_tx_dp_rst_puls /tb_SDAOISL10Gto10G_top_Hardwaremode/fso_rx_dp_rst_puls /tb_SDAOISL10Gto10G_top_Hardwaremode/gth_tx_ready /tb_SDAOISL10Gto10G_top_Hardwaremode/gth_rx_ready /tb_SDAOISL10Gto10G_top_Hardwaremode/gth_link_up /tb_SDAOISL10Gto10G_top_Hardwaremode/rx_block_locked /tb_SDAOISL10Gto10G_top_Hardwaremode/rx_preamble_locked
+add_wave_divider "4. TEST WINDOW MARKERS & POST-RECOVERY FRAMES"
+add_wave /tb_SDAOISL10Gto10G_top_Hardwaremode/mon_fso_local_rst_window /tb_SDAOISL10Gto10G_top_Hardwaremode/mon_sfp2_los_window /tb_SDAOISL10Gto10G_top_Hardwaremode/mon_qpll_fault_window /tb_SDAOISL10Gto10G_top_Hardwaremode/post_rec_preamble_cnt /tb_SDAOISL10Gto10G_top_Hardwaremode/post_rec_hdr_ok_cnt
+restart
+run all
+relaunch_sim
+run all
+relaunch_sim
+run all
+close_sim
+launch_simulation
+source tb_SDAOISL10Gto10G_top_Hardwaremode.tcl
+close_sim -force
+set_property generic {} [get_filesets sim_1]
+set_property top tb_SDAOISL10Gto10G_top_Hardwaremode [get_filesets sim_1]
+launch_simulation
+source tb_SDAOISL10Gto10G_top_Hardwaremode.tcl
+remove_wave [get_waves *]
+add_wave_divider "1. SHARED QPLL0 & OWNER SUPERVISOR (100 MHz)"
+add_wave /tb_SDAOISL10Gto10G_top_Hardwaremode/clk_100m /tb_SDAOISL10Gto10G_top_Hardwaremode/shared_qpll0_lock /tb_SDAOISL10Gto10G_top_Hardwaremode/eth_reset /tb_SDAOISL10Gto10G_top_Hardwaremode/qpllreset_owner /tb_SDAOISL10Gto10G_top_Hardwaremode/qpll_sup_state /tb_SDAOISL10Gto10G_top_Hardwaremode/qpll_retry_cnt
+add_wave_divider "2. SFP1 ETHERNET 10GBASE-R OWNER (X1Y10)"
+add_wave /tb_SDAOISL10Gto10G_top_Hardwaremode/eth_txuserrdy /tb_SDAOISL10Gto10G_top_Hardwaremode/eth_resetdone /tb_SDAOISL10Gto10G_top_Hardwaremode/eth_dp_rst_n /tb_SDAOISL10Gto10G_top_Hardwaremode/eth_pcs_block_lock
+add_wave_divider "3. SFP2 FSO DIRECTIONAL QUIESCE, STICKY & RECOVERY (X1Y9)"
+add_wave /tb_SDAOISL10Gto10G_top_Hardwaremode/fso_qpll_ok_sticky /tb_SDAOISL10Gto10G_top_Hardwaremode/fso_tx_quiesce /tb_SDAOISL10Gto10G_top_Hardwaremode/fso_rx_quiesce /tb_SDAOISL10Gto10G_top_Hardwaremode/fso_rec_state /tb_SDAOISL10Gto10G_top_Hardwaremode/fso_tx_dp_rst_puls /tb_SDAOISL10Gto10G_top_Hardwaremode/fso_rx_dp_rst_puls /tb_SDAOISL10Gto10G_top_Hardwaremode/gth_tx_ready /tb_SDAOISL10Gto10G_top_Hardwaremode/gth_rx_ready /tb_SDAOISL10Gto10G_top_Hardwaremode/rx_block_locked /tb_SDAOISL10Gto10G_top_Hardwaremode/rx_preamble_locked
+add_wave_divider "4. TEST WINDOWS (P2 OVERLAP, P3 LOS, P4 10ns, P5 SUSTAINED)"
+add_wave /tb_SDAOISL10Gto10G_top_Hardwaremode/mon_fso_local_rst_window /tb_SDAOISL10Gto10G_top_Hardwaremode/mon_sfp2_los_window /tb_SDAOISL10Gto10G_top_Hardwaremode/mon_transient_lock_window /tb_SDAOISL10Gto10G_top_Hardwaremode/mon_qpll_fault_window
+restart
+run all
+catch {close_sim -force}
+set_property top tb_SDAOISL10Gto10G_top [get_filesets sim_1]
+set_property generic {CH_ERROR_MODE=0} [get_filesets sim_1]
+launch_simulation
+source tb_SDAOISL10Gto10G_top.tcl
+run all
+close_sim
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top tb_SDAOISL10Gto10G_top_Hardwaremode [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode DisplayOnly [current_project]
+launch_simulation
+launch_simulation
+set_property is_enabled false [get_files  {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/imports/gt_example_top_sim.v}}]

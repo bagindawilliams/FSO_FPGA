@@ -1,0 +1,579 @@
+Vivado: 2025.2
+Project: gt_ex
+Project directory: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code
+Part: xcku060-ffva1156-2-i
+
+RUN: synth_1
+SRCSET = sources_1
+CONSTRSET = constrs_1
+STATUS = Out-of-date
+
+RUN: impl_1
+SRCSET = sources_1
+CONSTRSET = constrs_1
+STATUS = Out-of-date
+
+RUN: gth_fso_64b66b_synth_1
+SRCSET = gth_fso_64b66b
+CONSTRSET = gth_fso_64b66b
+STATUS = synth_design Complete!
+
+RUN: gth_fso_64b66b_impl_1
+SRCSET = gth_fso_64b66b
+CONSTRSET = gth_fso_64b66b
+STATUS = Not started
+
+RUN: Eth_10G_PCS_PMA_RX_TX_synth_1
+SRCSET = Eth_10G_PCS_PMA_RX_TX
+CONSTRSET = Eth_10G_PCS_PMA_RX_TX
+STATUS = synth_design Complete!
+
+RUN: Eth_10G_PCS_PMA_RX_TX_impl_1
+SRCSET = Eth_10G_PCS_PMA_RX_TX
+CONSTRSET = Eth_10G_PCS_PMA_RX_TX
+STATUS = Not started
+
+CONSTRAINT FILESET: constrs_1
+TARGET_CONSTRS_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/constrs_1/new/SDAOISL10Gto10G.xdc
+
+REGISTERED XDC OBJECTS: 53
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/sda_codec_0.gen/sources_1/ip/serdes_assembler/serdes_assembler.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = EARLY
+SCOPED_TO_REF = serdes_assembler
+SCOPED_TO_CELLS = U0
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/serdes_assembler/serdes_assembler.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/sda_codec_0.gen/sources_1/ip/serdes_assembler/serdes_assembler_ooc.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation out_of_context
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = EARLY
+SCOPED_TO_REF = serdes_assembler
+SCOPED_TO_CELLS = U0
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/serdes_assembler/serdes_assembler.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/reset_0/reset_0_board.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation board
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = EARLY
+SCOPED_TO_REF = reset_0
+SCOPED_TO_CELLS = U0
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/reset_0/reset_0.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/reset_0/reset_0_ooc.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation out_of_context
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = EARLY
+SCOPED_TO_REF = reset_0
+SCOPED_TO_CELLS = U0
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/reset_0/reset_0.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/gt/synth/gt_ooc.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation out_of_context
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = EARLY
+SCOPED_TO_REF = gt
+SCOPED_TO_CELLS = inst
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/gt/gt.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/gt/synth/gt.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = EARLY
+SCOPED_TO_REF = gt
+SCOPED_TO_CELLS = inst
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/gt/gt.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/gt_vio_0/gt_vio_0.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = EARLY
+SCOPED_TO_REF = gt_vio_0
+SCOPED_TO_CELLS = 
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/gt_vio_0/gt_vio_0.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/gt_vio_0/gt_vio_0_ooc.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation out_of_context
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = EARLY
+SCOPED_TO_REF = gt_vio_0
+SCOPED_TO_CELLS = 
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/gt_vio_0/gt_vio_0.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/sda_codec_0.gen/sources_1/ip/serdes_framer/serdes_framer.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = EARLY
+SCOPED_TO_REF = serdes_framer
+SCOPED_TO_CELLS = U0
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/serdes_framer/serdes_framer.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/sda_codec_0.gen/sources_1/ip/serdes_framer/serdes_framer_ooc.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation out_of_context
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = EARLY
+SCOPED_TO_REF = serdes_framer
+SCOPED_TO_CELLS = U0
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/serdes_framer/serdes_framer.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/sda_codec_0.gen/sources_1/ip/delay_combiner/delay_combiner.xdc
+IS_ENABLED = 0
+USED_IN = synthesis implementation
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = EARLY
+SCOPED_TO_REF = delay_combiner
+SCOPED_TO_CELLS = U0
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/delay_combiner/delay_combiner.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/sda_codec_0.gen/sources_1/ip/delay_combiner/delay_combiner_ooc.xdc
+IS_ENABLED = 0
+USED_IN = synthesis implementation out_of_context
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = EARLY
+SCOPED_TO_REF = delay_combiner
+SCOPED_TO_CELLS = U0
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/delay_combiner/delay_combiner.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/eth_10g_pcs_pma_tx_0/ip_0/synth/eth_10g_pcs_pma_tx_0_gt_ooc.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation out_of_context
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = EARLY
+SCOPED_TO_REF = eth_10g_pcs_pma_tx_0_gt
+SCOPED_TO_CELLS = inst
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/eth_10g_pcs_pma_tx_0/ip_0/eth_10g_pcs_pma_tx_0_gt.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/eth_10g_pcs_pma_tx_0/ip_0/synth/eth_10g_pcs_pma_tx_0_gt.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = EARLY
+SCOPED_TO_REF = eth_10g_pcs_pma_tx_0_gt
+SCOPED_TO_CELLS = inst
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/eth_10g_pcs_pma_tx_0/ip_0/eth_10g_pcs_pma_tx_0_gt.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/eth_10g_pcs_pma_tx_0/synth/eth_10g_pcs_pma_tx_0_ooc.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation out_of_context
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = EARLY
+SCOPED_TO_REF = eth_10g_pcs_pma_tx_0
+SCOPED_TO_CELLS = inst
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/eth_10g_pcs_pma_tx_0/eth_10g_pcs_pma_tx_0.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/eth_10g_pcs_pma_tx_0/synth/eth_10g_pcs_pma_tx_0.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = EARLY
+SCOPED_TO_REF = eth_10g_pcs_pma_tx_0
+SCOPED_TO_CELLS = inst
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/eth_10g_pcs_pma_tx_0/eth_10g_pcs_pma_tx_0.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/eth_10g_pcs_pma_tx_0/synth/eth_10g_pcs_pma_tx_0_clocks.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = LATE
+SCOPED_TO_REF = eth_10g_pcs_pma_tx_0
+SCOPED_TO_CELLS = inst
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/eth_10g_pcs_pma_tx_0/eth_10g_pcs_pma_tx_0.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/sda_codec_0.gen/sources_1/ip/cross_logic_gth_load/cross_logic_gth_load.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = EARLY
+SCOPED_TO_REF = cross_logic_gth_load
+SCOPED_TO_CELLS = U0
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/cross_logic_gth_load/cross_logic_gth_load.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/sda_codec_0.gen/sources_1/ip/cross_logic_gth_load/cross_logic_gth_load_clocks.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = LATE
+SCOPED_TO_REF = cross_logic_gth_load
+SCOPED_TO_CELLS = U0
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/cross_logic_gth_load/cross_logic_gth_load.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/sda_codec_0.gen/sources_1/ip/cross_logic_gth_load/cross_logic_gth_load_ooc.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation out_of_context
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = EARLY
+SCOPED_TO_REF = cross_logic_gth_load
+SCOPED_TO_CELLS = U0
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/cross_logic_gth_load/cross_logic_gth_load.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/sda_codec_0.gen/sources_1/ip/cross_logic_gth_head/cross_logic_gth_head.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = EARLY
+SCOPED_TO_REF = cross_logic_gth_head
+SCOPED_TO_CELLS = U0
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/cross_logic_gth_head/cross_logic_gth_head.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/sda_codec_0.gen/sources_1/ip/cross_logic_gth_head/cross_logic_gth_head_clocks.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = LATE
+SCOPED_TO_REF = cross_logic_gth_head
+SCOPED_TO_CELLS = U0
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/cross_logic_gth_head/cross_logic_gth_head.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/sda_codec_0.gen/sources_1/ip/cross_logic_gth_head/cross_logic_gth_head_ooc.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation out_of_context
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = EARLY
+SCOPED_TO_REF = cross_logic_gth_head
+SCOPED_TO_CELLS = U0
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/cross_logic_gth_head/cross_logic_gth_head.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/bram_rs/bram_rs_ooc.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation out_of_context
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = EARLY
+SCOPED_TO_REF = bram_rs
+SCOPED_TO_CELLS = U0
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/bram_rs/bram_rs.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/sda_codec_0.gen/sources_1/ip/cross_gth_logic/cross_gth_logic.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = EARLY
+SCOPED_TO_REF = cross_gth_logic
+SCOPED_TO_CELLS = U0
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/cross_gth_logic/cross_gth_logic.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/sda_codec_0.gen/sources_1/ip/cross_gth_logic/cross_gth_logic_clocks.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = LATE
+SCOPED_TO_REF = cross_gth_logic
+SCOPED_TO_CELLS = U0
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/cross_gth_logic/cross_gth_logic.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/sda_codec_0.gen/sources_1/ip/cross_gth_logic/cross_gth_logic_ooc.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation out_of_context
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = EARLY
+SCOPED_TO_REF = cross_gth_logic
+SCOPED_TO_CELLS = U0
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/cross_gth_logic/cross_gth_logic.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/sda_codec_0.gen/sources_1/ip/cross_logic_gth/cross_logic_gth.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = EARLY
+SCOPED_TO_REF = cross_logic_gth
+SCOPED_TO_CELLS = U0
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/cross_logic_gth/cross_logic_gth.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/sda_codec_0.gen/sources_1/ip/cross_logic_gth/cross_logic_gth_clocks.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = LATE
+SCOPED_TO_REF = cross_logic_gth
+SCOPED_TO_CELLS = U0
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/cross_logic_gth/cross_logic_gth.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/sda_codec_0.gen/sources_1/ip/cross_logic_gth/cross_logic_gth_ooc.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation out_of_context
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = EARLY
+SCOPED_TO_REF = cross_logic_gth
+SCOPED_TO_CELLS = U0
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/cross_logic_gth/cross_logic_gth.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/sda_codec_0.gen/sources_1/ip/cross_gth_logic_load/cross_gth_logic_load.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = EARLY
+SCOPED_TO_REF = cross_gth_logic_load
+SCOPED_TO_CELLS = U0
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/cross_gth_logic_load/cross_gth_logic_load.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/sda_codec_0.gen/sources_1/ip/cross_gth_logic_load/cross_gth_logic_load_clocks.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = LATE
+SCOPED_TO_REF = cross_gth_logic_load
+SCOPED_TO_CELLS = U0
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/cross_gth_logic_load/cross_gth_logic_load.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/sda_codec_0.gen/sources_1/ip/cross_gth_logic_load/cross_gth_logic_load_ooc.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation out_of_context
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = EARLY
+SCOPED_TO_REF = cross_gth_logic_load
+SCOPED_TO_CELLS = U0
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/cross_gth_logic_load/cross_gth_logic_load.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/sda_codec_0.gen/sources_1/ip/cross_gth_logic_head/cross_gth_logic_head.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = EARLY
+SCOPED_TO_REF = cross_gth_logic_head
+SCOPED_TO_CELLS = U0
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/cross_gth_logic_head/cross_gth_logic_head.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/sda_codec_0.gen/sources_1/ip/cross_gth_logic_head/cross_gth_logic_head_clocks.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = LATE
+SCOPED_TO_REF = cross_gth_logic_head
+SCOPED_TO_CELLS = U0
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/cross_gth_logic_head/cross_gth_logic_head.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/sda_codec_0.gen/sources_1/ip/cross_gth_logic_head/cross_gth_logic_head_ooc.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation out_of_context
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = EARLY
+SCOPED_TO_REF = cross_gth_logic_head
+SCOPED_TO_CELLS = U0
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/cross_gth_logic_head/cross_gth_logic_head.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/eth_10g_pcs_pma_rx_0/ip_0/synth/eth_10g_pcs_pma_rx_0_gt_ooc.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation out_of_context
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = EARLY
+SCOPED_TO_REF = eth_10g_pcs_pma_rx_0_gt
+SCOPED_TO_CELLS = inst
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/eth_10g_pcs_pma_rx_0/ip_0/eth_10g_pcs_pma_rx_0_gt.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/eth_10g_pcs_pma_rx_0/ip_0/synth/eth_10g_pcs_pma_rx_0_gt.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = EARLY
+SCOPED_TO_REF = eth_10g_pcs_pma_rx_0_gt
+SCOPED_TO_CELLS = inst
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/eth_10g_pcs_pma_rx_0/ip_0/eth_10g_pcs_pma_rx_0_gt.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/eth_10g_pcs_pma_rx_0/synth/eth_10g_pcs_pma_rx_0_ooc.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation out_of_context
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = EARLY
+SCOPED_TO_REF = eth_10g_pcs_pma_rx_0
+SCOPED_TO_CELLS = inst
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/eth_10g_pcs_pma_rx_0/eth_10g_pcs_pma_rx_0.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/eth_10g_pcs_pma_rx_0/synth/eth_10g_pcs_pma_rx_0.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = EARLY
+SCOPED_TO_REF = eth_10g_pcs_pma_rx_0
+SCOPED_TO_CELLS = inst
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/eth_10g_pcs_pma_rx_0/eth_10g_pcs_pma_rx_0.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/eth_10g_pcs_pma_rx_0/synth/eth_10g_pcs_pma_rx_0_clocks.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = LATE
+SCOPED_TO_REF = eth_10g_pcs_pma_rx_0
+SCOPED_TO_CELLS = inst
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/eth_10g_pcs_pma_rx_0/eth_10g_pcs_pma_rx_0.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/clk_wiz_0/clk_wiz_0_board.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation board
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = EARLY
+SCOPED_TO_REF = clk_wiz_0
+SCOPED_TO_CELLS = inst
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/clk_wiz_0/clk_wiz_0.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = EARLY
+SCOPED_TO_REF = clk_wiz_0
+SCOPED_TO_CELLS = inst
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/clk_wiz_0/clk_wiz_0_ooc.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation out_of_context
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = EARLY
+SCOPED_TO_REF = clk_wiz_0
+SCOPED_TO_CELLS = inst
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/constrs_1/imports/imports/gt_example_top.xdc
+IS_ENABLED = 0
+USED_IN = synthesis implementation
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = NORMAL
+SCOPED_TO_REF = 
+SCOPED_TO_CELLS = 
+PARENT_COMPOSITE_FILE = <not exposed>
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/constrs_1/new/SDAOISL10Gto10G.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = NORMAL
+SCOPED_TO_REF = 
+SCOPED_TO_CELLS = 
+PARENT_COMPOSITE_FILE = <not exposed>
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/gth_fso_64b66b/synth/gth_fso_64b66b_ooc.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation out_of_context
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = EARLY
+SCOPED_TO_REF = gth_fso_64b66b
+SCOPED_TO_CELLS = inst
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/gth_fso_64b66b/gth_fso_64b66b.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/gth_fso_64b66b/synth/gth_fso_64b66b.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = EARLY
+SCOPED_TO_REF = gth_fso_64b66b
+SCOPED_TO_CELLS = inst
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/gth_fso_64b66b/gth_fso_64b66b.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/Eth_10G_PCS_PMA_RX_TX/ip_0/synth/Eth_10G_PCS_PMA_RX_TX_gt_ooc.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation out_of_context
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = EARLY
+SCOPED_TO_REF = Eth_10G_PCS_PMA_RX_TX_gt
+SCOPED_TO_CELLS = inst
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/Eth_10G_PCS_PMA_RX_TX/ip_0/Eth_10G_PCS_PMA_RX_TX_gt.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/Eth_10G_PCS_PMA_RX_TX/ip_0/synth/Eth_10G_PCS_PMA_RX_TX_gt.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = EARLY
+SCOPED_TO_REF = Eth_10G_PCS_PMA_RX_TX_gt
+SCOPED_TO_CELLS = inst
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/Eth_10G_PCS_PMA_RX_TX/ip_0/Eth_10G_PCS_PMA_RX_TX_gt.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/Eth_10G_PCS_PMA_RX_TX/synth/Eth_10G_PCS_PMA_RX_TX_ooc.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation out_of_context
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = EARLY
+SCOPED_TO_REF = Eth_10G_PCS_PMA_RX_TX
+SCOPED_TO_CELLS = inst
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/Eth_10G_PCS_PMA_RX_TX/Eth_10G_PCS_PMA_RX_TX.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/Eth_10G_PCS_PMA_RX_TX/synth/Eth_10G_PCS_PMA_RX_TX.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = EARLY
+SCOPED_TO_REF = Eth_10G_PCS_PMA_RX_TX
+SCOPED_TO_CELLS = inst
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/Eth_10G_PCS_PMA_RX_TX/Eth_10G_PCS_PMA_RX_TX.xci
+
+XDC: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/Eth_10G_PCS_PMA_RX_TX/synth/Eth_10G_PCS_PMA_RX_TX_clocks.xdc
+IS_ENABLED = 1
+USED_IN = synthesis implementation
+USED_IN_SYNTHESIS = 1
+USED_IN_IMPLEMENTATION = 1
+PROCESSING_ORDER = LATE
+SCOPED_TO_REF = Eth_10G_PCS_PMA_RX_TX
+SCOPED_TO_CELLS = inst
+PARENT_COMPOSITE_FILE = /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/ip/Eth_10G_PCS_PMA_RX_TX/Eth_10G_PCS_PMA_RX_TX.xci
+
+COMPILE ORDER (synthesis): /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/audit_1b1_20261110_192933_3995990/xdc_order_synthesis.txt
+
+COMPILE ORDER (implementation): /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/audit_1b1_20261110_192933_3995990/xdc_order_implementation.txt
+CAPTURED HDL: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/Eth_10G_PCS_PMA_RX_TX/ip_0/hdl/gtwizard_ultrascale_v1_7_gtwiz_reset.v
+CAPTURED HDL: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/Eth_10G_PCS_PMA_RX_TX/ip_0/synth/Eth_10G_PCS_PMA_RX_TX_gt_gtwizard_gthe3.v
+CAPTURED HDL: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.gen/sources_1/ip/Eth_10G_PCS_PMA_RX_TX/ip_0/synth/Eth_10G_PCS_PMA_RX_TX_gt_gtwizard_top.v
+
+Lower-level Ethernet HDL files captured: 3
+Evidence collection is not a simulation, synthesis, or implementation pass.
