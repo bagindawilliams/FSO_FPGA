@@ -1,0 +1,657 @@
+==> gth_fso_64b66b_ex/imports/gth_fso_64b66b_example_wrapper.v <==
+//------------------------------------------------------------------------------
+//  (c) Copyright 2023 Advanced Micro Devices, Inc. All rights reserved.
+//
+//  This file contains confidential and proprietary information
+//  of AMD, Inc. and is protected under U.S. and
+//  international copyright and other intellectual property
+//  laws.
+//
+//  DISCLAIMER
+//  This disclaimer is not a license and does not grant any
+//  rights to the materials distributed herewith. Except as
+//  otherwise provided in a valid license issued to you by
+//  AMD, and to the maximum extent permitted by applicable
+//  law: (1) THESE MATERIALS ARE MADE AVAILABLE "AS IS" AND
+//  WITH ALL FAULTS, AND AMD HEREBY DISCLAIMS ALL WARRANTIES
+//  AND CONDITIONS, EXPRESS, IMPLIED, OR STATUTORY, INCLUDING
+//  BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, NON-
+//  INFRINGEMENT, OR FITNESS FOR ANY PARTICULAR PURPOSE; and
+//  (2) AMD shall not be liable (whether in contract or tort,
+//  including negligence, or under any other theory of
+//  liability) for any loss or damage of any kind or nature
+//  related to, arising under or in connection with these
+//  materials, including for any direct, or any indirect,
+//  special, incidental, or consequential loss or damage
+//  (including loss of data, profits, goodwill, or any type of
+//  loss or damage suffered as a result of any action brought
+//  by a third party) even if such damage or loss was
+//  reasonably foreseeable or AMD had been advised of the
+//  possibility of the same.
+//
+//  CRITICAL APPLICATIONS
+//  AMD products are not designed or intended to be fail-
+//  safe, or for use in any application requiring fail-safe
+//  performance, such as life-support or safety devices or
+//  systems, Class III medical devices, nuclear facilities,
+//  applications related to the deployment of airbags, or any
+//  other applications that could lead to death, personal
+//  injury, or severe property or environmental damage
+//  (individually and collectively, "Critical
+//  Applications"). Customer assumes the sole risk and
+//  liability of any use of AMD products in Critical
+//  Applications, subject only to applicable laws and
+//  regulations governing limitations on product liability.
+//
+//  THIS COPYRIGHT NOTICE AND DISCLAIMER MUST BE RETAINED AS
+//  PART OF THIS FILE AT ALL TIMES.
+//------------------------------------------------------------------------------
+
+
+`timescale 1ps/1ps
+
+// =====================================================================================================================
+// This example design wrapper module instantiates the core and any helper blocks which the user chose to exclude from
+// the core, connects them as appropriate, and maps enabled ports
+// =====================================================================================================================
+
+module gth_fso_64b66b_example_wrapper (
+  input  wire [0:0] gthrxn_in
+ ,input  wire [0:0] gthrxp_in
+ ,output wire [0:0] gthtxn_out
+ ,output wire [0:0] gthtxp_out
+ ,input  wire [0:0] gtwiz_userclk_tx_reset_in
+ ,output wire [0:0] gtwiz_userclk_tx_srcclk_out
+ ,output wire [0:0] gtwiz_userclk_tx_usrclk_out
+ ,output wire [0:0] gtwiz_userclk_tx_usrclk2_out
+ ,output wire [0:0] gtwiz_userclk_tx_active_out
+ ,input  wire [0:0] gtwiz_userclk_rx_reset_in
+ ,output wire [0:0] gtwiz_userclk_rx_srcclk_out
+ ,output wire [0:0] gtwiz_userclk_rx_usrclk_out
+ ,output wire [0:0] gtwiz_userclk_rx_usrclk2_out
+ ,output wire [0:0] gtwiz_userclk_rx_active_out
+ ,input  wire [0:0] gtwiz_reset_clk_freerun_in
+ ,input  wire [0:0] gtwiz_reset_all_in
+ ,input  wire [0:0] gtwiz_reset_tx_pll_and_datapath_in
+ ,input  wire [0:0] gtwiz_reset_tx_datapath_in
+ ,input  wire [0:0] gtwiz_reset_rx_pll_and_datapath_in
+ ,input  wire [0:0] gtwiz_reset_rx_datapath_in
+ ,output wire [0:0] gtwiz_reset_rx_cdr_stable_out
+ ,output wire [0:0] gtwiz_reset_tx_done_out
+ ,output wire [0:0] gtwiz_reset_rx_done_out
+ ,input  wire [31:0] gtwiz_userdata_tx_in
+ ,output wire [31:0] gtwiz_userdata_rx_out
+ ,input  wire [0:0] gtrefclk00_in
+ ,output wire [0:0] qpll0outclk_out
+ ,output wire [0:0] qpll0outrefclk_out
+ ,output wire [0:0] qpll1outclk_out
+ ,output wire [0:0] qpll1outrefclk_out
+ ,input  wire [0:0] rxgearboxslip_in
+ ,input  wire [5:0] txheader_in
+ ,input  wire [6:0] txsequence_in
+ ,output wire [0:0] gtpowergood_out
+ ,output wire [1:0] rxdatavalid_out
+ ,output wire [5:0] rxheader_out
+ ,output wire [1:0] rxheadervalid_out
+ ,output wire [0:0] rxpmaresetdone_out
+ ,output wire [1:0] rxstartofseq_out
+ ,output wire [0:0] txpmaresetdone_out
+);
+
+
+  // ===================================================================================================================
+  // PARAMETERS AND FUNCTIONS
+  // ===================================================================================================================
+
+  // Declare and initialize local parameters and functions used for HDL generation
+  localparam [191:0] P_CHANNEL_ENABLE = 192'b000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000;
+  `include "gth_fso_64b66b_example_wrapper_functions.v"
+  localparam integer P_TX_MASTER_CH_PACKED_IDX = f_calc_pk_mc_idx(105);
+  localparam integer P_RX_MASTER_CH_PACKED_IDX = f_calc_pk_mc_idx(105);
+
+
+  // ===================================================================================================================
+  // HELPER BLOCKS
+  // ===================================================================================================================
+
+  // Any helper blocks which the user chose to exclude from the core will appear below. In addition, some signal
+  // assignments related to optionally-enabled ports may appear below.
+
+  // -------------------------------------------------------------------------------------------------------------------
+  // Transmitter user clocking network helper block
+  // -------------------------------------------------------------------------------------------------------------------
+
+  wire [0:0] txusrclk_int;
+  wire [0:0] txusrclk2_int;
+  wire [0:0] txoutclk_int;
+
+  // Generate a single module instance which is driven by a clock source associated with the master transmitter channel,
+  // and which drives TXUSRCLK and TXUSRCLK2 for all channels
+
+  // The source clock is TXOUTCLK from the master transmitter channel
+  assign gtwiz_userclk_tx_srcclk_out = txoutclk_int[P_TX_MASTER_CH_PACKED_IDX];
+
+  // Instantiate a single instance of the transmitter user clocking network helper block
+  gth_fso_64b66b_example_gtwiz_userclk_tx gtwiz_userclk_tx_inst (
+    .gtwiz_userclk_tx_srcclk_in   (gtwiz_userclk_tx_srcclk_out),
+    .gtwiz_userclk_tx_reset_in    (gtwiz_userclk_tx_reset_in),
+    .gtwiz_userclk_tx_usrclk_out  (gtwiz_userclk_tx_usrclk_out),
+    .gtwiz_userclk_tx_usrclk2_out (gtwiz_userclk_tx_usrclk2_out),
+    .gtwiz_userclk_tx_active_out  (gtwiz_userclk_tx_active_out)
+  );
+
+  // Drive TXUSRCLK and TXUSRCLK2 for all channels with the respective helper block outputs
+  assign txusrclk_int  = {1{gtwiz_userclk_tx_usrclk_out}};
+  assign txusrclk2_int = {1{gtwiz_userclk_tx_usrclk2_out}};
+
+  // -------------------------------------------------------------------------------------------------------------------
+  // Receiver user clocking network helper block
+  // -------------------------------------------------------------------------------------------------------------------
+
+  wire [0:0] rxusrclk_int;
+  wire [0:0] rxusrclk2_int;
+  wire [0:0] rxoutclk_int;
+
+  // Generate a single module instance which is driven by a clock source associated with the master receiver channel,
+  // and which drives RXUSRCLK and RXUSRCLK2 for all channels
+
+  // The source clock is RXOUTCLK from the master receiver channel
+  assign gtwiz_userclk_rx_srcclk_out = rxoutclk_int[P_RX_MASTER_CH_PACKED_IDX];
+
+  // Instantiate a single instance of the receiver user clocking network helper block
+  gth_fso_64b66b_example_gtwiz_userclk_rx gtwiz_userclk_rx_inst (
+    .gtwiz_userclk_rx_srcclk_in   (gtwiz_userclk_rx_srcclk_out),
+    .gtwiz_userclk_rx_reset_in    (gtwiz_userclk_rx_reset_in),
+    .gtwiz_userclk_rx_usrclk_out  (gtwiz_userclk_rx_usrclk_out),
+    .gtwiz_userclk_rx_usrclk2_out (gtwiz_userclk_rx_usrclk2_out),
+    .gtwiz_userclk_rx_active_out  (gtwiz_userclk_rx_active_out)
+  );
+
+  // Drive RXUSRCLK and RXUSRCLK2 for all channels with the respective helper block outputs
+  assign rxusrclk_int  = {1{gtwiz_userclk_rx_usrclk_out}};
+  assign rxusrclk2_int = {1{gtwiz_userclk_rx_usrclk2_out}};
+
+  // Required declarations to connect COMMON reset and lock signals to reset controller helper block within the core
+  wire [0:0] gtwiz_reset_qpll0lock_int;
+  wire [0:0] gtwiz_reset_qpll0reset_int;
+  wire [0:0] gtpowergood_int;
+
+  // Required assignment to expose the GTPOWERGOOD port per user request
+  assign gtpowergood_out = gtpowergood_int;
+
+  // ===================================================================================================================
+  // TRANSCEIVER COMMON BLOCK
+  // ===================================================================================================================
+
+  wire [0:0] gtrefclk00_int;
+  wire [0:0] qpll0clk_int;
+  wire [0:0] qpll0refclk_int;
+
+  // When QPLL0 is used, the following assignments support the use of the transceiver COMMON block in the example design
+  assign gtrefclk00_int = gtrefclk00_in;
+  genvar gi_ch_to_cm0;
+  generate for (gi_ch_to_cm0 = 0; gi_ch_to_cm0 < 1; gi_ch_to_cm0 = gi_ch_to_cm0 + 1) begin : gen_ch_to_cm0
+    assign qpll0clk_int    [gi_ch_to_cm0] = qpll0outclk_out    [f_idx_cm(gi_ch_to_cm0)];
+    assign qpll0refclk_int [gi_ch_to_cm0] = qpll0outrefclk_out [f_idx_cm(gi_ch_to_cm0)];
+  end
+  endgenerate
+
+  wire [0:0] qpll0reset_int;
+  wire [0:0] qpll0lock_int;
+  assign qpll0reset_int            = gtwiz_reset_qpll0reset_int;
+  assign gtwiz_reset_qpll0lock_int = qpll0lock_int;
+
+  wire [0:0] gtrefclk01_int;
+  wire [0:0] qpll1clk_int;
+  wire [0:0] qpll1refclk_int;
+  wire [0:0] qpll1reset_int;
+  wire [0:0] qpll1lock_int;
+
+  // When QPLL1 is not used, the following assignments tie off QPLL1-related inputs as appropriate
+  assign gtrefclk01_int  = {1{1'b0}};
+  assign qpll1clk_int    = {1{1'b0}};
+  assign qpll1refclk_int = {1{1'b0}};
+  assign qpll1reset_int  = {1{1'b1}};
+
+  localparam [47:0] P_COMMON_ENABLE = f_pop_cm_en(0);
+
+  // The following HDL generate loop iterates across each possible transceiver quad, instantiating only the enabled
+  // transceiver COMMON blocks, each within a configuration-specific parameterization wrapper
+  genvar cm;
+  generate for (cm = 0; cm < 48; cm = cm + 1) begin : gen_common_container
+    if (P_COMMON_ENABLE[cm] == 1'b1) begin : gen_enabled_common
+
+      gth_fso_64b66b_gthe3_common_wrapper gthe3_common_wrapper_inst (
+        .GTHE3_COMMON_BGBYPASSB         (1'b1),
+        .GTHE3_COMMON_BGMONITORENB      (1'b1),
+        .GTHE3_COMMON_BGPDB             (1'b1),
+        .GTHE3_COMMON_BGRCALOVRD        (5'b11111),
+        .GTHE3_COMMON_BGRCALOVRDENB     (1'b1),
+        .GTHE3_COMMON_DRPADDR           (9'b000000000),
+        .GTHE3_COMMON_DRPCLK            (1'b0),
+        .GTHE3_COMMON_DRPDI             (16'b0000000000000000),
+        .GTHE3_COMMON_DRPEN             (1'b0),
+        .GTHE3_COMMON_DRPWE             (1'b0),
+        .GTHE3_COMMON_GTGREFCLK0        (1'b0),
+        .GTHE3_COMMON_GTGREFCLK1        (1'b0),
+        .GTHE3_COMMON_GTNORTHREFCLK00   (1'b0),
+        .GTHE3_COMMON_GTNORTHREFCLK01   (1'b0),
+        .GTHE3_COMMON_GTNORTHREFCLK10   (1'b0),
+        .GTHE3_COMMON_GTNORTHREFCLK11   (1'b0),
+        .GTHE3_COMMON_GTREFCLK00        (gtrefclk00_int [f_ub_cm( 1,(4*cm)+3) : f_lb_cm( 1,4*cm)]),
+        .GTHE3_COMMON_GTREFCLK01        (gtrefclk01_int [f_ub_cm( 1,(4*cm)+3) : f_lb_cm( 1,4*cm)]),
+        .GTHE3_COMMON_GTREFCLK10        (1'b0),
+        .GTHE3_COMMON_GTREFCLK11        (1'b0),
+        .GTHE3_COMMON_GTSOUTHREFCLK00   (1'b0),
+        .GTHE3_COMMON_GTSOUTHREFCLK01   (1'b0),
+        .GTHE3_COMMON_GTSOUTHREFCLK10   (1'b0),
+        .GTHE3_COMMON_GTSOUTHREFCLK11   (1'b0),
+        .GTHE3_COMMON_PMARSVD0          (8'b00000000),
+        .GTHE3_COMMON_PMARSVD1          (8'b00000000),
+        .GTHE3_COMMON_QPLL0CLKRSVD0     (1'b0),
+        .GTHE3_COMMON_QPLL0CLKRSVD1     (1'b0),
+        .GTHE3_COMMON_QPLL0LOCKDETCLK   (1'b0),
+        .GTHE3_COMMON_QPLL0LOCKEN       (1'b1),
+        .GTHE3_COMMON_QPLL0PD           (1'b0),
+        .GTHE3_COMMON_QPLL0REFCLKSEL    (3'b001),
+        .GTHE3_COMMON_QPLL0RESET        (qpll0reset_int [f_ub_cm( 1,(4*cm)+3) : f_lb_cm( 1,4*cm)]),
+        .GTHE3_COMMON_QPLL1CLKRSVD0     (1'b0),
+        .GTHE3_COMMON_QPLL1CLKRSVD1     (1'b0),
+        .GTHE3_COMMON_QPLL1LOCKDETCLK   (1'b0),
+        .GTHE3_COMMON_QPLL1LOCKEN       (1'b0),
+        .GTHE3_COMMON_QPLL1PD           (1'b1),
+        .GTHE3_COMMON_QPLL1REFCLKSEL    (3'b001),
+        .GTHE3_COMMON_QPLL1RESET        (qpll1reset_int [f_ub_cm( 1,(4*cm)+3) : f_lb_cm( 1,4*cm)]),
+        .GTHE3_COMMON_QPLLRSVD1         (8'b00000000),
+        .GTHE3_COMMON_QPLLRSVD2         (5'b00000),
+        .GTHE3_COMMON_QPLLRSVD3         (5'b00000),
+        .GTHE3_COMMON_QPLLRSVD4         (8'b00000000),
+        .GTHE3_COMMON_RCALENB           (1'b1),
+        .GTHE3_COMMON_DRPDO             (),
+        .GTHE3_COMMON_DRPRDY            (),
+        .GTHE3_COMMON_PMARSVDOUT0       (),
+        .GTHE3_COMMON_PMARSVDOUT1       (),
+        .GTHE3_COMMON_QPLL0FBCLKLOST    (),
+        .GTHE3_COMMON_QPLL0LOCK         (qpll0lock_int      [f_ub_cm( 1,(4*cm)+3) : f_lb_cm( 1,4*cm)]),
+        .GTHE3_COMMON_QPLL0OUTCLK       (qpll0outclk_out    [f_ub_cm( 1,(4*cm)+3) : f_lb_cm( 1,4*cm)]),
+        .GTHE3_COMMON_QPLL0OUTREFCLK    (qpll0outrefclk_out [f_ub_cm( 1,(4*cm)+3) : f_lb_cm( 1,4*cm)]),
+        .GTHE3_COMMON_QPLL0REFCLKLOST   (),
+        .GTHE3_COMMON_QPLL1FBCLKLOST    (),
+        .GTHE3_COMMON_QPLL1LOCK         (qpll1lock_int      [f_ub_cm( 1,(4*cm)+3) : f_lb_cm( 1,4*cm)]),
+        .GTHE3_COMMON_QPLL1OUTCLK       (qpll1outclk_out    [f_ub_cm( 1,(4*cm)+3) : f_lb_cm( 1,4*cm)]),
+        .GTHE3_COMMON_QPLL1OUTREFCLK    (qpll1outrefclk_out [f_ub_cm( 1,(4*cm)+3) : f_lb_cm( 1,4*cm)]),
+        .GTHE3_COMMON_QPLL1REFCLKLOST   (),
+        .GTHE3_COMMON_QPLLDMONITOR0     (),
+        .GTHE3_COMMON_QPLLDMONITOR1     (),
+        .GTHE3_COMMON_REFCLKOUTMONITOR0 (),
+        .GTHE3_COMMON_REFCLKOUTMONITOR1 (),
+        .GTHE3_COMMON_RXRECCLK0_SEL     (),
+        .GTHE3_COMMON_RXRECCLK1_SEL     ()
+      );
+
+    end
+  end
+  endgenerate
+
+
+  // ===================================================================================================================
+  // CORE INSTANCE
+  // ===================================================================================================================
+
+  // Instantiate the core, mapping its enabled ports to example design ports and helper blocks as appropriate
+  gth_fso_64b66b gth_fso_64b66b_inst (
+    .gthrxn_in                               (gthrxn_in)
+   ,.gthrxp_in                               (gthrxp_in)
+   ,.gthtxn_out                              (gthtxn_out)
+   ,.gthtxp_out                              (gthtxp_out)
+   ,.gtwiz_userclk_tx_active_in              (gtwiz_userclk_tx_active_out)
+   ,.gtwiz_userclk_rx_active_in              (gtwiz_userclk_rx_active_out)
+   ,.gtwiz_reset_clk_freerun_in              (gtwiz_reset_clk_freerun_in)
+   ,.gtwiz_reset_all_in                      (gtwiz_reset_all_in)
+   ,.gtwiz_reset_tx_pll_and_datapath_in      (gtwiz_reset_tx_pll_and_datapath_in)
+   ,.gtwiz_reset_tx_datapath_in              (gtwiz_reset_tx_datapath_in)
+   ,.gtwiz_reset_rx_pll_and_datapath_in      (gtwiz_reset_rx_pll_and_datapath_in)
+   ,.gtwiz_reset_rx_datapath_in              (gtwiz_reset_rx_datapath_in)
+   ,.gtwiz_reset_qpll0lock_in                (gtwiz_reset_qpll0lock_int)
+   ,.gtwiz_reset_rx_cdr_stable_out           (gtwiz_reset_rx_cdr_stable_out)
+   ,.gtwiz_reset_tx_done_out                 (gtwiz_reset_tx_done_out)
+   ,.gtwiz_reset_rx_done_out                 (gtwiz_reset_rx_done_out)
+   ,.gtwiz_reset_qpll0reset_out              (gtwiz_reset_qpll0reset_int)
+   ,.gtwiz_userdata_tx_in                    (gtwiz_userdata_tx_in)
+   ,.gtwiz_userdata_rx_out                   (gtwiz_userdata_rx_out)
+   ,.qpll0clk_in                             (qpll0clk_int)
+   ,.qpll0refclk_in                          (qpll0refclk_int)
+   ,.qpll1clk_in                             (qpll1clk_int)
+   ,.qpll1refclk_in                          (qpll1refclk_int)
+   ,.rxgearboxslip_in                        (rxgearboxslip_in)
+   ,.rxusrclk_in                             (rxusrclk_int)
+   ,.rxusrclk2_in                            (rxusrclk2_int)
+   ,.txheader_in                             (txheader_in)
+   ,.txsequence_in                           (txsequence_in)
+   ,.txusrclk_in                             (txusrclk_int)
+   ,.txusrclk2_in                            (txusrclk2_int)
+   ,.gtpowergood_out                         (gtpowergood_int)
+   ,.rxdatavalid_out                         (rxdatavalid_out)
+   ,.rxheader_out                            (rxheader_out)
+   ,.rxheadervalid_out                       (rxheadervalid_out)
+   ,.rxoutclk_out                            (rxoutclk_int)
+   ,.rxpmaresetdone_out                      (rxpmaresetdone_out)
+   ,.rxstartofseq_out                        (rxstartofseq_out)
+   ,.txoutclk_out                            (txoutclk_int)
+   ,.txpmaresetdone_out                      (txpmaresetdone_out)
+);
+
+endmodule
+
+==> gt_ex.gen/sources_1/ip/Eth_10G_PCS_PMA_RX_TX/synth/Eth_10G_PCS_PMA_RX_TX_local_clock_and_reset.v <==
+//-----------------------------------------------------------------------------
+// Title      : Local clocking and resets                                             
+// Project    : 10GBASE-R                                                      
+//-----------------------------------------------------------------------------
+// File       : Eth_10G_PCS_PMA_RX_TX_local_clock_and_reset.v                                          
+//-----------------------------------------------------------------------------
+// Description: This file contains the 10GBASE-R clocking 
+// and reset logic which cannot be shared between multiple cores                
+//-----------------------------------------------------------------------------
+// (c) Copyright 2009 - 2014 Advanced Micro Devices, Inc. All rights reserved.
+//
+// This file contains confidential and proprietary information
+// of Advanced Micro Devices, Inc. and is protected under U.S. and 
+// international copyright and other intellectual property
+// laws.
+//
+// DISCLAIMER
+// This disclaimer is not a license and does not grant any
+// rights to the materials distributed herewith. Except as
+// otherwise provided in a valid license issued to you by
+// Advanced Micro Devices, and to the maximum extent permitted by applicable
+// law: (1) THESE MATERIALS ARE MADE AVAILABLE "AS IS" AND
+// WITH ALL FAULTS, AND AMD HEREBY DISCLAIMS ALL WARRANTIES
+// AND CONDITIONS, EXPRESS, IMPLIED, OR STATUTORY, INCLUDING
+// BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, NON-
+// INFRINGEMENT, OR FITNESS FOR ANY PARTICULAR PURPOSE; and
+// (2) Advanced Micro Devices shall not be liable (whether in contract or tort,
+// including negligence, or under any other theory of
+// liability) for any loss or damage of any kind or nature
+// related to, arising under or in connection with these
+// materials, including for any direct, or any indirect,
+// special, incidental, or consequential loss or damage
+// (including loss of data, profits, goodwill, or any type of
+// loss or damage suffered as a result of any action brought
+// by a third party) even if such damage or loss was
+// reasonably foreseeable or Advanced Micro Devices had been advised of the
+// possibility of the same.
+//
+// CRITICAL APPLICATIONS
+// Advanced Micro Devices products are not designed or intended to be fail-
+// safe, or for use in any application requiring fail-safe
+// performance, such as life-support or safety devices or
+// systems, Class III medical devices, nuclear facilities,
+// applications related to the deployment of airbags, or any
+// other applications that could lead to death, personal
+// injury, or severe property or environmental damage
+// (individually and collectively, "Critical
+// Applications"). Customer assumes the sole risk and
+// liability of any use of Advanced Micro Devices products in Critical
+// Applications, subject only to applicable laws and
+// regulations governing limitations on product liability.
+//
+// THIS COPYRIGHT NOTICE AND DISCLAIMER MUST BE RETAINED AS
+// PART OF THIS FILE AT ALL TIMES.
+
+`timescale 1ps / 1ps
+
+module  Eth_10G_PCS_PMA_RX_TX_local_clock_and_reset 
+    (
+     input  areset,
+     input  coreclk,
+     input  dclk,
+     input  txusrclk2,
+     input  rxoutclk,
+     input  sim_speedup_control,
+     input  signal_detect,
+     input  tx_resetdone,
+     input  rx_resetdone,
+     input  pma_resetout_rising,
+     input  qplllock_rxusrclk2,
+     input  gtrxreset,
+     input reset_rx_bufg_gt,
+     output wire coreclk_reset_tx,
+     output wire txreset_txusrclk2,
+     output wire rxreset_rxusrclk2,
+     output wire dclk_reset,
+     output wire areset_rxusrclk2,
+     output wire pma_resetout_rising_rxusrclk2,
+     output reg rxuserrdy = 1'b0,
+     output rxusrclk,
+     output rxusrclk2
+    );
+
+  wire coreclk_reset_rx;
+  wire coreclk_reset_rx_tmp;
+  wire coreclk_reset_tx_tmp;
+  wire coreclk_areset;
+  wire dclk_areset;
+  wire rx_resetdone_dclk;
+  wire signal_detect_dclk;
+  wire signal_detect_coreclk;
+  wire dclk_reset_rx_tmp;
+  wire gtrxreset_rxusrclk2;
+  reg [23:0] rxuserrdy_counter = 24'h0;
+  // Nominal wait time of 50000 UI = 1515 cyles of 312.5MHz clock
+  localparam [23:0] RXRESETTIME_NOM = 24'h0005EB; 
+  // Maximum wait time of 37x10^6 UI = 1121562 cycles of 312.5MHz clock
+  localparam [23:0] RXRESETTIME_MAX = 24'h111D1A;
+  
+  // Set this according to requirements
+  wire [23:0] RXRESETTIME;
+
+  Eth_10G_PCS_PMA_RX_TX_sim_speedup_controller 
+    #(.SYNTH_VALUE(RXRESETTIME_MAX),
+      .SIM_VALUE(RXRESETTIME_NOM))
+    sim_speedup_controller_inst
+     (.clk(coreclk),
+      .sim_speedup_control(sim_speedup_control),
+      .sim_speedup_value(RXRESETTIME));
+  
+  BUFG_GT rxoutclk_bufg_gt_i
+  (
+      .I       (rxoutclk),
+      .CE      (1'b1),
+      .CEMASK  (1'b1),
+      .CLR     (reset_rx_bufg_gt),
+      .CLRMASK (1'b0),
+      .DIV     (3'b000),
+      .O       (rxusrclk)
+  );
+
+  assign rxusrclk2 = rxusrclk;
+    
+  Eth_10G_PCS_PMA_RX_TX_ff_synchronizer_rst 
+    #(
+      .C_NUM_SYNC_REGS(5),
+      .C_RVAL(1'b1)) 
+  coreclk_areset_sync_i
+    (
+     .clk(coreclk),
+     .rst(areset),
+     .data_in(1'b0),
+     .data_out(coreclk_areset)
+    );
+        
+  Eth_10G_PCS_PMA_RX_TX_ff_synchronizer_rst 
+    #(
+      .C_NUM_SYNC_REGS(5),
+      .C_RVAL(1'b1)) 
+  dclk_areset_sync_i
+    (
+     .clk(dclk),
+     .rst(areset),
+     .data_in(1'b0),
+     .data_out(dclk_areset)
+    );
+        
+  assign coreclk_reset_tx_tmp = (!(tx_resetdone) || coreclk_areset);
+  
+  // Hold core in reset until everything else is ready...
+  Eth_10G_PCS_PMA_RX_TX_ff_synchronizer_rst 
+    #(
+      .C_NUM_SYNC_REGS(5),
+      .C_RVAL(1'b1)) 
+  coreclk_reset_tx_sync_i
+    (
+     .clk(coreclk),
+     .rst(coreclk_reset_tx_tmp),
+     .data_in(1'b0),
+     .data_out(coreclk_reset_tx)
+    );
+        
+  // Create the other synchronized resets from the core reset...
+    
+  Eth_10G_PCS_PMA_RX_TX_ff_synchronizer_rst 
+    #(
+      .C_NUM_SYNC_REGS(5),
+      .C_RVAL(1'b1)) 
+  txreset_txusrclk2_sync_i
+    (
+     .clk(txusrclk2),
+     .rst(coreclk_reset_tx),
+     .data_in(1'b0),
+     .data_out(txreset_txusrclk2)
+    );
+        
+  Eth_10G_PCS_PMA_RX_TX_ff_synchronizer 
+    #(
+      .C_NUM_SYNC_REGS(5)) 
+  signal_detect_coreclk_sync_i
+    (
+     .clk(coreclk),
+     .data_in(signal_detect),
+     .data_out(signal_detect_coreclk)
+    );
+        
+  assign coreclk_reset_rx_tmp = (!(rx_resetdone) || coreclk_areset || 
+                              !(signal_detect_coreclk) );
+
+  Eth_10G_PCS_PMA_RX_TX_ff_synchronizer_rst 
+    #(
+      .C_NUM_SYNC_REGS(5),
+      .C_RVAL(1'b1)) 
+  coreclk_reset_rx_sync_i
+    (
+     .clk(coreclk),
+     .rst(coreclk_reset_rx_tmp),
+     .data_in(1'b0),
+     .data_out(coreclk_reset_rx)
+    );
+        
+  Eth_10G_PCS_PMA_RX_TX_ff_synchronizer 
+    #(
+      .C_NUM_SYNC_REGS(5)) 
+  rxresetdone_dclk_sync_i
+    (
+     .clk(dclk),
+     .data_in(rx_resetdone),
+     .data_out(rx_resetdone_dclk)
+    );
+        
+  Eth_10G_PCS_PMA_RX_TX_ff_synchronizer 
+    #(
+      .C_NUM_SYNC_REGS(5)) 
+  signal_detect_dclk_sync_i
+    (
+     .clk(dclk),
+     .data_in(signal_detect),
+     .data_out(signal_detect_dclk)
+    );
+        
+  assign dclk_reset_rx_tmp = (!(rx_resetdone_dclk) || dclk_areset || 
+                              !(signal_detect_dclk) );
+
+  Eth_10G_PCS_PMA_RX_TX_ff_synchronizer_rst 
+    #(
+      .C_NUM_SYNC_REGS(5),
+      .C_RVAL(1'b1)) 
+  dclk_reset_rx_sync_i
+    (
+     .clk(dclk),
+     .rst(dclk_reset_rx_tmp),
+     .data_in(1'b0),
+     .data_out(dclk_reset)
+    );        
+    
+  Eth_10G_PCS_PMA_RX_TX_ff_synchronizer_rst 
+    #(
+      .C_NUM_SYNC_REGS(5),
+      .C_RVAL(1'b1)) 
+  rxreset_rxusrclk2_sync_i
+    (
+     .clk(rxusrclk2),
+     .rst(coreclk_reset_rx),
+     .data_in(1'b0),
+     .data_out(rxreset_rxusrclk2)
+    );
+        
+  // Asynch reset synchronizers
+
+  Eth_10G_PCS_PMA_RX_TX_ff_synchronizer_rst 
+    #(
+      .C_NUM_SYNC_REGS(5),
+      .C_RVAL(1'b1)) 
+  areset_rxusrclk2_sync_i
+    (
+     .clk(rxusrclk2),
+     .rst(areset),
+     .data_in(1'b0),
+     .data_out(areset_rxusrclk2)
+    );
+            
+  Eth_10G_PCS_PMA_RX_TX_ff_synchronizer_rst 
+    #(
+      .C_NUM_SYNC_REGS(5),
+      .C_RVAL(1'b1)) 
+  pma_resetout_rising_rxusrclk2_sync_i
+    (
+     .clk(rxusrclk2),
+     .rst(pma_resetout_rising),
+     .data_in(1'b0),
+     .data_out(pma_resetout_rising_rxusrclk2)
+    );
+            
+  Eth_10G_PCS_PMA_RX_TX_ff_synchronizer_rst 
+    #(
+      .C_NUM_SYNC_REGS(5),
+      .C_RVAL(1'b1)) 
+  gtrxreset_rxusrclk2_sync_i
+    (
+     .clk(rxusrclk2),
+     .rst(gtrxreset),
+     .data_in(1'b0),
+     .data_out(gtrxreset_rxusrclk2)
+    );
+            
+  // Delay the assertion of RXUSERRDY by the given amount
+  always @(posedge rxusrclk2)
+  begin
+     if(!qplllock_rxusrclk2 || gtrxreset_rxusrclk2)
+       rxuserrdy_counter <= 24'h0;
+     else if (!(rxuserrdy_counter == RXRESETTIME))
+        rxuserrdy_counter   <=   rxuserrdy_counter + 1'b1;       
+     else
+        rxuserrdy_counter   <=   rxuserrdy_counter;
+  end
+
+  always @(posedge rxusrclk2)
+  begin
+     if(gtrxreset_rxusrclk2)
+       rxuserrdy <= 1'b0;
+     else if(rxuserrdy_counter == RXRESETTIME)
+       rxuserrdy <= 1'b1;
+     else
+       rxuserrdy <= rxuserrdy;
+  end
+
+endmodule
+
+
+

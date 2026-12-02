@@ -1,0 +1,263 @@
+/*
+
+AMD Vivado v2025.2 (64-bit) [Major: 2025, Minor: 2]
+SW Build: 6299465 on Fri Nov 14 12:34:56 MST 2025
+IP Build: 6300035 on Fri Nov 14 10:48:45 MST 2025
+IP Build: 6300035 on Fri Nov 14 10:48:45 MST 2025
+
+Process ID (PID): 2980474
+License: Customer
+Mode: GUI Mode
+
+Current time: 	Wed Nov 11 17:32:48 KST 2026
+Time zone: 	Korean Standard Time (Asia/Seoul)
+
+OS: Ubuntu
+OS Version: 6.8.0-138-generic
+OS Architecture: amd64
+Available processors (cores): 24
+LSB Release Description: DISTRIB_ID=Ubuntu
+
+Display: 1
+Screen size: 1920x1080
+Local screen bounds: x = 1920, y = 0, width = 1920, height = 1080
+Screen resolution (DPI): 100
+Available screens: 3
+Default font: family=Dialog,name=Dialog,style=plain,size=12
+Scale size: 12
+OS font scaling: 100%
+Anti-Alias Enabled: false
+
+Java version: 	21.0.5 64-bit
+
+Java home: 	/2025.2/2025.2/tps/lnx64/jre21.0.5_11
+Java executable: 	/2025.2/2025.2/tps/lnx64/jre21.0.5_11/bin/java
+Java arguments: 	[-Dsun.java2d.pmoffscreen=false, -Dhttps.protocols=TLSv1,TLSv1.1,TLSv1.2, -Dsun.java2d.xrender=false, -Dsun.java2d.uiScale.enabled=false, -Dswing.aatext=true, -XX:-UsePerfData, -Djdk.map.althashing.threshold=512, -XX:StringTableSize=4072, -XX:+UseStringDeduplication, -XX:MaxGCPauseMillis=200, -XX:ParallelGCThreads=4, -XX:+ParallelRefProcEnabled, --add-opens=java.desktop/javax.swing.plaf.synth=ALL-UNNAMED, --add-opens=java.base/java.nio=ALL-UNNAMED, --add-opens=java.desktop/sun.swing=ALL-UNNAMED, --add-opens=java.desktop/javax.swing=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.tree=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.plaf.basic=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.plaf.synth=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.plaf.basic=ALL-UNNAMED, --add-opens=java.desktop/javax.swing=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.tree=ALL-UNNAMED, --add-opens=java.desktop/java.awt.event=ALL-UNNAMED, --add-opens=java.desktop/sun.awt.X11=ALL-UNNAMED, --add-exports=java.desktop/javax.swing.plaf.synth=ALL-UNNAMED, --add-exports=java.base/java.nio=ALL-UNNAMED, --add-exports=java.desktop/sun.swing=ALL-UNNAMED, --add-exports=java.desktop/javax.swing=ALL-UNNAMED, --add-exports=java.desktop/javax.swing.tree=ALL-UNNAMED, --add-exports=java.desktop/javax.swing.plaf.basic=ALL-UNNAMED, --add-exports=java.desktop/sun.swing=ALL-UNNAMED, --add-exports=java.desktop/sun.swing.table=ALL-UNNAMED, --add-exports=java.desktop/sun.swing.plaf.synth=ALL-UNNAMED, --add-exports=java.desktop/sun.awt.shell=ALL-UNNAMED, --add-exports=java.base/sun.security.action=ALL-UNNAMED, --add-exports=java.desktop/sun.font=ALL-UNNAMED, --add-opens=java.desktop/sun.awt.X11=ALL-UNNAMED, -XX:NewSize=80m, -XX:MaxNewSize=80m, -Xms812m, -Xmx6144m, -Xss10m, -Xrs]
+Java initial memory (-Xms): 	812 MB
+Java maximum memory (-Xmx):	 6 GB
+
+User name: 	williams
+User home directory: /home/williams
+User working directory: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code
+User country: 	US
+User language: 	en
+User locale: 	en_US
+
+RDI_BASEROOT: /2025.2/2025.2
+HDI_APPROOT: /2025.2/2025.2/Vivado
+RDI_DATADIR: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/:/2025.2/2025.2/data
+RDI_BINDIR: /2025.2/2025.2/Vivado/bin
+
+Vivado preferences file: /home/williams/.Xilinx/Vivado/2025.2/vivado.xml
+Vivado preferences directory: /home/williams/.Xilinx/Vivado/2025.2/
+Vivado layouts directory: /home/williams/.Xilinx/Vivado/2025.2/data/layouts
+PlanAhead jar file: 	/2025.2/2025.2/Vivado/lib/classes/planAhead.jar
+Vivado log file: 	/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/vivado.log
+Vivado journal file: 	/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/vivado.jou
+Engine tmp dir: 	./.Xil/Vivado-2980474-Williams
+Non-Default Parameters:	[]
+
+Xilinx & AMD Environment Variables
+--------------------------------------------------------------------------------------------
+GNOME_SHELL_SESSION_MODE: ubuntu
+RDI_APPROOT: /2025.2/2025.2/Vivado
+RDI_BASEROOT: /2025.2/2025.2
+RDI_BINROOT: /2025.2/2025.2/Vivado/bin
+RDI_BUILD: yes
+RDI_DATADIR: :/2025.2/2025.2/data
+RDI_INSTALLROOT: /2025.2
+RDI_INSTALLVER: Vivado
+RDI_JAVA_PLATFORM: 
+RDI_JAVA_VERSION: 21.0.5_11
+RDI_LIBDIR: /2025.2/2025.2/Vivado/lib/lnx64.o/Ubuntu/22:/2025.2/2025.2/Vivado/lib/lnx64.o/Ubuntu:/2025.2/2025.2/Vivado/lib/lnx64.o
+RDI_OPT_EXT: .o
+RDI_PATCHROOT: 
+RDI_PLATFORM: lnx64
+RDI_PREPEND_PATH: /2025.2/2025.2/Vitis/bin:/2025.2/2025.2/Vivado/ids_lite/ISE/bin/lin64
+RDI_PROG: /2025.2/2025.2/Vivado/bin/unwrapped/lnx64.o/vivado
+RDI_SESSION_INFO: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code:Williams_1794385959_2980426
+RDI_SHARED_DATA: 
+RDI_TPS_ROOT: /2025.2/2025.2/Vivado/tps/lnx64
+RDI_USE_JDK21: True
+SHELL: /bin/bash
+XILINX: /2025.2/2025.2/Vivado/ids_lite/ISE
+XILINX_DSP: /2025.2/2025.2/Vivado/ids_lite/ISE
+XILINX_HLS: /2025.2/2025.2/Vitis
+XILINX_PLANAHEAD: /2025.2/2025.2/Vivado
+XILINX_SDK: /2025.2/2025.2/Vitis
+XILINX_VITIS: /2025.2/2025.2/Vitis
+XILINX_VIVADO: /2025.2/2025.2/Vivado
+
+
+GUI allocated memory:	812 MB
+GUI max memory:		6,144 MB
+Engine allocated memory: 1,944 MB
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+*/
+
+// TclEventType: START_GUI
+// Tcl Message: start_gui 
+// HMemoryUtils.trashcanNow. Engine heap size: 1,936 MB. GUI used memory: 67 MB. Current time: 11/11/26, 5:32:49 PM KST
+// WARNING: HEventQueue.dispatchEvent() is taking  1001 ms.
+selectList(PAResourceQtoS.SyntheticaGettingStartedView_RECENT_PROJECTS, "/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.xpr", 0); // b.c (PAResourceQtoS.SyntheticaGettingStartedView_RECENT_PROJECTS)
+// [GUI Memory]: 144 MB (+148206kb) [00:00:38]
+// [Engine Memory]: 1,930 MB (+1872538kb) [00:00:38]
+// Opening Vivado Project: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.xpr. Version: Vivado v2025.2 
+// TclEventType: DEBUG_PROBE_SET_CHANGE
+// TclEventType: FLOW_ADDED
+// TclEventType: MSGMGR_MOVEMSG
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: FILESET_TARGET_UCF_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: FILE_SET_NEW
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: FILESET_TARGET_UCF_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: FILESET_TARGET_UCF_CHANGE
+// TclEventType: RUN_CURRENT
+// TclEventType: MSGMGR_REFRESH_MSG
+// TclEventType: PROJECT_DASHBOARD_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: IP_LOCK_CHANGE
+// TclEventType: PROJECT_NEW
+// [Engine Memory]: 2,101 MB (+77829kb) [00:00:40]
+// Tcl Message: open_project {/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.xpr} 
+// Tcl Message: Scanning sources... Finished scanning sources 
+// Tcl Message: INFO: [IP_Flow 19-234] Refreshing IP repositories INFO: [IP_Flow 19-1704] No user IP repositories specified INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/2025.2/2025.2/data/ip'. 
+// HMemoryUtils.trashcanNow. Engine heap size: 2,156 MB. GUI used memory: 82 MB. Current time: 11/11/26, 5:33:22 PM KST
+// Project name: gt_ex; location: /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code; part: xcku060-ffva1156-2-i
+dismissDialog("Open Project"); // bk (Open Project Progress)
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: DG_GRAPH_GENERATED
+// Tcl Message: update_compile_order -fileset sources_1 
+selectButton((HResource) null, "RDIResource.FrameControlsPanel_MINIMIZE_Properties"); // P.a (RDIResource.FrameControlsPanel_MINIMIZE_Properties)
+selectTab((HResource) null, (HResource) null, "Tcl Console", 0); // ab
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, (String) null); // h.b (RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE)
+// Tcl Command: 'catch {close_sim -force}; set_property top tb_SDAOISL10Gto10G_top [get_filesets sim_1]; set_property top_lib xil_defaultlib [get_filesets sim_1]; set_property generic {CH_ERROR_MODE=1} [get_filesets sim_1]; update_compile_order -fileset sources_1; update_compile_order -fileset sim_1; launch_simulation; run...'
+// Tcl Command: 'catch {close_sim -force}'
+// TclEventType: LOAD_FEATURE
+// Tcl Command: 'set_property top tb_SDAOISL10Gto10G_top [get_filesets sim_1]'
+// Tcl Command: 'set_property top_lib xil_defaultlib [get_filesets sim_1]'
+// Tcl Command: 'set_property generic {CH_ERROR_MODE=1} [get_filesets sim_1]'
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: FILE_SET_OPTIONS_CHANGE
+// Tcl Command: 'update_compile_order -fileset sources_1'
+// Tcl Command: 'update_compile_order -fileset sim_1'
+// Tcl Command: 'launch_simulation'
+// TclEventType: LAUNCH_SIM
+// Tcl Message: catch {close_sim -force} 
+// Tcl Message: 1 
+// Tcl Message: set_property top tb_SDAOISL10Gto10G_top [get_filesets sim_1] 
+// Tcl Message: set_property top_lib xil_defaultlib [get_filesets sim_1] 
+// Tcl Message: set_property generic {CH_ERROR_MODE=1} [get_filesets sim_1] 
+// Tcl Message: update_compile_order -fileset sources_1 
+// Tcl Message: INFO: [Vivado 12-3458] The update_compile_order command is not intended for use in the GUI, where compile order updates occur based on project changes and the hierarchy update settings. No update performed. 
+// Tcl Message: update_compile_order -fileset sim_1 
+// Tcl Message: INFO: [Vivado 12-3458] The update_compile_order command is not intended for use in the GUI, where compile order updates occur based on project changes and the hierarchy update settings. No update performed. 
+// Tcl Message: launch_simulation 
+// Tcl Message: Command: launch_simulation  
+// Tcl Message: INFO: [Vivado 12-25911] Executing simulation for 'XSim' simulator INFO: [Project 1-5737] Running on host Williams (64) - Ubuntu 22.04.5 LTS INFO: [Vivado 12-28535] Process started - Wed Nov 11 17:33:41 2026  
+// TclEventType: PAUSE_COMPOSITE_FILE_CHANGE_GUI
+// Tcl Message: INFO: [Vivado 12-12493] Simulation top is 'tb_SDAOISL10Gto10G_top' INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator... 
+// TclEventType: DG_GRAPH_GENERATED
+// TclEventType: PAUSE_COMPOSITE_FILE_CHANGE_GUI
+// TclEventType: FILE_SET_OPTIONS_CHANGE
+// TclEventType: LOAD_FEATURE
+// TclEventType: PACKAGER_MESSAGE_RESET
+// TclEventType: PACKAGER_UNLOAD_CORE
+// TclEventType: PACKAGER_MESSAGE_RESET
+// TclEventType: PACKAGER_UNLOAD_CORE
+// TclEventType: PACKAGER_MESSAGE_RESET
+// TclEventType: PACKAGER_UNLOAD_CORE
+// TclEventType: PACKAGER_MESSAGE_RESET
+// TclEventType: PACKAGER_UNLOAD_CORE
+// TclEventType: PACKAGER_MESSAGE_RESET
+// TclEventType: PACKAGER_UNLOAD_CORE
+// TclEventType: PACKAGER_MESSAGE_RESET
+// TclEventType: PACKAGER_UNLOAD_CORE
+// TclEventType: PACKAGER_MESSAGE_RESET
+// TclEventType: PACKAGER_UNLOAD_CORE
+// TclEventType: PACKAGER_MESSAGE_RESET
+// TclEventType: PACKAGER_UNLOAD_CORE
+// TclEventType: PACKAGER_MESSAGE_RESET
+// TclEventType: PACKAGER_UNLOAD_CORE
+// TclEventType: PACKAGER_MESSAGE_RESET
+// TclEventType: PACKAGER_UNLOAD_CORE
+// TclEventType: PACKAGER_MESSAGE_RESET
+// TclEventType: PACKAGER_UNLOAD_CORE
+// TclEventType: PACKAGER_MESSAGE_RESET
+// TclEventType: PACKAGER_UNLOAD_CORE
+// TclEventType: PACKAGER_MESSAGE_RESET
+// TclEventType: PACKAGER_UNLOAD_CORE
+// TclEventType: PACKAGER_MESSAGE_RESET
+// TclEventType: PACKAGER_UNLOAD_CORE
+// TclEventType: PACKAGER_MESSAGE_RESET
+// TclEventType: PACKAGER_UNLOAD_CORE
+// TclEventType: PACKAGER_MESSAGE_RESET
+// TclEventType: PACKAGER_UNLOAD_CORE
+// TclEventType: PACKAGER_MESSAGE_RESET
+// TclEventType: PACKAGER_UNLOAD_CORE
+// TclEventType: PACKAGER_MESSAGE_RESET
+// TclEventType: PACKAGER_UNLOAD_CORE
+// TclEventType: PACKAGER_MESSAGE_RESET
+// TclEventType: PACKAGER_UNLOAD_CORE
+// TclEventType: PACKAGER_MESSAGE_RESET
+// TclEventType: PACKAGER_UNLOAD_CORE
+// TclEventType: PACKAGER_MESSAGE_RESET
+// TclEventType: PACKAGER_UNLOAD_CORE
+// HMemoryUtils.trashcanNow. Engine heap size: 2,202 MB. GUI used memory: 88 MB. Current time: 11/11/26, 5:33:44 PM KST
+// Tcl Message: xvlog --incr --relax -prj tb_SDAOISL10Gto10G_top_vlog.prj /2025.2/2025.2/Vivado/bin/setupEnv.sh: line 236: [: /home/williams/MYFPGA/FPGA: binary operator expected 
+// HMemoryUtils.trashcanNow. Engine heap size: 2,194 MB. GUI used memory: 89 MB. Current time: 11/11/26, 5:34:03 PM KST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,194 MB. GUI used memory: 89 MB. Current time: 11/11/26, 5:34:11 PM KST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,194 MB. GUI used memory: 89 MB. Current time: 11/11/26, 5:34:41 PM KST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,194 MB. GUI used memory: 89 MB. Current time: 11/11/26, 5:34:43 PM KST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,194 MB. GUI used memory: 89 MB. Current time: 11/11/26, 5:35:11 PM KST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,194 MB. GUI used memory: 89 MB. Current time: 11/11/26, 5:35:23 PM KST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,194 MB. GUI used memory: 89 MB. Current time: 11/11/26, 5:35:41 PM KST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,194 MB. GUI used memory: 89 MB. Current time: 11/11/26, 5:36:03 PM KST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,194 MB. GUI used memory: 89 MB. Current time: 11/11/26, 5:36:11 PM KST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,194 MB. GUI used memory: 89 MB. Current time: 11/11/26, 5:36:41 PM KST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,194 MB. GUI used memory: 89 MB. Current time: 11/11/26, 5:36:43 PM KST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,194 MB. GUI used memory: 90 MB. Current time: 11/11/26, 5:37:11 PM KST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,194 MB. GUI used memory: 89 MB. Current time: 11/11/26, 5:37:23 PM KST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,192 MB. GUI used memory: 89 MB. Current time: 11/11/26, 5:37:41 PM KST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,192 MB. GUI used memory: 89 MB. Current time: 11/11/26, 5:38:04 PM KST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,192 MB. GUI used memory: 89 MB. Current time: 11/11/26, 5:38:11 PM KST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,192 MB. GUI used memory: 89 MB. Current time: 11/11/26, 5:38:41 PM KST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,192 MB. GUI used memory: 89 MB. Current time: 11/11/26, 5:38:44 PM KST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,192 MB. GUI used memory: 89 MB. Current time: 11/11/26, 5:39:11 PM KST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,192 MB. GUI used memory: 89 MB. Current time: 11/11/26, 5:39:24 PM KST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,192 MB. GUI used memory: 89 MB. Current time: 11/11/26, 5:39:41 PM KST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,192 MB. GUI used memory: 89 MB. Current time: 11/11/26, 5:40:04 PM KST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,192 MB. GUI used memory: 89 MB. Current time: 11/11/26, 5:40:11 PM KST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,192 MB. GUI used memory: 89 MB. Current time: 11/11/26, 5:40:41 PM KST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,192 MB. GUI used memory: 89 MB. Current time: 11/11/26, 5:40:44 PM KST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,192 MB. GUI used memory: 89 MB. Current time: 11/11/26, 5:41:11 PM KST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,192 MB. GUI used memory: 89 MB. Current time: 11/11/26, 5:41:24 PM KST
+// Elapsed time: 475 seconds
+selectButton(RDIResource.ProgressDialog_CANCEL, "Cancel", "Tcl Command"); // a (RDIResource.ProgressDialog_CANCEL)
+// Tcl Message: INFO: [Common 17-41] Interrupt caught. Command should exit soon. 
+selectButton(RDIResource.ProgressDialog_BACKGROUND, "Background", "Tcl Command"); // a (RDIResource.ProgressDialog_BACKGROUND)
+// HMemoryUtils.trashcanNow. Engine heap size: 2,221 MB. GUI used memory: 89 MB. Current time: 11/11/26, 5:41:39 PM KST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,221 MB. GUI used memory: 89 MB. Current time: 11/11/26, 5:41:41 PM KST

@@ -1,0 +1,281 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Wed Nov 11 17:41:54 2026
+# Process ID         : 2987515
+# Current directory  : /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code
+# Command line       : vivado
+# Log file           : /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/vivado.log
+# Journal file       : /home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/vivado.jou
+# Running On         : Williams
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 22.04.5 LTS
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i7-13700K
+# CPU Frequency      : 5300.000 MHz
+# CPU Physical cores : 16
+# CPU Logical cores  : 24
+# Host memory        : 67183 MB
+# Swap memory        : 63999 MB
+# Total Virtual      : 131182 MB
+# Available Virtual  : 70513 MB
+#-----------------------------------------------------------
+start_gui
+open_project {/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.xpr}
+update_compile_order -fileset sources_1
+catch {close_sim -force}
+update
+after 1500
+catch {reset_simulation -simset sim_1 -mode behavioral}
+catch {set_property INCREMENTAL 0 [get_filesets sim_1]}
+set_property top tb_SDAOISL10Gto10G_top [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+set_property generic {CH_ERROR_MODE=1} [get_filesets sim_1]
+update
+launch_simulation
+source tb_SDAOISL10Gto10G_top.tcl
+run all
+catch {close_sim -force}
+update
+after 1500
+catch {reset_simulation -simset sim_1 -mode behavioral}
+catch {set_property INCREMENTAL 0 [get_filesets sim_1]}
+set_property top tb_SDAOISL10Gto10G_top [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+set_property generic {CH_ERROR_MODE=2} [get_filesets sim_1]
+update
+launch_simulation
+source tb_SDAOISL10Gto10G_top.tcl
+run all
+catch {close_sim -force}
+update
+after 1000
+set_property generic {CH_ERROR_MODE=0} [get_filesets sim_1]
+catch {set_property INCREMENTAL 1 [get_filesets sim_1]}
+update
+puts "sim_1 restored cleanly to default CH_ERROR_MODE=0."
+close [ open {/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/new/tb_SDAOISL_batch2_sustained_tp.v} w ]
+add_files {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/new/tb_SDAOISL_batch2_sustained_tp.v}}
+update_compile_order -fileset sources_1
+catch {close_sim -force}
+update
+after 1500
+catch {reset_simulation -simset sim_1 -mode behavioral}
+catch {set_property INCREMENTAL 0 [get_filesets sim_1]}
+set_property top tb_SDAOISL_batch2_sustained_tp [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+set_property generic {} [get_filesets sim_1]
+update
+launch_simulation
+source tb_SDAOISL_batch2_sustained_tp.tcl
+run all
+catch {close_sim -force}
+update
+after 1500
+catch {reset_simulation -simset sim_1 -mode behavioral}
+catch {set_property INCREMENTAL 0 [get_filesets sim_1]}
+set_property top tb_SDAOISL_batch2_sustained_tp [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+set_property generic {} [get_filesets sim_1]
+update
+launch_simulation
+source tb_SDAOISL_batch2_sustained_tp.tcl
+run all
+catch {close_sim -force}
+update
+after 1500
+catch {reset_simulation -simset sim_1 -mode behavioral}
+catch {set_property INCREMENTAL 0 [get_filesets sim_1]}
+set_property top tb_SDAOISL_batch2_sustained_tp [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+set_property generic {} [get_filesets sim_1]
+update
+launch_simulation
+source tb_SDAOISL_batch2_sustained_tp.tcl
+run all
+close_sim
+catch {close_sim -force}
+update
+after 1500
+catch {reset_simulation -simset sim_1 -mode behavioral}
+catch {set_property INCREMENTAL 0 [get_filesets sim_1]}
+set_property top tb_SDAOISL_batch2_sustained_tp [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+set_property generic {} [get_filesets sim_1]
+update
+launch_simulation
+source tb_SDAOISL_batch2_sustained_tp.tcl
+run all
+close [ open {/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/new/tb_batch2_recovery_support.v} w ]
+add_files {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/new/tb_batch2_recovery_support.v}}
+update_compile_order -fileset sources_1
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top batch2_pc1_nic_and_scoreboard [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+launch_simulation
+source batch2_pc1_nic_and_scoreboard.tcl
+run all
+catch {close_sim -force}
+update
+after 1500
+catch {reset_simulation -simset sim_1 -mode behavioral}
+catch {set_property INCREMENTAL 0 [get_filesets sim_1]}
+set_property top batch2_eth_cdc_unit_harness [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+set_property generic {} [get_filesets sim_1]
+update
+launch_simulation
+source batch2_eth_cdc_unit_harness.tcl
+add_force {/batch2_eth_cdc_unit_harness/start_run} -radix bin 1
+run 20 us
+puts "================================================================"
+puts " STEP 1 (U0) eth_packet_cdc BOUNDARY HARNESS STANDALONE REPORT"
+puts " -> done_ok       : [get_value -radix unsigned /batch2_eth_cdc_unit_harness/done_ok] (Exp: 1)"
+puts " -> target_hit_ok : [get_value -radix unsigned /batch2_eth_cdc_unit_harness/target_hit_ok] (Exp: 1)"
+puts " -> pass_ok       : [get_value -radix unsigned /batch2_eth_cdc_unit_harness/pass_ok] (Exp: 1)"
+puts " -> good_pkts_rx  : [get_value -radix unsigned /batch2_eth_cdc_unit_harness/good_pkts_rx] (Exp: 36)"
+puts " -> dropped_cnt   : [get_value -radix unsigned /batch2_eth_cdc_unit_harness/dropped_cnt] (Exp: 2)"
+puts " -> overflow_cnt  : [get_value -radix unsigned /batch2_eth_cdc_unit_harness/overflow_cnt] (Exp: 1)"
+puts " -> underflow_cnt : [get_value -radix unsigned /batch2_eth_cdc_unit_harness/underflow_cnt] (Exp: 0)"
+puts " -> rx_err_cnt    : [get_value -radix unsigned /batch2_eth_cdc_unit_harness/rx_err_cnt] (Exp: 0)"
+puts "================================================================"
+current_sim simulation_6
+close_sim
+close [ open {/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/new/tb_SDAOISL_batch2_recovery.v} w ]
+add_files {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/new/tb_SDAOISL_batch2_recovery.v}}
+update_compile_order -fileset sources_1
+catch {close_sim -force}
+update
+after 1500
+catch {reset_simulation -simset sim_1 -mode behavioral}
+catch {set_property INCREMENTAL 0 [get_filesets sim_1]}
+set_property top tb_SDAOISL_batch2_recovery [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+set_property generic {RUN_10MS_TIMEOUT=0} [get_filesets sim_1]
+update
+launch_simulation
+source tb_SDAOISL_batch2_recovery.tcl
+run all
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top batch2_eth_cdc_pressure_harness [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+catch {close_sim -force}
+update
+after 1500
+catch {reset_simulation -simset sim_1 -mode behavioral}
+catch {set_property INCREMENTAL 0 [get_filesets sim_1]}
+set_property top batch2_eth_cdc_pressure_harness [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+set_property generic {} [get_filesets sim_1]
+update
+launch_simulation
+source batch2_eth_cdc_pressure_harness.tcl
+add_force {/batch2_eth_cdc_pressure_harness/start_run} -radix bin 1
+run 40 us
+puts "================================================================"
+puts " STEP 1B (U1) PHYSICAL 4096W FIFO & 31-PKT REPLAY HARNESS REPORT"
+puts " -> done_ok              : [get_value -radix unsigned /batch2_eth_cdc_pressure_harness/done_ok] (Exp: 1)"
+puts " -> target_hit_ok        : [get_value -radix unsigned /batch2_eth_cdc_pressure_harness/target_hit_ok] (Exp: 1)"
+puts " -> pass_ok              : [get_value -radix unsigned /batch2_eth_cdc_pressure_harness/pass_ok] (Exp: 1)"
+puts " -> peak_phys_occ_words  : [get_value -radix unsigned /batch2_eth_cdc_pressure_harness/peak_phys_occ_words] (Exp: >3582)"
+puts " -> max_uncommitted_pkts : [get_value -radix unsigned /batch2_eth_cdc_pressure_harness/max_uncommitted_pkts] (Exp: 31)"
+puts " -> replayed_pkts_cnt    : [get_value -radix unsigned /batch2_eth_cdc_pressure_harness/replayed_pkts_cnt] (Exp: 19)"
+puts " -> good_pkts_rx         : [get_value -radix unsigned /batch2_eth_cdc_pressure_harness/good_pkts_rx] (Exp: 41)"
+puts " -> rx_err_cnt           : [get_value -radix unsigned /batch2_eth_cdc_pressure_harness/rx_err_cnt] (Exp: 0)"
+puts "================================================================"
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top tb_SDAOISL_batch2_recovery [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+close [ open {/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/new/tb_batch2_p1_reorder_repro.v} w ]
+add_files {{/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code/gt_ex.srcs/sources_1/new/tb_batch2_p1_reorder_repro.v}}
+update_compile_order -fileset sources_1
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top tb_batch2_p1_reorder_repro [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+catch {close_sim -force}
+update
+after 1000
+catch {reset_simulation -simset sim_1 -mode behavioral}
+catch {set_property INCREMENTAL 0 [get_filesets sim_1]}
+set_property top tb_batch2_p1_reorder_repro [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+set_property generic {} [get_filesets sim_1]
+update
+launch_simulation
+source tb_batch2_p1_reorder_repro.tcl
+catch {run all}
+puts "================================================================"
+puts " STEP 1 TCL READBACK (tb_batch2_p1_reorder_repro)"
+puts " -> repro_done               : [get_value -radix bin /tb_batch2_p1_reorder_repro/repro_done]"
+puts " -> pass_d0_fresh / dup      : [get_value -radix bin /tb_batch2_p1_reorder_repro/pass_d0_fresh] / [get_value -radix bin /tb_batch2_p1_reorder_repro/pass_d0_dup]"
+puts " -> pass_d1 / pass_d15       : [get_value -radix bin /tb_batch2_p1_reorder_repro/pass_d1] / [get_value -radix bin /tb_batch2_p1_reorder_repro/pass_d15]"
+puts " -> c16_data_safety_ok       : [get_value -radix bin /tb_batch2_p1_reorder_repro/c16_data_safety_ok]"
+puts " -> c16_recovery_progress_ok : [get_value -radix bin /tb_batch2_p1_reorder_repro/c16_recovery_progress_ok]"
+puts " -> bug_unbacked_ack_seen    : [get_value -radix bin /tb_batch2_p1_reorder_repro/bug_unbacked_ack_seen]"
+puts " -> bug_tx_slot_deleted_seen : [get_value -radix bin /tb_batch2_p1_reorder_repro/bug_tx_slot_deleted_seen]"
+puts " -> bug_expected_txfn_stuck  : [get_value -radix bin /tb_batch2_p1_reorder_repro/bug_expected_txfn_stuck]"
+puts " -> dut_overall_pass         : [get_value -radix bin /tb_batch2_p1_reorder_repro/dut_overall_pass]"
+puts "================================================================"
+catch {close_sim -force}
+update
+after 1000
+catch {reset_simulation -simset sim_1 -mode behavioral}
+catch {set_property INCREMENTAL 0 [get_filesets sim_1]}
+set_property top tb_batch2_p1_reorder_repro [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+set_property generic {} [get_filesets sim_1]
+update
+launch_simulation
+source tb_batch2_p1_reorder_repro.tcl
+catch {run all}
+puts "================================================================"
+puts " STEP 1 TCL READBACK (tb_batch2_p1_reorder_repro REV 1.1)"
+puts " -> repro_done                 : [get_value -radix bin /tb_batch2_p1_reorder_repro/repro_done]"
+puts " -> pass_d0_fresh / dup        : [get_value -radix bin /tb_batch2_p1_reorder_repro/pass_d0_fresh] / [get_value -radix bin /tb_batch2_p1_reorder_repro/pass_d0_dup]"
+puts " -> pass_d1 / pass_d15         : [get_value -radix bin /tb_batch2_p1_reorder_repro/pass_d1] / [get_value -radix bin /tb_batch2_p1_reorder_repro/pass_d15]"
+puts " -> bug_post_d15_idle16_freeze : [get_value -radix bin /tb_batch2_p1_reorder_repro/bug_post_d15_idle16_freeze]"
+puts " -> c16_data_safety_ok         : [get_value -radix bin /tb_batch2_p1_reorder_repro/c16_data_safety_ok]"
+puts " -> c16_recovery_progress_ok   : [get_value -radix bin /tb_batch2_p1_reorder_repro/c16_recovery_progress_ok]"
+puts " -> bug_unbacked_ack_seen      : [get_value -radix bin /tb_batch2_p1_reorder_repro/bug_unbacked_ack_seen]"
+puts " -> bug_tx_slot_deleted_seen   : [get_value -radix bin /tb_batch2_p1_reorder_repro/bug_tx_slot_deleted_seen]"
+puts " -> bug_expected_txfn_stuck    : [get_value -radix bin /tb_batch2_p1_reorder_repro/bug_expected_txfn_stuck]"
+puts " -> dut_overall_pass           : [get_value -radix bin /tb_batch2_p1_reorder_repro/dut_overall_pass]"
+puts "================================================================"
+catch {close_sim -force}
+update
+after 1000
+catch {reset_simulation -simset sim_1 -mode behavioral}
+catch {set_property INCREMENTAL 0 [get_filesets sim_1]}
+set_property top tb_batch2_p1_reorder_repro [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+set_property generic {} [get_filesets sim_1]
+update
+launch_simulation
+source tb_batch2_p1_reorder_repro.tcl
+catch {run all}
+puts "================================================================"
+puts " STEP 2 PATCHED RTL READBACK (tb_batch2_p1_reorder_repro REV 1.1)"
+puts " -> repro_done                 : [get_value -radix bin /tb_batch2_p1_reorder_repro/repro_done]"
+puts " -> pass_d0_fresh / dup        : [get_value -radix bin /tb_batch2_p1_reorder_repro/pass_d0_fresh] / [get_value -radix bin /tb_batch2_p1_reorder_repro/pass_d0_dup]"
+puts " -> pass_d1 / pass_d15         : [get_value -radix bin /tb_batch2_p1_reorder_repro/pass_d1] / [get_value -radix bin /tb_batch2_p1_reorder_repro/pass_d15]"
+puts " -> bug_post_d15_idle16_freeze : [get_value -radix bin /tb_batch2_p1_reorder_repro/bug_post_d15_idle16_freeze]"
+puts " -> c16_data_safety_ok         : [get_value -radix bin /tb_batch2_p1_reorder_repro/c16_data_safety_ok]"
+puts " -> c16_recovery_progress_ok   : [get_value -radix bin /tb_batch2_p1_reorder_repro/c16_recovery_progress_ok]"
+puts " -> bug_unbacked_ack_seen      : [get_value -radix bin /tb_batch2_p1_reorder_repro/bug_unbacked_ack_seen]"
+puts " -> bug_tx_slot_deleted_seen   : [get_value -radix bin /tb_batch2_p1_reorder_repro/bug_tx_slot_deleted_seen]"
+puts " -> bug_expected_txfn_stuck    : [get_value -radix bin /tb_batch2_p1_reorder_repro/bug_expected_txfn_stuck]"
+puts " -> dut_overall_pass           : [get_value -radix bin /tb_batch2_p1_reorder_repro/dut_overall_pass]"
+puts "================================================================"

@@ -1,0 +1,6 @@
+Evaluation cores found in this design:
+    IP core 'Eth_10G_PCS_PMA_RX_TX' (ten_gig_eth_pcs_pma_v6_0_32) was generated using a design_linking license.
+
+Resolution: If a new IP Core license was added, in order for the new license to be picked up, the current netlist needs to be updated by resetting and re-generating the IP output products before bitstream generation.
+Running DRC as a precondition to command write_bitstream
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.

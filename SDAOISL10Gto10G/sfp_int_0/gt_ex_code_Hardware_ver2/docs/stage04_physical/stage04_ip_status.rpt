@@ -1,0 +1,118 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Date         : Sat Nov 28 02:52:26 2026
+| Host         : Williams running 64-bit Ubuntu 22.04.5 LTS
+| Command      : report_ip_status
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+IP Status Summary
+
+1. Project IP Status
+--------------------
+Your project uses 19 IP. Some of these IP may have undergone changes in this release of the software. Please review the recommended actions.
+
+More information on the Xilinx versioning policy is available at www.xilinx.com.
+
+Project IP Instances
++--------------------------+-----------------------------------------------+------------------------------+-----------+--------------------+---------+----------------+------------+----------------------+
+| Instance Name            | Status                                        | Recommendation               | Change    | IP Name            | IP      | New Version    | New        | Original Part        |
+|                          |                                               |                              | Log       |                    | Version |                | License    |                      |
++--------------------------+-----------------------------------------------+------------------------------+-----------+--------------------+---------+----------------+------------+----------------------+
+| Eth_10G_PCS_PMA_RX_TX    | Project read-only. IP contains locked subcore | Check permissions            |  *(1)     | 10G Ethernet       | 6.0     | 6.0 (Rev. 32)  | Design_Lin | xcku060-ffva1156-2-i |
+|                          |                                               |                              |           | PCS/PMA            | (Rev.   |                |            |                      |
+|                          |                                               |                              |           | (10GBASE-R/KR)     | 32)     |                |            |                      |
++--------------------------+-----------------------------------------------+------------------------------+-----------+--------------------+---------+----------------+------------+----------------------+
+| bram_rs                  | Project read-only                             | Check permissions            |  *(2)     | Block Memory       | 8.4     | 8.4 (Rev. 12)  | Included   | xcku060-ffva1156-2-i |
+|                          |                                               |                              |           | Generator          | (Rev.   |                |            |                      |
+|                          |                                               |                              |           |                    | 12)     |                |            |                      |
++--------------------------+-----------------------------------------------+------------------------------+-----------+--------------------+---------+----------------+------------+----------------------+
+| clk_wiz_0                | Project read-only                             | Check permissions            |  *(3)     | Clocking Wizard    | 6.0     | 6.0 (Rev. 17)  | Included   | xcku060-ffva1156-2-i |
+|                          |                                               |                              |           |                    | (Rev.   |                |            |                      |
+|                          |                                               |                              |           |                    | 17)     |                |            |                      |
++--------------------------+-----------------------------------------------+------------------------------+-----------+--------------------+---------+----------------+------------+----------------------+
+| cross_gth_logic          | Project read-only                             | Check permissions            |  *(4)     | FIFO Generator     | 13.2    | 13.2 (Rev. 14) | Included   | xcku060-ffva1156-2-i |
+|                          |                                               |                              |           |                    | (Rev.   |                |            |                      |
+|                          |                                               |                              |           |                    | 14)     |                |            |                      |
++--------------------------+-----------------------------------------------+------------------------------+-----------+--------------------+---------+----------------+------------+----------------------+
+| cross_gth_logic_head     | Project read-only                             | Check permissions            |  *(5)     | FIFO Generator     | 13.2    | 13.2 (Rev. 14) | Included   | xcku060-ffva1156-2-i |
+|                          |                                               |                              |           |                    | (Rev.   |                |            |                      |
+|                          |                                               |                              |           |                    | 14)     |                |            |                      |
++--------------------------+-----------------------------------------------+------------------------------+-----------+--------------------+---------+----------------+------------+----------------------+
+| cross_gth_logic_load     | Project read-only                             | Check permissions            |  *(6)     | FIFO Generator     | 13.2    | 13.2 (Rev. 14) | Included   | xcku060-ffva1156-2-i |
+|                          |                                               |                              |           |                    | (Rev.   |                |            |                      |
+|                          |                                               |                              |           |                    | 14)     |                |            |                      |
++--------------------------+-----------------------------------------------+------------------------------+-----------+--------------------+---------+----------------+------------+----------------------+
+| cross_logic_gth          | Project read-only                             | Check permissions            |  *(7)     | FIFO Generator     | 13.2    | 13.2 (Rev. 14) | Included   | xcku060-ffva1156-2-i |
+|                          |                                               |                              |           |                    | (Rev.   |                |            |                      |
+|                          |                                               |                              |           |                    | 14)     |                |            |                      |
++--------------------------+-----------------------------------------------+------------------------------+-----------+--------------------+---------+----------------+------------+----------------------+
+| cross_logic_gth_head     | Project read-only                             | Check permissions            |  *(8)     | FIFO Generator     | 13.2    | 13.2 (Rev. 14) | Included   | xcku060-ffva1156-2-i |
+|                          |                                               |                              |           |                    | (Rev.   |                |            |                      |
+|                          |                                               |                              |           |                    | 14)     |                |            |                      |
++--------------------------+-----------------------------------------------+------------------------------+-----------+--------------------+---------+----------------+------------+----------------------+
+| cross_logic_gth_load     | Project read-only                             | Check permissions            |  *(9)     | FIFO Generator     | 13.2    | 13.2 (Rev. 14) | Included   | xcku060-ffva1156-2-i |
+|                          |                                               |                              |           |                    | (Rev.   |                |            |                      |
+|                          |                                               |                              |           |                    | 14)     |                |            |                      |
++--------------------------+-----------------------------------------------+------------------------------+-----------+--------------------+---------+----------------+------------+----------------------+
+| delay_combiner           | Project read-only. IP is disabled             | Enable IP. Check permissions |  *(10)    | FIFO Generator     | 13.2    | 13.2 (Rev. 14) | Included   | xcku060-ffva1156-2-i |
+|                          |                                               |                              |           |                    | (Rev.   |                |            |                      |
+|                          |                                               |                              |           |                    | 14)     |                |            |                      |
++--------------------------+-----------------------------------------------+------------------------------+-----------+--------------------+---------+----------------+------------+----------------------+
+| eth_10g_pcs_pma_rx_0     | Project read-only. IP is disabled             | Enable IP. Check permissions |  *(11)    | 10G Ethernet       | 6.0     | 6.0 (Rev. 32)  | Design_Lin | xcku060-ffva1156-2-i |
+|                          |                                               |                              |           | PCS/PMA            | (Rev.   |                |            |                      |
+|                          |                                               |                              |           | (10GBASE-R/KR)     | 32)     |                |            |                      |
++--------------------------+-----------------------------------------------+------------------------------+-----------+--------------------+---------+----------------+------------+----------------------+
+| eth_10g_pcs_pma_tx_0     | Project read-only. IP is disabled             | Enable IP. Check permissions |  *(12)    | 10G Ethernet       | 6.0     | 6.0 (Rev. 32)  | Design_Lin | xcku060-ffva1156-2-i |
+|                          |                                               |                              |           | PCS/PMA            | (Rev.   |                |            |                      |
+|                          |                                               |                              |           | (10GBASE-R/KR)     | 32)     |                |            |                      |
++--------------------------+-----------------------------------------------+------------------------------+-----------+--------------------+---------+----------------+------------+----------------------+
+| gt                       | Project read-only. IP is disabled             | Enable IP. Check permissions |  *(13)    | UltraScale FPGAs   | 1.7     | 1.7 (Rev. 22)  | Included   | xcku060-ffva1156-2-i |
+|                          |                                               |                              |           | Transceivers       | (Rev.   |                |            |                      |
+|                          |                                               |                              |           | Wizard             | 22)     |                |            |                      |
++--------------------------+-----------------------------------------------+------------------------------+-----------+--------------------+---------+----------------+------------+----------------------+
+| gt_vio_0                 | Project read-only                             | Check permissions            |  *(14)    | VIO (Virtual       | 3.0     | 3.0 (Rev. 27)  | Included   | xcku060-ffva1156-2-i |
+|                          |                                               |                              |           | Input/Output)      | (Rev.   |                |            |                      |
+|                          |                                               |                              |           |                    | 27)     |                |            |                      |
++--------------------------+-----------------------------------------------+------------------------------+-----------+--------------------+---------+----------------+------------+----------------------+
+| gth_fso_64b66b           | Project read-only                             | Check permissions            |  *(15)    | UltraScale FPGAs   | 1.7     | 1.7 (Rev. 22)  | Included   | xcku060-ffva1156-2-i |
+|                          |                                               |                              |           | Transceivers       | (Rev.   |                |            |                      |
+|                          |                                               |                              |           | Wizard             | 22)     |                |            |                      |
++--------------------------+-----------------------------------------------+------------------------------+-----------+--------------------+---------+----------------+------------+----------------------+
+| reset_0                  | Project read-only. IP is disabled             | Enable IP. Check permissions |  *(16)    | Processor System   | 5.0     | 5.0 (Rev. 17)  | Included   | xcku060-ffva1156-2-i |
+|                          |                                               |                              |           | Reset              | (Rev.   |                |            |                      |
+|                          |                                               |                              |           |                    | 17)     |                |            |                      |
++--------------------------+-----------------------------------------------+------------------------------+-----------+--------------------+---------+----------------+------------+----------------------+
+| serdes_assembler         | Project read-only. IP is disabled             | Enable IP. Check permissions |  *(17)    | FIFO Generator     | 13.2    | 13.2 (Rev. 14) | Included   | xcku060-ffva1156-2-i |
+|                          |                                               |                              |           |                    | (Rev.   |                |            |                      |
+|                          |                                               |                              |           |                    | 14)     |                |            |                      |
++--------------------------+-----------------------------------------------+------------------------------+-----------+--------------------+---------+----------------+------------+----------------------+
+| serdes_framer            | Project read-only. IP is disabled             | Enable IP. Check permissions |  *(18)    | FIFO Generator     | 13.2    | 13.2 (Rev. 14) | Included   | xcku060-ffva1156-2-i |
+|                          |                                               |                              |           |                    | (Rev.   |                |            |                      |
+|                          |                                               |                              |           |                    | 14)     |                |            |                      |
++--------------------------+-----------------------------------------------+------------------------------+-----------+--------------------+---------+----------------+------------+----------------------+
+| Eth_10G_PCS_PMA_RX_TX_gt | Project read-only                             | Check permissions            |  *(19)    | UltraScale FPGAs   | 1.7     | 1.7 (Rev. 22)  | Included   | xcku060-ffva1156-2-i |
+|                          |                                               |                              |           | Transceivers       | (Rev.   |                |            |                      |
+|                          |                                               |                              |           | Wizard             | 22)     |                |            |                      |
++--------------------------+-----------------------------------------------+------------------------------+-----------+--------------------+---------+----------------+------------+----------------------+
+*(1) /2025.2/2025.2/data/ip/xilinx/ten_gig_eth_pcs_pma_v6_0/doc/ten_gig_eth_pcs_pma_v6_0_changelog.txt
+*(2) /2025.2/2025.2/data/ip/xilinx/blk_mem_gen_v8_4/doc/blk_mem_gen_v8_4_changelog.txt
+*(3) /2025.2/2025.2/data/ip/xilinx/clk_wiz_v6_0/doc/clk_wiz_v6_0_changelog.txt
+*(4) /2025.2/2025.2/data/ip/xilinx/fifo_generator_v13_2/doc/fifo_generator_v13_2_changelog.txt
+*(5) /2025.2/2025.2/data/ip/xilinx/fifo_generator_v13_2/doc/fifo_generator_v13_2_changelog.txt
+*(6) /2025.2/2025.2/data/ip/xilinx/fifo_generator_v13_2/doc/fifo_generator_v13_2_changelog.txt
+*(7) /2025.2/2025.2/data/ip/xilinx/fifo_generator_v13_2/doc/fifo_generator_v13_2_changelog.txt
+*(8) /2025.2/2025.2/data/ip/xilinx/fifo_generator_v13_2/doc/fifo_generator_v13_2_changelog.txt
+*(9) /2025.2/2025.2/data/ip/xilinx/fifo_generator_v13_2/doc/fifo_generator_v13_2_changelog.txt
+*(10) /2025.2/2025.2/data/ip/xilinx/fifo_generator_v13_2/doc/fifo_generator_v13_2_changelog.txt
+*(11) /2025.2/2025.2/data/ip/xilinx/ten_gig_eth_pcs_pma_v6_0/doc/ten_gig_eth_pcs_pma_v6_0_changelog.txt
+*(12) /2025.2/2025.2/data/ip/xilinx/ten_gig_eth_pcs_pma_v6_0/doc/ten_gig_eth_pcs_pma_v6_0_changelog.txt
+*(13) /2025.2/2025.2/data/ip/xilinx/gtwizard_ultrascale_v1_7/doc/gtwizard_ultrascale_v1_7_changelog.txt
+*(14) /2025.2/2025.2/data/ip/xilinx/vio_v3_0/doc/vio_v3_0_changelog.txt
+*(15) /2025.2/2025.2/data/ip/xilinx/gtwizard_ultrascale_v1_7/doc/gtwizard_ultrascale_v1_7_changelog.txt
+*(16) /2025.2/2025.2/data/ip/xilinx/proc_sys_reset_v5_0/doc/proc_sys_reset_v5_0_changelog.txt
+*(17) /2025.2/2025.2/data/ip/xilinx/fifo_generator_v13_2/doc/fifo_generator_v13_2_changelog.txt
+*(18) /2025.2/2025.2/data/ip/xilinx/fifo_generator_v13_2/doc/fifo_generator_v13_2_changelog.txt
+*(19) /2025.2/2025.2/data/ip/xilinx/gtwizard_ultrascale_v1_7/doc/gtwizard_ultrascale_v1_7_changelog.txt
+
+

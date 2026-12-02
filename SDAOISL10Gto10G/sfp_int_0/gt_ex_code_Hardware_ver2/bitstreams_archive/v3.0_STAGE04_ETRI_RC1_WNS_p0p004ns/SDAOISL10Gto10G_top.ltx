@@ -1,0 +1,1591 @@
+{
+    "ltx_root": {
+        "version": 4,
+        "minor": 0,
+        "ltx_data": [
+            {
+                "name": "EDA_PROBESET",
+                "active": true,
+                "debug_cores": [
+                    {
+                        "type": "XSDB_V3",
+                        "name": "dbg_hub",
+                        "spec": "labtools_xsdbm_v3",
+                        "clk_input_freq_hz": "100000000"
+                    },
+                    {
+                        "type": "VIO_V2",
+                        "name": "gen_hw_supervisor_and_vio.u_gt_vio_0",
+                        "spec": "labtools_vio_v3",
+                        "ipName": "vio",
+                        "core_location": {
+                            "user_chain": 1,
+                            "slave_index": 0,
+                            "bscan_switch_index": 0
+                        },
+                        "uuid": "090D4B5D326653419D397CA68380921F",
+                        "pins": [
+                            {
+                                "name": "probe_in0",
+                                "id": 0,
+                                "type": "DATA",
+                                "direction": "IN",
+                                "isVector": false,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 0,
+                                "nets": [
+                                    {
+                                        "name": "gen_hw_supervisor_and_vio.qpll0_lock_100m_sync",
+                                        "isBus": false
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe_in1",
+                                "id": 1,
+                                "type": "DATA",
+                                "direction": "IN",
+                                "isVector": false,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 1,
+                                "nets": [
+                                    {
+                                        "name": "gen_hw_supervisor_and_vio.eth_pcs_lock_100m",
+                                        "isBus": false
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe_in2",
+                                "id": 2,
+                                "type": "DATA",
+                                "direction": "IN",
+                                "isVector": false,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 2,
+                                "nets": [
+                                    {
+                                        "name": "gen_hw_supervisor_and_vio.fso_full_up_100m",
+                                        "isBus": false
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe_in3",
+                                "id": 3,
+                                "type": "DATA",
+                                "direction": "IN",
+                                "isVector": true,
+                                "leftIndex": 0,
+                                "rightIndex": 2,
+                                "portIndex": 3,
+                                "nets": [
+                                    {
+                                        "name": "gen_hw_supervisor_and_vio.qpll_sup_state",
+                                        "isBus": true,
+                                        "subnets": [
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.qpll_sup_state[2]",
+                                                "parentNetId": 3
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.qpll_sup_state[1]",
+                                                "parentNetId": 4
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.qpll_sup_state[0]",
+                                                "parentNetId": 5
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe_in3",
+                                "id": 4,
+                                "type": "DATA",
+                                "direction": "IN",
+                                "isVector": true,
+                                "leftIndex": 3,
+                                "rightIndex": 3,
+                                "portIndex": 3,
+                                "nets": [
+                                    {
+                                        "name": "<const0>",
+                                        "isBus": false
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe_in4",
+                                "id": 5,
+                                "type": "DATA",
+                                "direction": "IN",
+                                "isVector": true,
+                                "leftIndex": 0,
+                                "rightIndex": 2,
+                                "portIndex": 4,
+                                "nets": [
+                                    {
+                                        "name": "fso_rec_state",
+                                        "isBus": true,
+                                        "subnets": [
+                                            {
+                                                "name": "fso_rec_state[2]"
+                                            },
+                                            {
+                                                "name": "fso_rec_state[1]"
+                                            },
+                                            {
+                                                "name": "fso_rec_state[0]"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe_in4",
+                                "id": 6,
+                                "type": "DATA",
+                                "direction": "IN",
+                                "isVector": true,
+                                "leftIndex": 3,
+                                "rightIndex": 3,
+                                "portIndex": 4,
+                                "nets": [
+                                    {
+                                        "name": "fso_gtpowergood",
+                                        "isBus": false
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe_in5",
+                                "id": 7,
+                                "type": "DATA",
+                                "direction": "IN",
+                                "isVector": true,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 5,
+                                "nets": [
+                                    {
+                                        "name": "gen_hw_supervisor_and_vio.rx_blk_lock_100m",
+                                        "isBus": false
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe_in5",
+                                "id": 8,
+                                "type": "DATA",
+                                "direction": "IN",
+                                "isVector": true,
+                                "leftIndex": 1,
+                                "rightIndex": 1,
+                                "portIndex": 5,
+                                "nets": [
+                                    {
+                                        "name": "gen_hw_supervisor_and_vio.rx_pre_lock_100m",
+                                        "isBus": false
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe_in5",
+                                "id": 9,
+                                "type": "DATA",
+                                "direction": "IN",
+                                "isVector": true,
+                                "leftIndex": 2,
+                                "rightIndex": 2,
+                                "portIndex": 5,
+                                "nets": [
+                                    {
+                                        "name": "gen_hw_supervisor_and_vio.sfp0_loss_100m_r",
+                                        "isBus": true,
+                                        "subnets": [
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.sfp0_loss_100m_r[1]"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe_in5",
+                                "id": 10,
+                                "type": "DATA",
+                                "direction": "IN",
+                                "isVector": true,
+                                "leftIndex": 3,
+                                "rightIndex": 3,
+                                "portIndex": 5,
+                                "nets": [
+                                    {
+                                        "name": "gen_hw_supervisor_and_vio.sfp1_loss_100m_r",
+                                        "isBus": true,
+                                        "subnets": [
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.sfp1_loss_100m_r[1]"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe_in6",
+                                "id": 11,
+                                "type": "DATA",
+                                "direction": "IN",
+                                "isVector": true,
+                                "leftIndex": 0,
+                                "rightIndex": 3,
+                                "portIndex": 6,
+                                "nets": [
+                                    {
+                                        "name": "gen_hw_supervisor_and_vio.qpll_owner_retry_cnt",
+                                        "isBus": true,
+                                        "subnets": [
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.qpll_owner_retry_cnt[3]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.qpll_owner_retry_cnt[2]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.qpll_owner_retry_cnt[1]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.qpll_owner_retry_cnt[0]"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe_in7",
+                                "id": 12,
+                                "type": "DATA",
+                                "direction": "IN",
+                                "isVector": false,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 7,
+                                "nets": [
+                                    {
+                                        "name": "gen_hw_supervisor_and_vio.eth_rstdone_100m",
+                                        "isBus": false
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe_in8",
+                                "id": 13,
+                                "type": "DATA",
+                                "direction": "IN",
+                                "isVector": false,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 8,
+                                "nets": [
+                                    {
+                                        "name": "gen_hw_supervisor_and_vio.eth_data_err_100m",
+                                        "isBus": false
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe_in9",
+                                "id": 14,
+                                "type": "DATA",
+                                "direction": "IN",
+                                "isVector": true,
+                                "leftIndex": 0,
+                                "rightIndex": 11,
+                                "portIndex": 9,
+                                "nets": [
+                                    {
+                                        "name": "gen_hw_supervisor_and_vio.vio_probe_in9",
+                                        "isBus": true,
+                                        "subnets": [
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_in9[11]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_in9[10]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_in9[9]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_in9[8]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_in9[7]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_in9[6]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_in9[5]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_in9[4]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_in9[3]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_in9[2]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_in9[1]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_in9[0]"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe_out0",
+                                "id": 15,
+                                "type": "DATA",
+                                "direction": "OUT",
+                                "isVector": false,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 0,
+                                "nets": [
+                                    {
+                                        "name": "gen_hw_supervisor_and_vio.vio_master_rst_raw",
+                                        "isBus": false
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe_out1",
+                                "id": 16,
+                                "type": "DATA",
+                                "direction": "OUT",
+                                "isVector": false,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 1,
+                                "nets": [
+                                    {
+                                        "name": "gen_hw_supervisor_and_vio.vio_eth_phy_rst_raw",
+                                        "isBus": false
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe_out2",
+                                "id": 17,
+                                "type": "DATA",
+                                "direction": "OUT",
+                                "isVector": false,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 2,
+                                "nets": [
+                                    {
+                                        "name": "fso_ext_tx_dp_rst",
+                                        "isBus": false
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe_out3",
+                                "id": 18,
+                                "type": "DATA",
+                                "direction": "OUT",
+                                "isVector": false,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 3,
+                                "nets": [
+                                    {
+                                        "name": "fso_ext_rx_dp_rst",
+                                        "isBus": false
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe_out4",
+                                "id": 19,
+                                "type": "DATA",
+                                "direction": "OUT",
+                                "isVector": false,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 4,
+                                "nets": [
+                                    {
+                                        "name": "gen_hw_supervisor_and_vio.vio_clr_telemetry_raw",
+                                        "isBus": false
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe_out5",
+                                "id": 20,
+                                "type": "DATA",
+                                "direction": "OUT",
+                                "isVector": false,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 5,
+                                "nets": [
+                                    {
+                                        "name": "gen_hw_supervisor_and_vio.vio_err_inj_en_reserved",
+                                        "isBus": false
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe_out6",
+                                "id": 21,
+                                "type": "DATA",
+                                "direction": "OUT",
+                                "isVector": true,
+                                "leftIndex": 0,
+                                "rightIndex": 19,
+                                "portIndex": 6,
+                                "nets": [
+                                    {
+                                        "name": "gen_hw_supervisor_and_vio.vio_probe_out6",
+                                        "isBus": true,
+                                        "subnets": [
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_out6[19]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_out6[18]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_out6[17]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_out6[16]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_out6[15]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_out6[14]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_out6[13]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_out6[12]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_out6[11]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_out6[10]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_out6[9]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_out6[8]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_out6[7]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_out6[6]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_out6[5]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_out6[4]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_out6[3]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_out6[2]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_out6[1]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_out6[0]"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe_out7",
+                                "id": 22,
+                                "type": "DATA",
+                                "direction": "OUT",
+                                "isVector": true,
+                                "leftIndex": 0,
+                                "rightIndex": 19,
+                                "portIndex": 7,
+                                "nets": [
+                                    {
+                                        "name": "gen_hw_supervisor_and_vio.vio_probe_out7",
+                                        "isBus": true,
+                                        "subnets": [
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_out7[19]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_out7[18]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_out7[17]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_out7[16]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_out7[15]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_out7[14]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_out7[13]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_out7[12]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_out7[11]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_out7[10]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_out7[9]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_out7[8]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_out7[7]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_out7[6]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_out7[5]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_out7[4]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_out7[3]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_out7[2]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_out7[1]"
+                                            },
+                                            {
+                                                "name": "gen_hw_supervisor_and_vio.vio_probe_out7[0]"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "type": "ILA_V3",
+                        "name": "u_ila_0",
+                        "spec": "labtools_ila_v6",
+                        "core_location": {
+                            "user_chain": 1,
+                            "slave_index": 1,
+                            "bscan_switch_index": 0
+                        },
+                        "uuid": "23e7d65a79bc59f7bc47406c1714dfae",
+                        "pins": [
+                            {
+                                "name": "probe0",
+                                "id": 23,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": true,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 0,
+                                "nets": [
+                                    {
+                                        "name": "u_gth64b66b_tx/dbg_tx_fso_valid",
+                                        "isBus": false
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe0",
+                                "id": 24,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": true,
+                                "leftIndex": 1,
+                                "rightIndex": 32,
+                                "portIndex": 0,
+                                "nets": [
+                                    {
+                                        "name": "u_gth64b66b_tx/dbg_tx_fso_data",
+                                        "isBus": true,
+                                        "subnets": [
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_data[31]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_data[30]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_data[29]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_data[28]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_data[27]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_data[26]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_data[25]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_data[24]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_data[23]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_data[22]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_data[21]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_data[20]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_data[19]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_data[18]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_data[17]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_data[16]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_data[15]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_data[14]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_data[13]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_data[12]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_data[11]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_data[10]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_data[9]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_data[8]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_data[7]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_data[6]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_data[5]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_data[4]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_data[3]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_data[2]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_data[1]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_data[0]"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe1",
+                                "id": 25,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": true,
+                                "leftIndex": 0,
+                                "rightIndex": 15,
+                                "portIndex": 1,
+                                "nets": [
+                                    {
+                                        "name": "u_gth64b66b_tx/dbg_tx_fso_byte_cnt",
+                                        "isBus": true,
+                                        "subnets": [
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_byte_cnt[15]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_byte_cnt[14]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_byte_cnt[13]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_byte_cnt[12]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_byte_cnt[11]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_byte_cnt[10]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_byte_cnt[9]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_byte_cnt[8]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_byte_cnt[7]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_byte_cnt[6]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_byte_cnt[5]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_byte_cnt[4]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_byte_cnt[3]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_byte_cnt[2]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_byte_cnt[1]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_byte_cnt[0]"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe2",
+                                "id": 26,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": true,
+                                "leftIndex": 0,
+                                "rightIndex": 15,
+                                "portIndex": 2,
+                                "nets": [
+                                    {
+                                        "name": "u_gth64b66b_tx/dbg_tx_fso_frame_cnt",
+                                        "isBus": true,
+                                        "subnets": [
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_frame_cnt[15]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_frame_cnt[14]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_frame_cnt[13]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_frame_cnt[12]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_frame_cnt[11]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_frame_cnt[10]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_frame_cnt[9]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_frame_cnt[8]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_frame_cnt[7]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_frame_cnt[6]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_frame_cnt[5]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_frame_cnt[4]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_frame_cnt[3]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_frame_cnt[2]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_frame_cnt[1]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_tx/dbg_tx_fso_frame_cnt[0]"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "type": "ILA_V3",
+                        "name": "u_ila_1",
+                        "spec": "labtools_ila_v6",
+                        "core_location": {
+                            "user_chain": 1,
+                            "slave_index": 2,
+                            "bscan_switch_index": 0
+                        },
+                        "uuid": "3b505a030738513c98471d25f5b1f848",
+                        "pins": [
+                            {
+                                "name": "probe0",
+                                "id": 27,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": true,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 0,
+                                "nets": [
+                                    {
+                                        "name": "u_gth64b66b_rx/dbg_gth_rx_ready",
+                                        "isBus": false
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe0",
+                                "id": 28,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": true,
+                                "leftIndex": 1,
+                                "rightIndex": 1,
+                                "portIndex": 0,
+                                "nets": [
+                                    {
+                                        "name": "u_gth64b66b_rx/dbg_rx_block_locked",
+                                        "isBus": false
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe1",
+                                "id": 29,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": true,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 1,
+                                "nets": [
+                                    {
+                                        "name": "u_gth64b66b_rx/dbg_gth_rx_valid",
+                                        "isBus": false
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe1",
+                                "id": 30,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": true,
+                                "leftIndex": 1,
+                                "rightIndex": 32,
+                                "portIndex": 1,
+                                "nets": [
+                                    {
+                                        "name": "u_gth64b66b_rx/dbg_gth_rx_data",
+                                        "isBus": true,
+                                        "subnets": [
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_data[31]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_data[30]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_data[29]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_data[28]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_data[27]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_data[26]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_data[25]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_data[24]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_data[23]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_data[22]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_data[21]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_data[20]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_data[19]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_data[18]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_data[17]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_data[16]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_data[15]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_data[14]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_data[13]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_data[12]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_data[11]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_data[10]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_data[9]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_data[8]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_data[7]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_data[6]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_data[5]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_data[4]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_data[3]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_data[2]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_data[1]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_data[0]"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe2",
+                                "id": 31,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": true,
+                                "leftIndex": 0,
+                                "rightIndex": 15,
+                                "portIndex": 2,
+                                "nets": [
+                                    {
+                                        "name": "u_gth64b66b_rx/dbg_gth_rx_byte_cnt",
+                                        "isBus": true,
+                                        "subnets": [
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_byte_cnt[15]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_byte_cnt[14]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_byte_cnt[13]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_byte_cnt[12]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_byte_cnt[11]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_byte_cnt[10]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_byte_cnt[9]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_byte_cnt[8]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_byte_cnt[7]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_byte_cnt[6]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_byte_cnt[5]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_byte_cnt[4]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_byte_cnt[3]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_byte_cnt[2]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_byte_cnt[1]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_byte_cnt[0]"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe3",
+                                "id": 32,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": true,
+                                "leftIndex": 0,
+                                "rightIndex": 15,
+                                "portIndex": 3,
+                                "nets": [
+                                    {
+                                        "name": "u_gth64b66b_rx/dbg_gth_rx_frame_cnt",
+                                        "isBus": true,
+                                        "subnets": [
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_frame_cnt[15]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_frame_cnt[14]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_frame_cnt[13]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_frame_cnt[12]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_frame_cnt[11]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_frame_cnt[10]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_frame_cnt[9]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_frame_cnt[8]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_frame_cnt[7]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_frame_cnt[6]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_frame_cnt[5]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_frame_cnt[4]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_frame_cnt[3]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_frame_cnt[2]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_frame_cnt[1]"
+                                            },
+                                            {
+                                                "name": "u_gth64b66b_rx/dbg_gth_rx_frame_cnt[0]"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "type": "ILA_V3",
+                        "name": "u_ila_2",
+                        "spec": "labtools_ila_v6",
+                        "core_location": {
+                            "user_chain": 1,
+                            "slave_index": 3,
+                            "bscan_switch_index": 0
+                        },
+                        "uuid": "b13c981ac2d554bfb4fbe0eecea5cfd7",
+                        "pins": [
+                            {
+                                "name": "probe0",
+                                "id": 33,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": true,
+                                "leftIndex": 0,
+                                "rightIndex": 31,
+                                "portIndex": 0,
+                                "nets": [
+                                    {
+                                        "name": "back_end_inst/dbg_pc2_xgmii_txd",
+                                        "isBus": true,
+                                        "subnets": [
+                                            {
+                                                "name": "back_end_inst/dbg_pc2_xgmii_txd[31]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_pc2_xgmii_txd[30]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_pc2_xgmii_txd[29]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_pc2_xgmii_txd[28]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_pc2_xgmii_txd[27]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_pc2_xgmii_txd[26]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_pc2_xgmii_txd[25]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_pc2_xgmii_txd[24]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_pc2_xgmii_txd[23]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_pc2_xgmii_txd[22]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_pc2_xgmii_txd[21]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_pc2_xgmii_txd[20]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_pc2_xgmii_txd[19]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_pc2_xgmii_txd[18]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_pc2_xgmii_txd[17]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_pc2_xgmii_txd[16]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_pc2_xgmii_txd[15]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_pc2_xgmii_txd[14]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_pc2_xgmii_txd[13]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_pc2_xgmii_txd[12]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_pc2_xgmii_txd[11]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_pc2_xgmii_txd[10]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_pc2_xgmii_txd[9]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_pc2_xgmii_txd[8]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_pc2_xgmii_txd[7]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_pc2_xgmii_txd[6]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_pc2_xgmii_txd[5]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_pc2_xgmii_txd[4]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_pc2_xgmii_txd[3]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_pc2_xgmii_txd[2]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_pc2_xgmii_txd[1]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_pc2_xgmii_txd[0]"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe0",
+                                "id": 34,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": true,
+                                "leftIndex": 32,
+                                "rightIndex": 35,
+                                "portIndex": 0,
+                                "nets": [
+                                    {
+                                        "name": "back_end_inst/dbg_pc2_xgmii_txc",
+                                        "isBus": true,
+                                        "subnets": [
+                                            {
+                                                "name": "back_end_inst/dbg_pc2_xgmii_txc[3]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_pc2_xgmii_txc[2]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_pc2_xgmii_txc[1]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_pc2_xgmii_txc[0]"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe1",
+                                "id": 35,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": true,
+                                "leftIndex": 0,
+                                "rightIndex": 15,
+                                "portIndex": 1,
+                                "nets": [
+                                    {
+                                        "name": "back_end_inst/dbg_rx_eth_byte_cnt",
+                                        "isBus": true,
+                                        "subnets": [
+                                            {
+                                                "name": "back_end_inst/dbg_rx_eth_byte_cnt[15]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_rx_eth_byte_cnt[14]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_rx_eth_byte_cnt[13]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_rx_eth_byte_cnt[12]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_rx_eth_byte_cnt[11]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_rx_eth_byte_cnt[10]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_rx_eth_byte_cnt[9]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_rx_eth_byte_cnt[8]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_rx_eth_byte_cnt[7]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_rx_eth_byte_cnt[6]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_rx_eth_byte_cnt[5]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_rx_eth_byte_cnt[4]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_rx_eth_byte_cnt[3]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_rx_eth_byte_cnt[2]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_rx_eth_byte_cnt[1]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_rx_eth_byte_cnt[0]"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe2",
+                                "id": 36,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": true,
+                                "leftIndex": 0,
+                                "rightIndex": 15,
+                                "portIndex": 2,
+                                "nets": [
+                                    {
+                                        "name": "back_end_inst/dbg_rx_eth_pkt_cnt",
+                                        "isBus": true,
+                                        "subnets": [
+                                            {
+                                                "name": "back_end_inst/dbg_rx_eth_pkt_cnt[15]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_rx_eth_pkt_cnt[14]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_rx_eth_pkt_cnt[13]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_rx_eth_pkt_cnt[12]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_rx_eth_pkt_cnt[11]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_rx_eth_pkt_cnt[10]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_rx_eth_pkt_cnt[9]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_rx_eth_pkt_cnt[8]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_rx_eth_pkt_cnt[7]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_rx_eth_pkt_cnt[6]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_rx_eth_pkt_cnt[5]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_rx_eth_pkt_cnt[4]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_rx_eth_pkt_cnt[3]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_rx_eth_pkt_cnt[2]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_rx_eth_pkt_cnt[1]"
+                                            },
+                                            {
+                                                "name": "back_end_inst/dbg_rx_eth_pkt_cnt[0]"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ],
+                "parent_nets": [
+                    {
+                        "id": 3,
+                        "name": "gen_hw_supervisor_and_vio.qpll_sup_state[2]",
+                        "state_reg": [
+                            {
+                                "name": "gen_hw_supervisor_and_vio.qpll_sup_state_reg[2]",
+                                "states": [
+                                    {
+                                        "name": "QPLL_SUP_POR_RESET",
+                                        "val": "000"
+                                    },
+                                    {
+                                        "name": "QPLL_SUP_STARTUP_WAIT",
+                                        "val": "001"
+                                    },
+                                    {
+                                        "name": "QPLL_SUP_NORMAL",
+                                        "val": "010"
+                                    },
+                                    {
+                                        "name": "QPLL_SUP_PULSE_RST",
+                                        "val": "011"
+                                    },
+                                    {
+                                        "name": "QPLL_SUP_RELOCK_WAIT",
+                                        "val": "100"
+                                    },
+                                    {
+                                        "name": "QPLL_SUP_COOLDOWN",
+                                        "val": "101"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": 4,
+                        "name": "gen_hw_supervisor_and_vio.qpll_sup_state[1]",
+                        "state_reg": [
+                            {
+                                "name": "gen_hw_supervisor_and_vio.qpll_sup_state_reg[1]",
+                                "states": [
+                                    {
+                                        "name": "QPLL_SUP_POR_RESET",
+                                        "val": "000"
+                                    },
+                                    {
+                                        "name": "QPLL_SUP_STARTUP_WAIT",
+                                        "val": "001"
+                                    },
+                                    {
+                                        "name": "QPLL_SUP_NORMAL",
+                                        "val": "010"
+                                    },
+                                    {
+                                        "name": "QPLL_SUP_PULSE_RST",
+                                        "val": "011"
+                                    },
+                                    {
+                                        "name": "QPLL_SUP_RELOCK_WAIT",
+                                        "val": "100"
+                                    },
+                                    {
+                                        "name": "QPLL_SUP_COOLDOWN",
+                                        "val": "101"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": 5,
+                        "name": "gen_hw_supervisor_and_vio.qpll_sup_state[0]",
+                        "state_reg": [
+                            {
+                                "name": "gen_hw_supervisor_and_vio.qpll_sup_state_reg[0]",
+                                "states": [
+                                    {
+                                        "name": "QPLL_SUP_POR_RESET",
+                                        "val": "000"
+                                    },
+                                    {
+                                        "name": "QPLL_SUP_STARTUP_WAIT",
+                                        "val": "001"
+                                    },
+                                    {
+                                        "name": "QPLL_SUP_NORMAL",
+                                        "val": "010"
+                                    },
+                                    {
+                                        "name": "QPLL_SUP_PULSE_RST",
+                                        "val": "011"
+                                    },
+                                    {
+                                        "name": "QPLL_SUP_RELOCK_WAIT",
+                                        "val": "100"
+                                    },
+                                    {
+                                        "name": "QPLL_SUP_COOLDOWN",
+                                        "val": "101"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

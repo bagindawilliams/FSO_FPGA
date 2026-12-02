@@ -1,0 +1,29 @@
+{
+  "timestamp": "20261128_121933",
+  "staging_source": "/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_codex",
+  "production_target": "/home/williams/MYFPGA/FPGA Final/SDAOISL/sfp_int/sfp_int_0/gt_ex_code",
+  "core_files_promoted": 30,
+  "new_verilog_files_added": [
+    "gt_ex.srcs/sim_1/new/tb_etri_stage04_handover_signoff.v",
+    "gt_ex.srcs/sources_1/new/stage04_vio_telemetry.v"
+  ],
+  "docs_promoted": 10,
+  "previous_bitstreams_preserved": [
+    "K29_GOLDEN_READY/SDAOISL10Gto10G_top_K29_BEST.bit",
+    "gt_ex.runs/k29_impl/SDAOISL10Gto10G_top.bit",
+    "K29_GOLDEN_READY/SDAOISL10Gto10G_top_K29_BEST.ltx",
+    "gt_ex.runs/k29_impl/SDAOISL10Gto10G_top.ltx",
+    "gt_ex.runs/k29_impl/debug_nets.ltx"
+  ],
+  "backup_directory": "_backups/pre_stage04_golden_k29_20261128_121933",
+  "k29_golden_bitstream_archive": "bitstreams_archive/v2.9_K29_GOLDEN_BACKUP",
+  "stage04_ready_to_program_dir": "ready_to_program_monday",
+  "stage04_bit_sha256": "8412c1a61710d1266731b3c55876946c2a6403ace304b057fd58759239f59a7f",
+  "stage04_ltx_sha256": "5667e462c1d313eb578c31ac5f46024444c4b1331997cd23504a3b0458969a59",
+  "timing_signoff": {
+    "WNS_ns": "+0.004",
+    "TNS_ns": "0.000",
+    "WHS_ns": "+0.004",
+    "failing_endpoints": 0
+  }
+}
